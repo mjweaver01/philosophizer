@@ -17,6 +17,7 @@ import { useConversations } from '../hooks/useConversations';
 import { Conversation, ConversationContent } from '../components/Conversation';
 import { PHILOSOPHERS } from '../../constants/philosophers';
 import { NavigationButtons } from '../components/NavigationButtons';
+import { generateUUID } from '../utils/uuid';
 
 // Utility to shuffle and limit questions
 function getRandomQuestions(questions: string[], limit: number): string[] {
@@ -241,7 +242,7 @@ export function ChatPage() {
   // Convert useChat messages to conversation format for saving
   const convertMessagesForSaving = useCallback((): DBConversationMessage[] => {
     return messages.map(msg => ({
-      id: crypto.randomUUID(), // AI SDK uses non-UUID IDs, generate UUID for database
+      id: generateUUID(), // AI SDK uses non-UUID IDs, generate UUID for database
       role: msg.role as 'user' | 'assistant',
       content:
         msg.parts
