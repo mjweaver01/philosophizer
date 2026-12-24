@@ -46,8 +46,8 @@ const checkApiKey = (key: string | undefined, provider: string): boolean => {
 /**
  * Helper to create Anthropic models with adaptive thinking.
  *
- * Current Claude models (Opus 5.6, Sonnet 5.6, Haiku 5.5, Fable 5.2) reject a
- * fixed thinking budget, so the model decides how much to think. `display:
+ * Claude Opus 4.7 and later reject a fixed thinking budget (it is deprecated
+ * on Sonnet 4.6), so the model decides how much to think. `display:
  * 'summarized'` asks for a readable summary of the reasoning, which the
  * frontend shows as thinking blocks (the API default is to omit it).
  *
@@ -118,21 +118,6 @@ const LMSTUDIO_MODELS: { id: string; name: string }[] = [
   { id: 'llama-3.2-1b-instruct', name: 'Llama 3.2 1B Instruct' },
 ];
 
-/**
- * Ids this list used before, mapped to their replacement, so an old
- * LLM_MODEL value or a model choice saved in the browser keeps working.
- */
-const LEGACY_MODEL_IDS: Record<string, string> = {
-  'gpt-4.1-mini': 'gpt-6-luna',
-  'gpt-4.1': 'gpt-6.2-sol',
-  'gpt-5-mini': 'gpt-6.1-terra',
-  'gpt-5-chat': 'gpt-6.2-sol',
-  'gpt-5.5': 'gpt-6.3-astra',
-  'claude-4.6-sonnet': 'claude-5.6-sonnet',
-  'claude-4.7-opus': 'claude-5.6-opus',
-  'qwen/qwen3.5-2b': 'qwen3.5-2b',
-};
-
 // Lazy initialization to avoid module load time evaluation
 let _modelProviders: ModelProvider[] | null = null;
 let _initPromise: Promise<void> | null = null;
@@ -149,6 +134,35 @@ async function initializeModelProviders() {
   );
 
   _modelProviders = [
+    {
+      // OpenAI shuts this model down on Jan 14, 2027
+      id: 'gpt-4.1-mini',
+      name: 'GPT-4.1 Mini (OpenAI)',
+      available: openaiAvailable,
+      model: openai('gpt-4.1-mini'),
+      defaultSystemPrompt,
+      // per 1M tokens - verified Dec 2026
+      costPerToken: { prompt: 0.4, completion: 1.6 },
+    },
+    {
+      // OpenAI shuts this model down on Jan 14, 2027
+      id: 'gpt-4.1',
+      name: 'GPT-4.1 (OpenAI)',
+      available: openaiAvailable,
+      model: openai('gpt-4.1'),
+      defaultSystemPrompt,
+      // per 1M tokens - verified Dec 2026
+      costPerToken: { prompt: 2, completion: 8 },
+    },
+    {
+      id: 'gpt-5.5',
+      name: 'GPT-5.5 (OpenAI)',
+      available: openaiAvailable,
+      model: openai('gpt-5.5'),
+      defaultSystemPrompt,
+      // per 1M tokens - verified Dec 2026
+      costPerToken: { prompt: 5, completion: 30 },
+    },
     {
       id: 'gpt-6-luna',
       name: 'GPT-6 Luna (OpenAI)',
@@ -184,6 +198,24 @@ async function initializeModelProviders() {
       defaultSystemPrompt,
       // per 1M tokens - verified Dec 2026
       costPerToken: { prompt: 8, completion: 40 },
+    },
+    {
+      id: 'claude-4.6-sonnet',
+      name: 'Claude Sonnet 4.6 (Anthropic)',
+      available: anthropicAvailable,
+      model: createAnthropicModelWithThinking('claude-sonnet-4-6'),
+      // per 1M tokens - verified Dec 2026
+      costPerToken: { prompt: 3, completion: 15 },
+      defaultSystemPrompt,
+    },
+    {
+      id: 'claude-4.7-opus',
+      name: 'Claude Opus 4.7 (Anthropic)',
+      available: anthropicAvailable,
+      model: createAnthropicModelWithThinking('claude-opus-4-7'),
+      // per 1M tokens - verified Dec 2026
+      costPerToken: { prompt: 5, completion: 25 },
+      defaultSystemPrompt,
     },
     {
       id: 'claude-5.5-haiku',
@@ -246,15 +278,7 @@ export async function getModelProviderById(
   id: string
 ): Promise<ModelProvider | undefined> {
   const providers = await modelProviders();
-  const exact = providers.find(provider => provider.id === id);
-  if (exact) return exact;
-
-  const replacement = LEGACY_MODEL_IDS[id];
-  if (!replacement) return undefined;
-  console.warn(
-    `[API] Model '${id}' is no longer listed; using '${replacement}' instead`
-  );
-  return providers.find(provider => provider.id === replacement);
+  return providers.find(provider => provider.id === id);
 }
 
 export async function getAvailableModelProviders(): Promise<ModelProvider[]> {
