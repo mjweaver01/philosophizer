@@ -25,6 +25,8 @@ import { jewishPhilosophers } from './jewish';
 export interface TextSource {
   id: string;
   title: string;
+  /** Set when the author is not the philosopher this text is filed under */
+  author?: string;
   url: string;
   format: 'txt' | 'html' | 'pdf';
   description?: string;

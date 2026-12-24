@@ -89,10 +89,10 @@ export const modernPhilosophers = {
       },
       {
         id: 'descartes-principles-philosophy',
-        title: 'Principles of Philosophy',
+        title: 'Principles of Philosophy (selections)',
         url: 'https://www.gutenberg.org/cache/epub/4391/pg4391.txt',
         format: 'txt',
-        description: 'Systematic presentation of his natural philosophy',
+        description: 'Part 1, with selections from Parts 2 to 4',
       },
     ],
     keyExcerpts: [
@@ -190,10 +190,31 @@ export const modernPhilosophers = {
       },
       {
         id: 'spinoza-theological-political',
-        title: 'A Theologico-Political Treatise',
+        title: 'A Theologico-Political Treatise, Part 1 (Chapters I-V)',
         url: 'https://www.gutenberg.org/cache/epub/989/pg989.txt',
         format: 'txt',
         description: 'On religious freedom and biblical interpretation',
+      },
+      {
+        id: 'spinoza-theological-political-part2',
+        title: 'A Theologico-Political Treatise, Part 2 (Chapters VI-X)',
+        url: 'https://www.gutenberg.org/cache/epub/990/pg990.txt',
+        format: 'txt',
+        description: 'On miracles and the authorship of Scripture',
+      },
+      {
+        id: 'spinoza-theological-political-part3',
+        title: 'A Theologico-Political Treatise, Part 3 (Chapters XI-XV)',
+        url: 'https://www.gutenberg.org/cache/epub/991/pg991.txt',
+        format: 'txt',
+        description: 'On the apostles, faith and reason',
+      },
+      {
+        id: 'spinoza-theological-political-part4',
+        title: 'A Theologico-Political Treatise, Part 4 (Chapters XVI-XX)',
+        url: 'https://www.gutenberg.org/cache/epub/992/pg992.txt',
+        format: 'txt',
+        description: 'On the state and freedom of thought',
       },
     ],
     keyExcerpts: [
@@ -304,16 +325,24 @@ export const modernPhilosophers = {
     textSources: [
       {
         id: 'locke-essay-understanding',
-        title: 'An Essay Concerning Humane Understanding',
+        title: 'An Essay Concerning Humane Understanding, Vol. 1 (Books I-II)',
         url: 'https://www.gutenberg.org/cache/epub/10615/pg10615.txt',
         format: 'txt',
         description: 'Foundational work of empiricism',
       },
       {
+        id: 'locke-essay-understanding-vol2',
+        title:
+          'An Essay Concerning Humane Understanding, Vol. 2 (Books III-IV)',
+        url: 'https://www.gutenberg.org/cache/epub/10616/pg10616.txt',
+        format: 'txt',
+        description: 'On words, knowledge and probability',
+      },
+      {
         id: 'locke-two-treatises',
         title: 'Two Treatises of Government',
-        url: 'https://www.gutenberg.org/cache/epub/7370/pg7370.txt',
-        format: 'txt',
+        url: 'https://socserv2.mcmaster.ca/~econ/ugcm/3ll3/locke/government.pdf',
+        format: 'pdf',
         description: 'Classic of liberal political philosophy',
       },
       {
@@ -742,10 +771,17 @@ export const modernPhilosophers = {
       },
       {
         id: 'nietzsche-human-all-too-human',
-        title: 'Human, All Too Human',
-        url: 'https://www.gutenberg.org/cache/epub/38145/pg38145.txt',
+        title: 'Human, All Too Human, Part I',
+        url: 'https://www.gutenberg.org/cache/epub/51935/pg51935.txt',
         format: 'txt',
         description: 'Aphoristic critique of metaphysics and morality',
+      },
+      {
+        id: 'nietzsche-human-all-too-human-part2',
+        title: 'Human, All Too Human, Part II',
+        url: 'https://www.gutenberg.org/cache/epub/37841/pg37841.txt',
+        format: 'txt',
+        description: 'Miscellaneous maxims, and The Wanderer and His Shadow',
       },
       {
         id: 'nietzsche-will-to-power-1-2',
@@ -884,31 +920,26 @@ export const modernPhilosophers = {
     textSources: [
       {
         id: 'kierkegaard-fear-trembling',
-        title: 'Fear and Trembling',
+        title:
+          'Selections from the Writings of Kierkegaard (with Fear and Trembling)',
         url: 'https://www.gutenberg.org/cache/epub/60333/pg60333.txt',
         format: 'txt',
-        description: 'Meditation on Abraham and the leap of faith',
-      },
-      {
-        id: 'kierkegaard-sickness-unto-death',
-        title: 'The Sickness Unto Death',
-        url: 'https://archive.org/details/in.ernet.dli.2015.189042',
-        format: 'txt',
-        description: 'Analysis of despair as the failure to be oneself',
+        description:
+          'Hollander selections: parts of several works, Fear and Trembling among them',
       },
       {
         id: 'kierkegaard-present-age',
-        title: 'The Present Age',
+        title: 'The Present Age (excerpt)',
         url: 'http://www.historyguide.org/europe/present_age.html',
         format: 'txt',
         description: 'Critique of modernity and the loss of passion',
       },
       {
         id: 'kierkegaard-either-or',
-        title: 'Either/Or',
+        title: 'Either/Or, Vol. 2',
         url: 'https://dn790007.ca.archive.org/0/items/in.ernet.dli.2015.504967/2015.504967.eitheror_djvu.txt',
         format: 'txt',
-        description: 'Exploration of aesthetic and ethical modes of existence',
+        description: 'The ethical mode of existence',
       },
     ],
     keyExcerpts: [

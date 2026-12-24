@@ -78,13 +78,6 @@ export const hermeticPhilosophers = {
         format: 'txt',
         description: 'The Emerald Tablets of Thoth the Atlantean',
       },
-      {
-        id: 'hermetica',
-        title: 'The Divine Pymander (Corpus Hermeticum)',
-        url: 'https://archive.org/download/bim_early-english-books-1641-1700_the-divine-pymander-_hermes-trismegistus_1650/bim_early-english-books-1641-1700_the-divine-pymander-_hermes-trismegistus_1650_djvu.txt',
-        format: 'txt',
-        description: 'Ancient Hermetic texts attributed to Hermes Trismegistus',
-      },
     ],
     keyExcerpts: [
       {

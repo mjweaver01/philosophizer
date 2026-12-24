@@ -47,9 +47,10 @@ export function cleanPDFText(text: string): string {
   // Normalize excessive whitespace (3+ newlines becomes 2)
   cleaned = cleaned.replace(/\n{3,}/g, '\n\n');
 
-  // Remove excessive spaces around punctuation
-  cleaned = cleaned.replace(/\s+([.,;:!?])/g, '$1');
-  cleaned = cleaned.replace(/([.,;:!?])\s+/g, '$1 ');
+  // Remove excessive spaces around punctuation. Match spaces and tabs only:
+  // \s would also match newlines and erase the paragraph breaks the chunker needs
+  cleaned = cleaned.replace(/[ \t]+([.,;:!?])/g, '$1');
+  cleaned = cleaned.replace(/([.,;:!?])[ \t]+/g, '$1 ');
 
   return cleaned.trim();
 }

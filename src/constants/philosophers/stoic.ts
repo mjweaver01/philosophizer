@@ -122,10 +122,10 @@ export const stoicPhilosophers = {
     textSources: [
       {
         id: 'epictetus-discourses',
-        title: 'Discourses and Enchiridion',
-        url: 'https://www.gutenberg.org/ebooks/10661.txt.utf-8',
+        title: 'Discourses',
+        url: 'https://classics.mit.edu/Epictetus/discourses.mb.txt',
         format: 'txt',
-        description: 'Stoic teachings on living a good life',
+        description: 'Stoic teachings on living a good life, all four books',
       },
       {
         id: 'epictetus-enchiridion',
@@ -209,17 +209,10 @@ export const stoicPhilosophers = {
     textSources: [
       {
         id: 'seneca-letters',
-        title: 'Letters from a Stoic',
+        title: 'Letters from a Stoic (selected letters)',
         url: 'https://ia801500.us.archive.org/10/items/in.ernet.dli.2015.65471/2015.65471.Letters-From-A-Stoic_djvu.txt',
         format: 'txt',
-        description: 'Moral letters on Stoic wisdom',
-      },
-      {
-        id: 'seneca-shortness-life',
-        title: 'On the Shortness of Life',
-        url: 'https://www.gutenberg.org/ebooks/64576.txt.utf-8',
-        format: 'txt',
-        description: 'Essay on the proper use of time',
+        description: 'Selected moral letters on Stoic wisdom',
       },
       {
         id: 'seneca-dialogues-complete',

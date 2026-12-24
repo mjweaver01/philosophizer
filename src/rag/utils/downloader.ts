@@ -72,6 +72,36 @@ function cleanGutenbergText(text: string): string {
 }
 
 /**
+ * Clean CCEL text by removing the indexes and reference links after the work
+ */
+function cleanCcelText(text: string): string {
+  const content = text.replace(/\r\n/g, '\n');
+  const indexes = content.search(/\n[ \t]*_{20,}\s+Indexes\s+_{20,}/);
+  const colophon = content.search(
+    /\n[ \t]*This document is from the Christian Classics Ethereal/
+  );
+  const end = indexes !== -1 ? indexes : colophon;
+
+  return (end !== -1 ? content.substring(0, end) : content).trim();
+}
+
+/**
+ * Clean Internet Classics Archive text. Some files are saved copies of a web
+ * page, with a banner in front of the <pre> block that holds the work.
+ */
+function cleanClassicsArchiveText(text: string): string {
+  let content = text.replace(/\r\n/g, '\n');
+
+  const pre = content.match(/<pre>([\s\S]*?)(?:<\/pre>|$)/i);
+  if (/^\s*</.test(content) && pre) {
+    content = pre[1]!;
+  }
+
+  const footer = content.search(/\n-{20,}\s+Copyright statement:/);
+  return (footer !== -1 ? content.substring(0, footer) : content).trim();
+}
+
+/**
  * Download a single text source
  */
 export async function downloadText(
@@ -112,9 +142,13 @@ export async function downloadText(
     } else {
       let text = await response.text();
 
-      // Clean Gutenberg texts
+      // Remove text around the work that the source site adds
       if (source.url.includes('gutenberg.org')) {
         text = cleanGutenbergText(text);
+      } else if (source.url.includes('ccel.org')) {
+        text = cleanCcelText(text);
+      } else if (source.url.includes('classics.mit.edu')) {
+        text = cleanClassicsArchiveText(text);
       }
 
       // Write to file
