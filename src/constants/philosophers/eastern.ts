@@ -177,7 +177,7 @@ export const easternPhilosophers = {
       {
         id: 'buddha-questions-milinda',
         title: 'The Questions of King Milinda',
-        url: 'https://www.gutenberg.org/cache/epub/35895/pg35895.txt',
+        url: 'https://archive.org/download/questionsofkingm01davi/questionsofkingm01davi_djvu.txt',
         format: 'txt',
         description: 'Dialogue on Buddhist philosophy between sage and king',
       },
