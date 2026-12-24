@@ -541,19 +541,19 @@ export const jewishPhilosophers = {
       // They were transmitted orally and written down by his student Chaim Vital
       {
         id: 'the-gate-of-reincarnations',
-        title: 'The Gate of Reincarnations',
-        url: 'https://archive.org/stream/the-gate-of-reincarnations-eng/The%20Gate%20of%20reincarnations%20Eng_djvu.txt',
+        title: 'The Gate of Reincarnations (lessons on Shaar HaGilgulim)',
+        url: 'https://archive.org/download/the-gate-of-reincarnations-eng/The%20Gate%20of%20reincarnations%20Eng_djvu.txt',
         format: 'txt',
         description:
-          'The Gate of Reincarnations is a book of Jewish mysticism by Chaim Vital',
+          "Lessons by Rabbi Michael ben Pesach on the Ari's teaching, recorded by Chaim Vital",
       },
       {
         id: 'pri-etz-chaim',
-        title: 'Pri Etz Chaim (Fruit of the Tree of Life)',
+        title: 'Pri Etz Chaim (opening lesson)',
         url: 'https://dn790002.ca.archive.org/0/items/pri-etz-chaim-eng/Pri_Etz_Chaim_eng_djvu.txt',
         format: 'txt',
         description:
-          'Pri Etz Chaim is a book of Jewish mysticism by Chaim Vital',
+          "Rabbi Michael ben Pesach's first lesson on the book by Chaim Vital",
       },
     ],
     keyExcerpts: [
@@ -652,10 +652,11 @@ export const jewishPhilosophers = {
       // Partial translations and secondary sources are available
       {
         id: 'zohar',
-        title: 'The Zohar',
+        title: 'The Zohar: Annotations to the Ashlag Commentary',
         url: 'https://dn790002.ca.archive.org/0/items/THEZOHAR_201906/THE%20ZOHAR_djvu.txt',
         format: 'txt',
-        description: 'The Zohar is a book of Jewish mysticism',
+        description:
+          'Introduction and commentary by Michael Laitman, with excerpts',
       },
     ],
     keyExcerpts: [

@@ -60,6 +60,7 @@ export const christianPhilosophers = {
       {
         id: 'bible-kjv-complete',
         title: 'King James Bible (Complete)',
+        author: 'King James Version',
         url: 'https://www.gutenberg.org/cache/epub/10/pg10.txt',
         format: 'txt',
         description: 'Complete King James Version including all epistles',
@@ -174,9 +175,17 @@ export const christianPhilosophers = {
           'Systematic theology covering God, creation, fall, and restoration',
       },
       {
+        id: 'origen-writings-vol1',
+        title:
+          'The Writings of Origen, Vol. 1 (On First Principles, Letters, Against Celsus Book I)',
+        url: 'https://www.gutenberg.org/cache/epub/70561/pg70561.txt',
+        format: 'txt',
+        description: 'Crombie translation; opens the defense against Celsus',
+      },
+      {
         id: 'origen-against-celsus',
-        title: 'Against Celsus (Contra Celsum)',
-        url: 'https://archive.org/download/bim_eighteenth-century_contra-celsum-english_origen_1710/bim_eighteenth-century_contra-celsum-english_origen_1710_djvu.txt',
+        title: 'Against Celsus (Contra Celsum), Books II-VIII',
+        url: 'https://www.gutenberg.org/cache/epub/70693/pg70693.txt',
         format: 'txt',
         description: 'Defense of Christianity against pagan philosopher Celsus',
       },
@@ -290,7 +299,7 @@ export const christianPhilosophers = {
         id: 'gregory-nyssa-great-catechism',
         title: 'The Great Catechism',
         url: 'https://www.documentacatholicaomnia.eu/03d/0330-0395,_Gregorius_Nyssenus,_Oratio_catechetica_magna_[Schaff],_EN.pdf',
-        format: 'txt',
+        format: 'pdf',
         description: 'Systematic presentation of Christian doctrine',
       },
       {
@@ -390,10 +399,17 @@ export const christianPhilosophers = {
       },
       {
         id: 'augustine-city-of-god',
-        title: 'City of God',
+        title: 'City of God, Vol. 1 (Books I-XIII)',
         url: 'https://www.gutenberg.org/cache/epub/45304/pg45304.txt',
         format: 'txt',
         description: 'Masterwork on Christianity and society',
+      },
+      {
+        id: 'augustine-city-of-god-vol2',
+        title: 'City of God, Vol. 2 (Books XIV-XXII)',
+        url: 'https://www.gutenberg.org/cache/epub/45305/pg45305.txt',
+        format: 'txt',
+        description: 'The two cities, their history and their ends',
       },
       {
         id: 'augustine-enchiridion',
@@ -652,13 +668,6 @@ export const christianPhilosophers = {
         description: 'Additional treatises and writings',
       },
       {
-        id: 'luther-good-works',
-        title: 'A Treatise on Good Works',
-        url: 'https://www.gutenberg.org/cache/epub/418/pg418.txt',
-        format: 'txt',
-        description: 'On the nature of good works in Christian faith',
-      },
-      {
         id: 'luther-translating',
         title: 'An Open Letter on Translating',
         url: 'https://www.gutenberg.org/cache/epub/272/pg272.txt',
@@ -675,7 +684,7 @@ export const christianPhilosophers = {
       {
         id: 'luther-table-talk',
         title: 'Table Talk',
-        url: 'https://www.gutenberg.org/cache/epub/9841/pg9841.txt',
+        url: 'https://ccel.org/ccel/l/luther/tabletalk/cache/tabletalk.txt',
         format: 'txt',
         description: "Luther's informal conversations on theology and life",
       },
@@ -1021,11 +1030,18 @@ export const christianPhilosophers = {
     ],
     textSources: [
       {
-        id: 'melanchthon-loci-communes',
-        title: 'Loci Communes (Common Places)',
-        url: 'https://dn710300.ca.archive.org/0/items/bub_gb_y7M_AAAAYAAJ/bub_gb_y7M_AAAAYAAJ_djvu.txt',
+        id: 'melanchthon-augsburg-confession',
+        title: 'The Augsburg Confession',
+        url: 'https://www.gutenberg.org/cache/epub/275/pg275.txt',
         format: 'txt',
-        description: 'First systematic theology of the Reformation',
+        description: 'The Lutheran confession of 1530, drafted by Melanchthon',
+      },
+      {
+        id: 'melanchthon-apology',
+        title: 'The Apology of the Augsburg Confession',
+        url: 'https://www.gutenberg.org/cache/epub/6744/pg6744.txt',
+        format: 'txt',
+        description: "Melanchthon's defense of justification by faith",
       },
     ],
     keyExcerpts: [
@@ -1099,10 +1115,10 @@ export const christianPhilosophers = {
     textSources: [
       {
         id: 'wesley-sermons-vol1',
-        title: 'Sermons on Several Occasions, Volume 1',
-        url: 'https://archive.org/download/bim_eighteenth-century_sermons-on-several-occas_wesley-john_1746_1/bim_eighteenth-century_sermons-on-several-occas_wesley-john_1746_1_djvu.txt',
+        title: 'Sermons on Several Occasions',
+        url: 'https://ccel.org/ccel/w/wesley/sermons/cache/sermons.txt',
         format: 'txt',
-        description: "Wesley's foundational sermons on Methodist doctrine",
+        description: "Wesley's 141 sermons on Methodist doctrine",
       },
       {
         id: 'wesley-journal',
@@ -1721,11 +1737,11 @@ export const christianPhilosophers = {
         description: 'Practical devotional writings on regeneration',
       },
       {
-        id: 'boehme-aurora',
-        title: 'Aurora',
-        url: 'https://www.gutenberg.org/cache/epub/58164/pg58164.txt',
+        id: 'boehme-confessions',
+        title: 'The Confessions of Jacob Boehme',
+        url: 'https://archive.org/download/confessionsofjac00bohmiala/confessionsofjac00bohmiala_djvu.txt',
         format: 'txt',
-        description: "Böhme's first and foundational work",
+        description: 'Böhme on his own inner life, gathered from his works',
       },
     ],
     keyExcerpts: [

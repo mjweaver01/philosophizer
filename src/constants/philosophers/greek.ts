@@ -91,11 +91,39 @@ export const greekPhilosophers = {
         description: 'The art of persuasion',
       },
       {
-        id: 'aristotle-organon',
-        title: 'The Organon (Logic)',
-        url: 'https://dn790001.ca.archive.org/0/items/organonorlogica00porpgoog/organonorlogica00porpgoog_djvu.txt',
+        id: 'aristotle-on-interpretation',
+        title: 'On Interpretation',
+        url: 'https://classics.mit.edu/Aristotle/interpretation.mb.txt',
         format: 'txt',
-        description: "Aristotle's works on logic",
+        description: 'Organon: propositions, truth and contradiction',
+      },
+      {
+        id: 'aristotle-prior-analytics',
+        title: 'Prior Analytics',
+        url: 'https://classics.mit.edu/Aristotle/prior.mb.txt',
+        format: 'txt',
+        description: 'Organon: the theory of the syllogism',
+      },
+      {
+        id: 'aristotle-posterior-analytics',
+        title: 'Posterior Analytics',
+        url: 'https://classics.mit.edu/Aristotle/posterior.mb.txt',
+        format: 'txt',
+        description: 'Organon: demonstration and scientific knowledge',
+      },
+      {
+        id: 'aristotle-topics',
+        title: 'Topics',
+        url: 'https://classics.mit.edu/Aristotle/topics.mb.txt',
+        format: 'txt',
+        description: 'Organon: the art of dialectical argument',
+      },
+      {
+        id: 'aristotle-sophistical-refutations',
+        title: 'On Sophistical Refutations',
+        url: 'https://classics.mit.edu/Aristotle/sophist_refut.mb.txt',
+        format: 'txt',
+        description: 'Organon: fallacies and how to answer them',
       },
       {
         id: 'aristotle-metaphysics',
@@ -107,7 +135,7 @@ export const greekPhilosophers = {
       {
         id: 'aristotle-de-anima',
         title: 'De Anima (On the Soul)',
-        url: 'https://ia601602.us.archive.org/22/items/aristotledeanim00hickgoog/aristotledeanim00hickgoog_djvu.txt',
+        url: 'https://classics.mit.edu/Aristotle/soul.mb.txt',
         format: 'txt',
         description: 'Treatise on the nature of the soul and psychology',
       },
@@ -499,6 +527,7 @@ export const greekPhilosophers = {
       {
         id: 'xenophon-memorabilia',
         title: 'Memorabilia',
+        author: 'Xenophon',
         url: 'https://www.gutenberg.org/cache/epub/1177/pg1177.txt',
         format: 'txt',
         description: "Xenophon's recollections of Socrates",
@@ -597,10 +626,12 @@ export const greekPhilosophers = {
       },
       {
         id: 'presocratics-collection',
-        title: 'Early Greek Philosophy (including Heraclitus)',
+        title: 'The Presocratic Philosophers',
+        author: 'G. S. Kirk and J. E. Raven',
         url: 'https://archive.org/download/presocraticphilo033229mbp/presocraticphilo033229mbp_djvu.txt',
         format: 'txt',
-        description: 'Translations and commentary on Pre-Socratic philosophers',
+        description:
+          'Critical history with a selection of texts, Heraclitus included',
       },
     ],
     keyExcerpts: [
@@ -714,13 +745,6 @@ export const greekPhilosophers = {
         url: 'https://dn790007.ca.archive.org/0/items/fragmentsofparme00parm/fragmentsofparme00parm_djvu.txt',
         format: 'txt',
         description: 'Surviving fragments of the philosophical poem On Nature',
-      },
-      {
-        id: 'plato-parmenides-dialogue',
-        title: "Plato's Parmenides",
-        url: 'https://www.gutenberg.org/cache/epub/1687/pg1687.txt',
-        format: 'txt',
-        description: "Plato's dialogue examining Parmenides' philosophy",
       },
     ],
     keyExcerpts: [

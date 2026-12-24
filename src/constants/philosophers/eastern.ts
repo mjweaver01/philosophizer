@@ -69,7 +69,7 @@ export const easternPhilosophers = {
       {
         id: 'confucius-great-learning',
         title: 'The Great Learning',
-        url: 'https://dn790006.ca.archive.org/0/items/fourbooksconfuci00leggiala/fourbooksconfuci00leggiala_djvu.txt',
+        url: 'https://classics.mit.edu/Confucius/learning.1b.txt',
         format: 'txt',
         description: 'Confucian text on self-cultivation and governance',
       },
@@ -272,10 +272,18 @@ export const easternPhilosophers = {
       },
       {
         id: 'gita-mahabharata',
-        title: 'The Mahabharata (containing the Gita)',
+        title: 'The Mahabharata, Vol. 1 (Books 1-3)',
         url: 'https://www.gutenberg.org/cache/epub/15474/pg15474.txt',
         format: 'txt',
-        description: 'The great Indian epic containing the Bhagavad Gita',
+        description: 'The great Indian epic, opening books',
+      },
+      {
+        id: 'gita-mahabharata-vol2',
+        title:
+          'The Mahabharata, Vol. 2 (Books 4-7, containing the Bhagavad Gita)',
+        url: 'https://www.gutenberg.org/cache/epub/15475/pg15475.txt',
+        format: 'txt',
+        description: 'The great Indian epic, with the Gita in Book 6',
       },
     ],
     keyExcerpts: [
@@ -480,13 +488,6 @@ export const easternPhilosophers = {
         url: 'https://www.gutenberg.org/cache/epub/59709/pg59709.txt',
         format: 'txt',
         description: 'Translation of the Zhuangzi with commentary',
-      },
-      {
-        id: 'zhuangzi-giles',
-        title: 'Chuang Tzu (Giles translation)',
-        url: 'https://dn790009.ca.archive.org/0/items/chuangtzutaoistphilosopherchinesemysticherbertgilesa._878_E/Chuang%20Tzu%20Taoist%20Philosopher%20%26%20Chinese%20Mystic%20Herbert%20Giles%20A._djvu.txt',
-        format: 'txt',
-        description: 'Classic translation by Herbert Giles',
       },
     ],
     keyExcerpts: [

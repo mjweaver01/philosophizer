@@ -31,7 +31,7 @@ export const TEXT_SOURCES: TextSource[] = getAllTextSources().map(source => {
   return {
     id: source.id,
     title: source.title,
-    author: philosopher?.name || source.philosopher,
+    author: source.author || philosopher?.name || source.philosopher,
     philosopher: source.philosopher,
     url: source.url,
     format: source.format,
