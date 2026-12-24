@@ -23,7 +23,7 @@ export async function generateQuestions(chunkText: string): Promise<string[]> {
       throw new Error(`Model provider '${LLM_MODEL}' is not available`);
     }
 
-    const userPrompt = `Text:\n${chunkText}\n\nGenerate ${QUESTIONS_PER_CHUNK} questions that this text would answer:`;
+    const userPrompt = `Text:\n${chunkText}\n\nGenerate ${QUESTIONS_PER_CHUNK} questions that this text would answer: /no_think`;
 
     const result = await generateText({
       model: modelProvider.model,
