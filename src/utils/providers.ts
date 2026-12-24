@@ -46,12 +46,12 @@ const checkApiKey = (key: string | undefined, provider: string): boolean => {
 /**
  * Helper to create Anthropic models with adaptive thinking.
  *
- * Current Claude models (Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.2) reject a
+ * Current Claude models (Opus 5.6, Sonnet 5.6, Haiku 5.5, Fable 5.2) reject a
  * fixed thinking budget, so the model decides how much to think. `display:
  * 'summarized'` asks for a readable summary of the reasoning, which the
  * frontend shows as thinking blocks (the API default is to omit it).
  *
- * @param modelId - The Anthropic model ID (e.g., 'claude-sonnet-5-5')
+ * @param modelId - The Anthropic model ID (e.g., 'claude-sonnet-5-6')
  * @returns A language model configured with adaptive thinking
  */
 function createAnthropicModelWithThinking(modelId: string): LanguageModel {
@@ -128,8 +128,8 @@ const LEGACY_MODEL_IDS: Record<string, string> = {
   'gpt-5-mini': 'gpt-6.1-terra',
   'gpt-5-chat': 'gpt-6.2-sol',
   'gpt-5.5': 'gpt-6.3-astra',
-  'claude-4.6-sonnet': 'claude-5.5-sonnet',
-  'claude-4.7-opus': 'claude-5.5-opus',
+  'claude-4.6-sonnet': 'claude-5.6-sonnet',
+  'claude-4.7-opus': 'claude-5.6-opus',
   'qwen/qwen3.5-2b': 'qwen3.5-2b',
 };
 
@@ -195,19 +195,19 @@ async function initializeModelProviders() {
       defaultSystemPrompt,
     },
     {
-      id: 'claude-5.5-sonnet',
-      name: 'Claude Sonnet 5.5 (Anthropic)',
+      id: 'claude-5.6-sonnet',
+      name: 'Claude Sonnet 5.6 (Anthropic)',
       available: anthropicAvailable,
-      model: createAnthropicModelWithThinking('claude-sonnet-5-5'),
+      model: createAnthropicModelWithThinking('claude-sonnet-5-6'),
       // per 1M tokens - verified Dec 2026
       costPerToken: { prompt: 2, completion: 10 },
       defaultSystemPrompt,
     },
     {
-      id: 'claude-5.5-opus',
-      name: 'Claude Opus 5.5 (Anthropic)',
+      id: 'claude-5.6-opus',
+      name: 'Claude Opus 5.6 (Anthropic)',
       available: anthropicAvailable,
-      model: createAnthropicModelWithThinking('claude-opus-5-5'),
+      model: createAnthropicModelWithThinking('claude-opus-5-6'),
       // per 1M tokens - verified Dec 2026
       costPerToken: { prompt: 4, completion: 20 },
       defaultSystemPrompt,
