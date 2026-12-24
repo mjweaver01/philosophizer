@@ -790,7 +790,7 @@ export const christianPhilosophers = {
       {
         id: 'calvin-institutes-vol1',
         title: 'Institutes of the Christian Religion, Vol. 1',
-        url: 'https://www.gutenberg.org/cache/epub/45315/pg45315.txt',
+        url: 'https://www.gutenberg.org/ebooks/45001.txt.utf-8',
         format: 'txt',
         description:
           'Foundational systematic theology of Reformed Christianity',
@@ -798,7 +798,7 @@ export const christianPhilosophers = {
       {
         id: 'calvin-institutes-vol2',
         title: 'Institutes of the Christian Religion, Vol. 2',
-        url: 'https://www.gutenberg.org/cache/epub/45001/pg45001.txt',
+        url: 'https://www.gutenberg.org/ebooks/64392.txt.utf-8',
         format: 'txt',
         description:
           'Continuation of the Institutes covering church and sacraments',
@@ -1107,14 +1107,14 @@ export const christianPhilosophers = {
       {
         id: 'wesley-journal',
         title: 'The Journal of John Wesley',
-        url: 'https://www.gutenberg.org/cache/epub/2520/pg2520.txt',
+        url: 'https://ccel.org/ccel/w/wesley/journal/cache/journal.txt',
         format: 'txt',
         description: "Wesley's famous diary of his ministry and spiritual life",
       },
       {
         id: 'wesley-christian-perfection',
         title: 'A Plain Account of Christian Perfection',
-        url: 'https://www.gutenberg.org/cache/epub/26720/pg26720.txt',
+        url: 'https://ccel.org/ccel/w/wesley/perfection/cache/perfection.txt',
         format: 'txt',
         description: "Wesley's mature statement on holiness and sanctification",
       },
@@ -1294,14 +1294,14 @@ export const christianPhilosophers = {
       {
         id: 'edwards-religious-affections',
         title: 'A Treatise Concerning Religious Affections',
-        url: 'https://www.gutenberg.org/cache/epub/17659/pg17659.txt',
+        url: 'https://ccel.org/ccel/e/edwards/affections/cache/affections.txt',
         format: 'txt',
         description: "Edwards' analysis of true vs. false religious experience",
       },
       {
         id: 'edwards-freedom-will',
         title: 'Freedom of the Will',
-        url: 'https://www.gutenberg.org/cache/epub/17660/pg17660.txt',
+        url: 'https://ccel.org/ccel/e/edwards/will/cache/will.txt',
         format: 'txt',
         description:
           'Philosophical defense of divine sovereignty and human responsibility',
@@ -1309,14 +1309,14 @@ export const christianPhilosophers = {
       {
         id: 'edwards-works-vol1',
         title: 'The Works of Jonathan Edwards, Vol. 1',
-        url: 'https://www.gutenberg.org/cache/epub/57463/pg57463.txt',
+        url: 'https://ccel.org/ccel/e/edwards/works1/cache/works1.txt',
         format: 'txt',
         description: 'Collection including sermons and treatises',
       },
       {
         id: 'edwards-works-vol2',
         title: 'The Works of Jonathan Edwards, Vol. 2',
-        url: 'https://www.gutenberg.org/cache/epub/57466/pg57466.txt',
+        url: 'https://ccel.org/ccel/e/edwards/works2/cache/works2.txt',
         format: 'txt',
         description: 'Additional sermons and theological writings',
       },
@@ -1396,35 +1396,35 @@ export const christianPhilosophers = {
       {
         id: 'spurgeon-lectures-students',
         title: 'Lectures to My Students',
-        url: 'https://www.gutenberg.org/cache/epub/29199/pg29199.txt',
+        url: 'https://archive.org/download/lecturestomystu00spuruoft/lecturestomystu00spuruoft_djvu.txt',
         format: 'txt',
         description: 'Practical wisdom for preachers and pastors',
       },
       {
         id: 'spurgeon-all-of-grace',
         title: 'All of Grace',
-        url: 'https://www.gutenberg.org/cache/epub/5657/pg5657.txt',
+        url: 'https://ccel.org/ccel/s/spurgeon/grace/cache/grace.txt',
         format: 'txt',
         description: 'Evangelistic explanation of salvation by grace',
       },
       {
         id: 'spurgeon-john-ploughman',
         title: "John Ploughman's Talk",
-        url: 'https://www.gutenberg.org/cache/epub/15645/pg15645.txt',
+        url: 'https://archive.org/download/johnploughmanst00spurgoog/johnploughmanst00spurgoog_djvu.txt',
         format: 'txt',
         description: 'Practical Christian wisdom in plain language',
       },
       {
         id: 'spurgeon-treasury-david-vol1',
         title: 'The Treasury of David, Vol. 1',
-        url: 'https://www.gutenberg.org/cache/epub/14420/pg14420.txt',
+        url: 'https://archive.org/download/thetreasuryofdav01spuruoft/thetreasuryofdav01spuruoft_djvu.txt',
         format: 'txt',
         description: 'Comprehensive commentary on the Psalms',
       },
       {
         id: 'spurgeon-morning-evening',
         title: 'Morning and Evening: Daily Readings',
-        url: 'https://ia801302.us.archive.org/34/items/morning_evening_1105_librivox/morning_evening_1105_djvu.txt',
+        url: 'https://ccel.org/ccel/s/spurgeon/morneve/cache/morneve.txt',
         format: 'txt',
         description: 'Daily devotional readings for morning and evening',
       },
@@ -1608,7 +1608,7 @@ export const christianPhilosophers = {
       {
         id: 'eckhart-sermons',
         title: "Meister Eckhart's Sermons",
-        url: 'https://ccel.org/ccel/eckhart/sermons.txt',
+        url: 'https://www.ccel.org/ccel/e/eckhart/sermons/cache/sermons.txt',
         format: 'txt',
         description: "Collection of Eckhart's mystical sermons",
       },
@@ -1709,14 +1709,14 @@ export const christianPhilosophers = {
       {
         id: 'boehme-signature',
         title: 'The Signature of All Things',
-        url: 'https://www.gutenberg.org/cache/epub/57753/pg57753.txt',
+        url: 'https://archive.org/download/signaturarerumor00bhme/signaturarerumor00bhme_djvu.txt',
         format: 'txt',
         description: 'On the inner essence of things revealed in nature',
       },
       {
         id: 'boehme-way-to-christ',
         title: 'The Way to Christ',
-        url: 'https://www.gutenberg.org/cache/epub/58062/pg58062.txt',
+        url: 'https://www.ccel.org/ccel/b/boehme/waytochrist/cache/waytochrist.txt',
         format: 'txt',
         description: 'Practical devotional writings on regeneration',
       },
@@ -1833,7 +1833,7 @@ export const christianPhilosophers = {
       {
         id: 'teresa-interior-castle',
         title: 'The Interior Castle',
-        url: 'https://dn790008.ca.archive.org/0/items/interiorcastleor00tere/interiorcastleor00tere_djvu.txt',
+        url: 'https://ccel.org/ccel/t/teresa/castle2/cache/castle2.txt',
         format: 'txt',
         description: 'Masterwork on the seven mansions of the soul',
       },

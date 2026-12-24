@@ -75,7 +75,7 @@ export const modernPhilosophers = {
       {
         id: 'descartes-meditations',
         title: 'Meditations on First Philosophy',
-        url: 'https://dn720002.ca.archive.org/0/items/the-blackwell-guide-to-descartes-meditations/The%20Blackwell%20guide%20to%20Descartes%27%20Meditations_djvu.txt',
+        url: 'https://gutenberg.org/cache/epub/70091/pg70091.txt',
         format: 'txt',
         description: 'Foundational work establishing the cogito and dualism',
       },
