@@ -8,7 +8,10 @@ import { TEXT_SOURCES } from '../rag/sources';
 import { createChunksWithMetadata } from '../rag/utils/chunker';
 import { readDownloadedText } from '../rag/utils/downloader';
 import { addChunks } from '../rag/utils/vectorStore';
-import { generateQuestions } from '../rag/utils/questionGenerator';
+import {
+  generateQuestions,
+  getIndexingModel,
+} from '../rag/utils/questionGenerator';
 import { embed, embedMany } from 'ai';
 import { EMBEDDING_MODEL } from '../utils/providers';
 import { getSystemPrompt } from '../constants/prompts';
@@ -130,7 +133,11 @@ export const reseedRAG = async (req: Request) => {
     let successCount = 0;
     let failCount = 0;
 
+    // Check the model setting before anything is cleared
+    const indexingModel = await getIndexingModel();
+
     logs.push('Starting RAG re-seed operation...');
+    logs.push(`Questions written by: ${indexingModel.name}`);
     logs.push(`Processing ${TEXT_SOURCES.length} text sources`);
 
     // Clear existing data

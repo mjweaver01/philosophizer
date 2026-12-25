@@ -32,7 +32,7 @@ import {
   getIndexedChunkIndices,
   getSourceChunkCount,
 } from './utils/vectorStore';
-import { generateQuestions } from './utils/questionGenerator';
+import { generateQuestions, getIndexingModel } from './utils/questionGenerator';
 import { embed, embedMany } from 'ai';
 import { EMBEDDING_MODEL } from '../utils/providers';
 import 'dotenv/config';
@@ -239,6 +239,10 @@ async function main() {
     }
     return;
   }
+
+  // Check the model setting before anything is cleared or indexed
+  const indexingModel = await getIndexingModel();
+  console.log(`\n❓ Questions written by: ${indexingModel.name}`);
 
   // Clear collection if requested (reset or clear)
   if (options.reset || options.clear) {

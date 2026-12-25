@@ -22,6 +22,8 @@ export interface ModelProvider {
   available: boolean;
   model: LanguageModel;
   defaultSystemPrompt: string;
+  /** Runs on this machine through LM Studio/Ollama */
+  local?: boolean;
   costPerToken?: {
     prompt: number; // Cost per 1M tokens
     completion: number; // Cost per 1M tokens
@@ -52,13 +54,20 @@ const checkApiKey = (key: string | undefined, provider: string): boolean => {
  * frontend shows as thinking blocks (the API default is to omit it).
  *
  * @param modelId - The Anthropic model ID (e.g., 'claude-sonnet-5-6')
+ * @param maxOutputTokens - Output limit per response, thinking included. Set it
+ *   for models the installed @ai-sdk/anthropic doesn't recognize, which it
+ *   would otherwise limit to 4096 tokens.
  * @returns A language model configured with adaptive thinking
  */
-function createAnthropicModelWithThinking(modelId: string): LanguageModel {
+function createAnthropicModelWithThinking(
+  modelId: string,
+  maxOutputTokens?: number
+): LanguageModel {
   const baseModel = anthropic(modelId);
 
   const withThinking = (options: any) => ({
     ...options,
+    maxOutputTokens: options.maxOutputTokens ?? maxOutputTokens,
     providerOptions: {
       ...options.providerOptions,
       anthropic: {
@@ -82,6 +91,9 @@ function createAnthropicModelWithThinking(modelId: string): LanguageModel {
     }
   ) as LanguageModel;
 }
+
+/** Output limit for Claude models newer than the installed Anthropic package */
+const NEW_CLAUDE_MAX_OUTPUT_TOKENS = 32000;
 
 /**
  * Chat models installed in LM Studio on the dev machine (`lms ls`).
@@ -221,7 +233,10 @@ async function initializeModelProviders() {
       id: 'claude-5.5-haiku',
       name: 'Claude Haiku 5.5 (Anthropic)',
       available: anthropicAvailable,
-      model: createAnthropicModelWithThinking('claude-haiku-5-5'),
+      model: createAnthropicModelWithThinking(
+        'claude-haiku-5-5',
+        NEW_CLAUDE_MAX_OUTPUT_TOKENS
+      ),
       // per 1M tokens (prompts up to 100K tokens) - verified Dec 2026
       costPerToken: { prompt: 0.1, completion: 0.5 },
       defaultSystemPrompt,
@@ -230,7 +245,10 @@ async function initializeModelProviders() {
       id: 'claude-5.6-sonnet',
       name: 'Claude Sonnet 5.6 (Anthropic)',
       available: anthropicAvailable,
-      model: createAnthropicModelWithThinking('claude-sonnet-5-6'),
+      model: createAnthropicModelWithThinking(
+        'claude-sonnet-5-6',
+        NEW_CLAUDE_MAX_OUTPUT_TOKENS
+      ),
       // per 1M tokens - verified Dec 2026
       costPerToken: { prompt: 2, completion: 10 },
       defaultSystemPrompt,
@@ -239,7 +257,10 @@ async function initializeModelProviders() {
       id: 'claude-5.6-opus',
       name: 'Claude Opus 5.6 (Anthropic)',
       available: anthropicAvailable,
-      model: createAnthropicModelWithThinking('claude-opus-5-6'),
+      model: createAnthropicModelWithThinking(
+        'claude-opus-5-6',
+        NEW_CLAUDE_MAX_OUTPUT_TOKENS
+      ),
       // per 1M tokens - verified Dec 2026
       costPerToken: { prompt: 4, completion: 20 },
       defaultSystemPrompt,
@@ -248,7 +269,10 @@ async function initializeModelProviders() {
       id: 'claude-5.2-fable',
       name: 'Claude Fable 5.2 (Anthropic)',
       available: anthropicAvailable,
-      model: createAnthropicModelWithThinking('claude-fable-5-2'),
+      model: createAnthropicModelWithThinking(
+        'claude-fable-5-2',
+        NEW_CLAUDE_MAX_OUTPUT_TOKENS
+      ),
       // per 1M tokens - verified Dec 2026
       costPerToken: { prompt: 8, completion: 40 },
       defaultSystemPrompt,
@@ -260,6 +284,7 @@ async function initializeModelProviders() {
           available: true,
           model: lmstudio(id),
           defaultSystemPrompt,
+          local: true,
           costPerToken: { prompt: 0, completion: 0 },
         }))
       : []),
