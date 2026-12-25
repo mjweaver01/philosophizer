@@ -3,6 +3,8 @@ import type { AgentRequest } from '../types';
 import { createAgent } from '../utils/agent';
 import { requireAuth } from '../middleware/auth';
 import { getPhilosopher } from '../constants/philosophers';
+import { CHAT_HISTORY_MAX_TOKENS } from '../constants/providers';
+import { prepareChatHistory } from '../utils/chatHistory';
 
 interface AgentRequestWithConversation extends AgentRequest {
   conversationId?: string;
@@ -89,6 +91,23 @@ export const agent = {
         };
       });
 
+      const history = prepareChatHistory(
+        formattedMessages,
+        CHAT_HISTORY_MAX_TOKENS
+      );
+
+      if (history.length === 0) {
+        return new Response(
+          JSON.stringify({
+            error: 'No usable messages in the chat history',
+          }),
+          {
+            status: 400,
+            headers: { 'Content-Type': 'application/json' },
+          }
+        );
+      }
+
       const philosopherInfo = validatedPhilosopherIds
         ? Array.isArray(validatedPhilosopherIds)
           ? `focused: ${validatedPhilosopherIds.join(', ')}`
@@ -96,11 +115,11 @@ export const agent = {
         : '';
 
       console.log(
-        `[Agent] Creating agent with ${formattedMessages.length} messages${body.conversationId ? ` (conversation: ${body.conversationId})` : ''}${philosopherInfo ? ` (${philosopherInfo})` : ''}${body.modelId ? ` (model: ${body.modelId})` : ''}`
+        `[Agent] Creating agent with ${history.length} of ${formattedMessages.length} messages${body.conversationId ? ` (conversation: ${body.conversationId})` : ''}${philosopherInfo ? ` (${philosopherInfo})` : ''}${body.modelId ? ` (model: ${body.modelId})` : ''}`
       );
 
       const agent = await createAgent(
-        formattedMessages,
+        history,
         user.id,
         body.conversationId,
         validatedPhilosopherIds,
@@ -109,7 +128,7 @@ export const agent = {
 
       return createAgentUIStreamResponse({
         agent,
-        uiMessages: formattedMessages,
+        uiMessages: history,
         abortSignal: req.signal,
         onStepFinish: step => {
           if (process.env.AGENT_DEBUG_STEPS === '1') {
