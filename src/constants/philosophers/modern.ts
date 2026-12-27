@@ -99,22 +99,27 @@ export const modernPhilosophers = {
       {
         work: 'Meditations, Second Meditation',
         passage:
-          'I am, I exist—that is certain. But for how long? For as long as I am thinking. For it could be that, if I totally ceased from thinking, I should totally cease to exist.',
+          'I am, I exist—that is certain. But for how long? For as long as I am thinking. For it could be that were I totally to cease from thinking, I should totally cease to exist.',
         context: 'The cogito argument',
       },
       {
         work: 'Discourse on Method, Part IV',
         passage:
-          'I think, therefore I am was so certain and so evident that all the most extravagant suppositions of the skeptics were not capable of shaking it.',
+          'I observed that this truth, I think, therefore I am (COGITO ERGO SUM), was so certain and of such evidence that no ground of doubt, however extravagant, could be alleged by the sceptics capable of shaking it.',
         context: 'The famous cogito statement',
       },
     ],
     famousQuotes: [
+      // Discourse on the Method, Part IV, trans. John Veitch
       'I think, therefore I am.',
-      'Doubt is the origin of wisdom.',
-      'The reading of all good books is like a conversation with the finest minds of past centuries.',
-      'It is not enough to have a good mind; the main thing is to use it well.',
-      'If you would be a real seeker after truth, it is necessary that at least once in your life you doubt, as far as possible, all things.',
+      // Discourse on the Method, Part II, trans. John Veitch
+      'The first was never to accept anything for true which I did not clearly know to be such; that is to say, carefully to avoid precipitancy and prejudice.',
+      // Discourse on the Method, Part I, trans. John Veitch
+      'The perusal of all excellent books is, as it were, to interview with the noblest men of past ages, who have written them.',
+      // Discourse on the Method, Part I, trans. John Veitch
+      'To be possessed of a vigorous mind is not enough; the prime requisite is rightly to apply it.',
+      // Principles of Philosophy I.1, trans. John Veitch
+      'In order to seek truth, it is necessary once in the course of our life, to doubt, as far as possible, of all things.',
     ],
     areasOfExpertise: [
       'epistemology',
@@ -221,12 +226,12 @@ export const modernPhilosophers = {
       {
         work: 'Ethics, Part I, Definition 3',
         passage:
-          'By substance I understand that which is in itself and is conceived through itself.',
+          'By substance, I mean that which is in itself, and is conceived through itself.',
         context: 'Definition of substance',
       },
       {
         work: 'Ethics, Part I, Proposition 14',
-        passage: 'Besides God, no substance can be or be conceived.',
+        passage: 'Besides God no substance can be granted or conceived.',
         context: 'The uniqueness of substance',
       },
       {
@@ -236,12 +241,18 @@ export const modernPhilosophers = {
       },
     ],
     famousQuotes: [
-      'God or Nature (Deus sive Natura).',
-      'Freedom is the recognition of necessity.',
-      'He who loves God cannot strive that God should love him in return.',
+      // Ethics IV, Preface, trans. R. H. M. Elwes
+      'The eternal and infinite Being, which we call God or Nature, acts by the same necessity as that whereby it exists.',
+      // Ethics I, Definition 7, trans. R. H. M. Elwes
+      'That thing is called free, which exists solely by the necessity of its own nature, and of which the action is determined by itself alone.',
+      // Ethics V, Proposition 19, trans. R. H. M. Elwes
+      'He, who loves God, cannot endeavour that God should love him in return.',
+      // Ethics V, Proposition 42, Note, trans. R. H. M. Elwes
       'All things excellent are as difficult as they are rare.',
-      'Peace is not an absence of war, it is a virtue, a state of mind, a disposition for benevolence.',
-      'The highest activity a human being can attain is learning for understanding.',
+      // Political Treatise V.4, trans. A. H. Gosset
+      'Peace is not mere absence of war, but is a virtue that springs from force of character.',
+      // Ethics IV, Appendix 4, trans. R. H. M. Elwes
+      "In life it is before all things useful to perfect the understanding, or reason, as far as we can, and in this alone man's highest happiness or blessedness consists.",
     ],
     areasOfExpertise: [
       'rationalism',
@@ -357,21 +368,26 @@ export const modernPhilosophers = {
       {
         work: 'Essay Concerning Human Understanding, Book II, Ch. 1',
         passage:
-          'Let us then suppose the mind to be, as we say, white paper, void of all characters, without any ideas. How comes it to be furnished? To this I answer, in one word, from experience.',
+          'Let us then suppose the mind to be, as we say, white paper, void of all characters, without any ideas:—How comes it to be furnished? ... To this I answer, in one word, from EXPERIENCE.',
         context: 'The tabula rasa doctrine',
       },
       {
         work: 'Two Treatises, Second Treatise, §222',
         passage:
-          'Whenever the legislators endeavor to take away and destroy the property of the people... they put themselves into a state of war with the people.',
+          'Whenever the legislators endeavour to take away and destroy the property of the people, or to reduce them to slavery under arbitrary power, they put themselves into a state of war with the people',
         context: 'The right of revolution',
       },
     ],
     famousQuotes: [
+      // An Essay Concerning Human Understanding II.1.19
       "No man's knowledge here can go beyond his experience.",
+      // Two Treatises of Government II.6
       'All mankind... being all equal and independent, no one ought to harm another in his life, health, liberty or possessions.',
+      // Two Treatises of Government II.57
       'The end of law is not to abolish or restrain, but to preserve and enlarge freedom.',
-      'Reading furnishes the mind only with materials of knowledge; it is thinking that makes what we read ours.',
+      // Of the Conduct of the Understanding 20
+      'Reading furnishes the mind only with materials of knowledge, it is thinking makes what we read ours.',
+      // An Essay Concerning Human Understanding (Dedication)
       'New opinions are always suspected, and usually opposed, without any other reason but because they are not already common.',
     ],
     areasOfExpertise: [
@@ -482,9 +498,9 @@ export const modernPhilosophers = {
     ],
     keyExcerpts: [
       {
-        work: 'Enquiry Concerning Human Understanding, Section VII',
+        work: 'Enquiry Concerning Human Understanding, Section IV',
         passage:
-          'All inferences from experience suppose, as their foundation, that the future will resemble the past. To endeavor, therefore, the proof of this last supposition by probable arguments... must evidently be going in a circle.',
+          'All inferences from experience suppose, as their foundation, that the future will resemble the past, and that similar powers will be conjoined with similar sensible qualities. ... It is impossible, therefore, that any arguments from experience can prove this resemblance of the past to the future; since all these arguments are founded on the supposition of that resemblance.',
         context: 'The problem of induction',
       },
       {
@@ -501,10 +517,15 @@ export const modernPhilosophers = {
       },
     ],
     famousQuotes: [
+      // A Treatise of Human Nature II.3.3
       'Reason is, and ought only to be the slave of the passions.',
-      'Beauty in things exists merely in the mind which contemplates them.',
-      'A wise man proportions his belief to the evidence.',
-      'Custom is the great guide of human life.',
+      // Of the Standard of Taste (a view he reports, then qualifies)
+      'Beauty is no quality in things themselves: It exists merely in the mind which contemplates them.',
+      // An Enquiry Concerning Human Understanding X
+      'A wise man, therefore, proportions his belief to the evidence.',
+      // An Enquiry Concerning Human Understanding V
+      'Custom, then, is the great guide of human life.',
+      // A Treatise of Human Nature I.4.7
       'Generally speaking, the errors in religion are dangerous; those in philosophy only ridiculous.',
     ],
     areasOfExpertise: [
@@ -619,7 +640,7 @@ export const modernPhilosophers = {
       {
         work: 'Critique of Practical Reason (Conclusion)',
         passage:
-          'Two things fill the mind with ever new and increasing admiration and reverence: the starry heavens above me and the moral law within me.',
+          'Two things fill the mind with ever new and increasing admiration and awe, the oftener and the more steadily we reflect on them: the starry heavens above and the moral law within.',
         context: "Kant's famous reflection on nature and morality",
       },
       {
@@ -630,11 +651,16 @@ export const modernPhilosophers = {
       },
     ],
     famousQuotes: [
-      'Two things fill the mind with ever new and increasing admiration: the starry heavens above me and the moral law within me.',
+      // Critique of Practical Reason, Conclusion, trans. T. K. Abbott
+      'Two things fill the mind with ever new and increasing admiration and awe, the oftener and the more steadily we reflect on them: the starry heavens above and the moral law within.',
+      // Groundwork 4:421, trans. James W. Ellington
       'Act only according to that maxim whereby you can... will that it should become a universal law.',
-      'Dare to know! Have courage to use your own reason!',
-      'Out of the crooked timber of humanity, no straight thing was ever made.',
-      'Morality is not the doctrine of how we may make ourselves happy, but of how we may make ourselves worthy of happiness.',
+      // What Is Enlightenment?, trans. Mary C. Smith
+      'Dare to know! (Sapere aude.) "Have the courage to use your own understanding," is therefore the motto of the enlightenment.',
+      // Idea for a Universal History, Sixth Proposition
+      'From such crooked timber as humankind is made of nothing entirely straight can be made.',
+      // Critique of Practical Reason, trans. T. K. Abbott
+      'Morality is not properly the doctrine how we should make ourselves happy, but how we should become worthy of happiness.',
     ],
     areasOfExpertise: [
       'deontological ethics',
@@ -830,29 +856,35 @@ export const modernPhilosophers = {
       {
         work: 'The Gay Science, §125',
         passage:
-          '"God is dead. God remains dead. And we have killed him... Must we ourselves not become gods simply to appear worthy of it?"',
+          'God is dead! God remains dead! And we have killed him! ... Shall we not ourselves have to become Gods, merely to seem worthy of it?',
         context: "The famous proclamation of God's death",
       },
       {
         work: 'Thus Spoke Zarathustra (Prologue)',
         passage:
-          '"I teach you the overman. Man is something that shall be overcome... Man is a rope, tied between beast and overman—a rope over an abyss."',
+          'I teach you the Superman. Man is something that is to be surpassed. ... Man is a rope stretched between the animal and the Superman—a rope over an abyss.',
         context: 'Zarathustra introduces the Übermensch',
       },
       {
         work: 'Beyond Good and Evil, §146',
         passage:
-          'He who fights with monsters should look to it that he himself does not become a monster. And if you gaze long into an abyss, the abyss also gazes into you.',
+          'He who fights with monsters should be careful lest he thereby become a monster. And if thou gaze long into an abyss, the abyss will also gaze into thee.',
         context: 'Warning about the dangers of confronting evil',
       },
     ],
     famousQuotes: [
-      'He who has a why to live can bear almost any how.',
-      'That which does not kill us makes us stronger.',
+      // The Twilight of the Idols, Maxims and Missiles 12, trans. A. M. Ludovici
+      'If a man knows the wherefore of his existence, then the manner of it can take care of itself.',
+      // The Twilight of the Idols, Maxims and Missiles 8, trans. A. M. Ludovici
+      'That which does not kill me, makes me stronger.',
+      // The Twilight of the Idols, Maxims and Missiles 33, trans. A. M. Ludovici
       'Without music, life would be a mistake.',
-      'When you gaze long into an abyss, the abyss also gazes into you.',
-      'You must have chaos within you to give birth to a dancing star.',
-      'There are no facts, only interpretations.',
+      // Beyond Good and Evil 146, trans. Helen Zimmern
+      'If thou gaze long into an abyss, the abyss will also gaze into thee.',
+      // Thus Spake Zarathustra, Prologue, trans. Thomas Common
+      'One must still have chaos in one, to give birth to a dancing star.',
+      // The Will to Power 481 (unpublished notes), trans. A. M. Ludovici
+      'Facts are precisely what is lacking, all that exists consists of interpretations.',
     ],
     areasOfExpertise: [
       'critique of morality',
@@ -957,11 +989,16 @@ export const modernPhilosophers = {
       },
     ],
     famousQuotes: [
-      'Life can only be understood backwards; but it must be lived forwards.',
+      // Journals, 1843 (IV A 164)
+      'It is perfectly true, as the philosophers say, that life must be understood backwards. But they forget the other proposition, that it must be lived forwards.',
+      // The Concept of Anxiety, trans. Reidar Thomte, p. 61
       'Anxiety is the dizziness of freedom.',
-      'The most common form of despair is not being who you are.',
-      "To dare is to lose one's footing momentarily. Not to dare is to lose oneself.",
-      'Once you label me, you negate me.',
+      // The Sickness Unto Death, trans. Walter Lowrie
+      'To will to be that self which one truly is, is indeed the opposite of despair.',
+      // The Sickness Unto Death, trans. Walter Lowrie
+      "By not venturing, it is so dreadfully easy to lose that which it would be difficult to lose in even the most venturesome venture, and in any case never so easily, so completely as if it were nothing ... one's self.",
+      // The Sickness Unto Death, trans. Walter Lowrie
+      "The greatest danger, that of losing one's own self, may pass off as quietly as if it were nothing; every other loss, that of an arm, a leg, five dollars, a wife, etc., is sure to be noticed.",
     ],
     areasOfExpertise: [
       'existentialism',
@@ -1049,8 +1086,7 @@ export const modernPhilosophers = {
       },
       {
         work: "Man's Search for Meaning",
-        passage:
-          'Those who have a "why" to live, can bear with almost any "how."',
+        passage: 'He who has a why to live for can bear with almost any how.',
         context: 'Quoting Nietzsche to illustrate the power of meaning',
       },
       {
@@ -1061,12 +1097,14 @@ export const modernPhilosophers = {
       },
     ],
     famousQuotes: [
-      'He who has a why to live can bear almost any how.',
+      // Man's Search for Meaning, Part Two, trans. Ilse Lasch (an aside left out after "situation")
       'When we are no longer able to change a situation, we are challenged to change ourselves.',
-      "Everything can be taken from a man but one thing: the last of the human freedoms—to choose one's attitude.",
-      'Life is never made unbearable by circumstances, but only by lack of meaning and purpose.',
-      'Between stimulus and response there is a space. In that space is our power to choose our response.',
-      'Happiness cannot be pursued; it must ensue.',
+      // Man's Search for Meaning, Part One, trans. Ilse Lasch
+      "Everything can be taken from a man but one thing: the last of the human freedoms—to choose one's attitude in any given set of circumstances.",
+      // Man's Search for Meaning, Part One, trans. Ilse Lasch
+      'Woe to him who saw no more sense in his life, no aim, no purpose, and therefore no point in carrying on. He was soon lost.',
+      // Man's Search for Meaning, preface to the later editions
+      'For success, like happiness, cannot be pursued; it must ensue.',
     ],
     areasOfExpertise: [
       'logotherapy',

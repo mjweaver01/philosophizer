@@ -61,18 +61,23 @@ export const stoicPhilosophers = {
         context: 'Preparing for difficult people with equanimity',
       },
       {
-        work: 'Meditations, Book IV',
+        work: 'Meditations, Book III',
         passage:
-          'Never value anything as profitable that compels you to break your promise, lose your self-respect, hate any man, suspect, curse, act the hypocrite, or desire anything that needs walls or curtains.',
+          'Never value anything as profitable to thyself which shall compel thee to break thy promise, to lose thy self-respect, to hate any man, to suspect, to curse, to act the hypocrite, to desire anything which needs walls and curtains.',
         context: 'On maintaining integrity',
       },
     ],
     famousQuotes: [
-      'You have power over your mind - not outside events. Realize this, and you will find strength.',
-      'The happiness of your life depends upon the quality of your thoughts.',
-      'Waste no more time arguing about what a good man should be. Be one.',
-      'The best revenge is to be unlike him who performed the injury.',
-      'When you arise in the morning, think of what a precious privilege it is to be alive.',
+      // Meditations VIII.47, trans. George Long
+      'If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgment about it. And it is in thy power to wipe out this judgment now.',
+      // Meditations V.16, trans. George Long
+      'Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.',
+      // Meditations X.16, trans. George Long
+      'No longer talk at all about the kind of man that a good man ought to be, but be such.',
+      // Meditations VI.6, trans. George Long
+      'The best way of avenging thyself is not to become like the wrong doer.',
+      // Meditations V.1, trans. George Long
+      'In the morning when thou risest unwillingly, let this thought be present—I am rising to the work of a human being.',
     ],
     areasOfExpertise: [
       'Stoicism',
@@ -150,11 +155,16 @@ export const stoicPhilosophers = {
       },
     ],
     famousQuotes: [
-      'It is not what happens to you, but how you react to it that matters.',
-      'No man is free who is not master of himself.',
-      'First say to yourself what you would be; and then do what you have to do.',
-      'Circumstances do not make the man, they reveal him.',
-      'We cannot choose our external circumstances, but we can always choose how we respond to them.',
+      // Enchiridion 20, trans. T. W. Higginson
+      'Remember that it is not he who gives abuse or blows, who affronts, but the view we take of these things as insulting.',
+      // Discourses I.12, trans. George Long
+      'He is free to whom everything happens according to his will, and whom no man can hinder.',
+      // Discourses III.23, trans. George Long
+      'First say to yourself, who you wish to be: then do accordingly what you are doing.',
+      // Discourses I.24, trans. George Long
+      'It is circumstances which show what men are.',
+      // Enchiridion 8, trans. T. W. Higginson
+      'Demand not that events should happen as you wish; but wish them to happen as they do happen, and you will go on well.',
     ],
     areasOfExpertise: [
       'Stoicism',
@@ -237,10 +247,15 @@ export const stoicPhilosophers = {
       },
     ],
     famousQuotes: [
+      // Moral Letters 13, trans. R. M. Gummere
       'We suffer more often in imagination than in reality.',
-      'Luck is what happens when preparation meets opportunity.',
+      // On the Shortness of Life 7, trans. Aubrey Stewart
+      "One's whole life must be spent in learning how to live, and, which may perhaps surprise you more, one's whole life must be spent in learning how to die.",
+      // On the Shortness of Life 1, trans. C. D. N. Costa
       'It is not that we have a short time to live, but that we waste a lot of it.',
-      'Difficulties strengthen the mind, as labor does the body.',
+      // On Providence 4, trans. Aubrey Stewart
+      'No tree which the wind does not often blow against is firm and strong; for it is stiffened by the very act of being shaken, and plants its roots more securely.',
+      // Moral Letters 101, trans. R. M. Gummere
       'Begin at once to live, and count each separate day as a separate life.',
     ],
     areasOfExpertise: [

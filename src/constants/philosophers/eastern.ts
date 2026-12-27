@@ -78,22 +78,27 @@ export const easternPhilosophers = {
       {
         work: 'Analects 15:24',
         passage:
-          'The Master replied, "It is the word shu—reciprocity: Do not do to others what you do not want them to do to you."',
+          "Tsze-kung asked, saying, 'Is there one word which may serve as a rule of practice for all one's life?' The Master said, 'Is not RECIPROCITY such a word? What you do not want done to yourself, do not do to others.'",
         context: 'The principle of reciprocity as a guide for life',
       },
       {
         work: 'Analects 2:4',
         passage:
-          'At fifteen, I set my heart on learning. At thirty, I stood firm. At forty, I had no doubts. At fifty, I knew the decrees of Heaven. At sixty, my ear was an obedient organ for the reception of truth. At seventy, I could follow what my heart desired without transgressing what was right.',
+          'At fifteen, I had my mind bent on learning. At thirty, I stood firm. At forty, I had no doubts. At fifty, I knew the decrees of Heaven. At sixty, my ear was an obedient organ for the reception of truth. At seventy, I could follow what my heart desired, without transgressing what was right.',
         context: 'Confucius describes his own moral development',
       },
     ],
     famousQuotes: [
-      'It does not matter how slowly you go as long as you do not stop.',
+      // Analects 9:18, trans. James Legge
+      'Though but one basketful is thrown at a time, the advancing with it is my own going forward.',
+      // Analects 15:24, trans. James Legge
       'What you do not want done to yourself, do not do to others.',
-      "Real knowledge is to know the extent of one's ignorance.",
-      'The man who moves a mountain begins by carrying away small stones.',
-      'To see what is right and not do it is want of courage.',
+      // Analects 2:17, trans. James Legge
+      'When you know a thing, to hold that you know it; and when you do not know a thing, to allow that you do not know it;—this is knowledge.',
+      // Analects 1:8, trans. James Legge
+      'When you have faults, do not fear to abandon them.',
+      // Analects 2:24, trans. James Legge
+      'To see what is right and not to do it is want of courage.',
     ],
     areasOfExpertise: [
       'ethics',
@@ -186,22 +191,27 @@ export const easternPhilosophers = {
       {
         work: 'Dhammapada, Chapter 1',
         passage:
-          'Mind is the forerunner of all actions. All deeds are led by mind, created by mind. If one speaks or acts with a corrupt mind, suffering follows... If one speaks or acts with a serene mind, happiness follows.',
+          'All that we are is the result of what we have thought: it is founded on our thoughts, it is made up of our thoughts. If a man speaks or acts with an evil thought, pain follows him ... If a man speaks or acts with a pure thought, happiness follows him, like a shadow that never leaves him.',
         context: 'The opening verses on the primacy of mind',
       },
       {
-        work: 'Dhammapada, Chapter 14',
+        work: 'Dhammapada, Chapter 1',
         passage:
-          'Hatred is never appeased by hatred in this world. By non-hatred alone is hatred appeased. This is a law eternal.',
+          'For hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule.',
         context: 'On overcoming hatred with love',
       },
     ],
     famousQuotes: [
-      'Peace comes from within. Do not seek it without.',
-      'The mind is everything. What you think you become.',
-      'Three things cannot be long hidden: the sun, the moon, and the truth.',
-      'You yourself must strive. The Buddhas only point the way.',
-      'Holding on to anger is like grasping a hot coal... you are the one who gets burned.',
+      // Dhammapada 165, trans. F. Max Müller
+      'By oneself the evil is done, by oneself one suffers; by oneself evil is left undone, by oneself one is purified.',
+      // Majjhima Nikaya 19, trans. Thanissaro Bhikkhu
+      'Whatever a monk keeps pursuing with his thinking and pondering, that becomes the inclination of his awareness.',
+      // Anguttara Nikaya 3.131, trans. Bhikkhu Sujato
+      'The moon dazzles in the open, not under cover. The sun dazzles in the open, not under cover. The teaching and training proclaimed by a Realized One dazzle in the open, not under cover.',
+      // Dhammapada 276, trans. F. Max Müller
+      'You yourself must make an effort. The Tathagatas (Buddhas) are only preachers.',
+      // Dhammapada 222, trans. F. Max Müller
+      'He who holds back rising anger like a rolling chariot, him I call a real driver; other people are but holding the reins.',
     ],
     areasOfExpertise: [
       'suffering and liberation',
@@ -290,29 +300,35 @@ export const easternPhilosophers = {
       {
         work: 'Bhagavad Gita, Chapter 2',
         passage:
-          'The Self is never born, nor does it die at any time. It is unborn, eternal, permanent, and primeval. The Self is not slain when the body is slain.',
+          'It is never born, nor doth it ever die; nor, having existed, will it exist no more. Unborn, unchangeable, eternal, and ancient, it is not slain upon the body being perished.',
         context: 'Krishna teaches Arjuna about the immortality of the Self',
       },
       {
         work: 'Bhagavad Gita, Chapter 2',
         passage:
-          'You have the right to work only, but never to its fruits. Let not the fruits of action be your motive, nor let your attachment be to inaction.',
+          'Thy concern is with work only, but not with the fruit (of work). Let not the fruit be thy motive for work; nor let thy inclination be for inaction.',
         context: 'The central teaching on karma yoga',
       },
       {
         work: 'Bhagavad Gita, Chapter 11',
-        passage: 'I am become Death, the destroyer of worlds.',
+        passage: 'I am Death, the destroyer of the worlds, fully developed.',
         context:
-          'Krishna reveals his cosmic form (later quoted by Oppenheimer)',
+          'Krishna reveals his cosmic form (Oppenheimer later quoted this verse in his own words)',
       },
     ],
     famousQuotes: [
+      // Bhagavad Gita 2.47, trans. Eknath Easwaran
       'You have the right to work, but never to the fruit of work.',
-      'The soul is neither born, and nor does it die.',
+      // Bhagavad Gita 2.20, trans. Edwin Arnold
+      'Never the spirit was born; the spirit shall cease to be never.',
+      // Bhagavad Gita 6.5, trans. Eknath Easwaran
       'Reshape yourself through the power of your will.',
-      'A person can rise through the efforts of their own mind.',
-      'Change is the law of the universe.',
-      'Set your heart upon your work but never its reward.',
+      // Bhagavad Gita 6.5, trans. K. M. Ganguli
+      "One should raise (his) self by self; one should not degrade (his) self; for one's own self is one's friend, and one's own self is one's enemy.",
+      // Bhagavad Gita 2.27, trans. K. M. Ganguli
+      'Of one that is born, death is certain; and of one that is dead, birth is certain.',
+      // Bhagavad Gita 2.47, trans. Juan Mascaró
+      'Set thy heart upon thy work, but never on its reward.',
     ],
     areasOfExpertise: [
       'duty',
@@ -404,17 +420,23 @@ export const easternPhilosophers = {
       },
       {
         work: 'Tao Te Ching, Chapter 64',
-        passage: "The journey of a thousand miles begins beneath one's feet.",
+        passage: "A journey of a thousand miles starts under one's feet.",
         context: 'On beginning with small steps',
       },
     ],
     famousQuotes: [
-      'The journey of a thousand miles begins with a single step.',
-      'Nature does not hurry, yet everything is accomplished.',
-      'When I let go of what I am, I become what I might be.',
-      'A good traveler has no fixed plans and is not intent on arriving.',
-      'The softest things in the world overcome the hardest things in the world.',
-      'He who knows does not speak. He who speaks does not know.',
+      // Tao Te Ching 64, trans. James Legge
+      'The journey of a thousand li commenced with a single step.',
+      // Tao Te Ching 37, trans. Gia-fu Feng and Jane English
+      'Tao abides in non-action, yet nothing is left undone.',
+      // Tao Te Ching 22, trans. Gia-fu Feng and Jane English
+      'Yield and overcome; Bend and be straight; Empty and be full; Wear out and be new.',
+      // Tao Te Ching 27, trans. Gia-fu Feng and Jane English
+      'A good walker leaves no tracks; A good speaker makes no slips.',
+      // Tao Te Ching 43, trans. Gia-fu Feng and Jane English
+      'The softest thing in the universe overcomes the hardest thing in the universe.',
+      // Tao Te Ching 56, trans. Gia-fu Feng and Jane English
+      'Those who know do not talk. Those who talk do not know.',
     ],
     areasOfExpertise: [
       'Taoism',
@@ -494,22 +516,27 @@ export const easternPhilosophers = {
       {
         work: 'Zhuangzi, Chapter 2 (Inner Chapters)',
         passage:
-          "Once Chuang Chou dreamed he was a butterfly, a butterfly flitting and fluttering around, happy with himself and doing as he pleased. He didn't know he was Chuang Chou. Suddenly he woke up and there he was, solid and unmistakable Chuang Chou. But he didn't know if he was Chuang Chou who had dreamed he was a butterfly, or a butterfly dreaming he was Chuang Chou.",
+          "Once Chuang Chou dreamt he was a butterfly, a butterfly flitting and fluttering around, happy with himself and doing as he pleased. He didn't know he was Chuang Chou. Suddenly he woke up and there he was, solid and unmistakable Chuang Chou. But he didn't know if he was Chuang Chou who had dreamt he was a butterfly, or a butterfly dreaming he was Chuang Chou.",
         context: 'The famous butterfly dream on the relativity of reality',
       },
       {
         work: 'Zhuangzi, Chapter 1 (Inner Chapters)',
         passage:
-          "There is a fish in the northern darkness whose name is Kun. The Kun is so huge I don't know how many thousand miles he measures. He changes and becomes a bird whose name is Peng.",
+          "In the northern darkness there is a fish and his name is Kun. The Kun is so huge I don't know how many thousand li he measures. He changes and becomes a bird whose name is Peng.",
         context: 'Opening story of free and easy wandering',
       },
     ],
     famousQuotes: [
+      // Zhuangzi 26, trans. Burton Watson
       "The fish trap exists because of the fish. Once you've gotten the fish you can forget the trap.",
-      'Happiness is the absence of striving for happiness.',
-      'Flow with whatever may happen and let your mind be free.',
+      // Zhuangzi 18, trans. Herbert Giles
+      'Perfect happiness is the absence of happiness.',
+      // Zhuangzi 4, trans. Burton Watson
+      'Just go along with things and let your mind move freely.',
+      // Zhuangzi 2, trans. Herbert Giles
       'I do not know whether I was then a man dreaming I was a butterfly, or whether I am now a butterfly dreaming I am a man.',
-      'When the shoe fits, the foot is forgotten.',
+      // Zhuangzi 19, trans. Herbert Giles
+      "To be unconscious of one's feet implies that the shoes are easy.",
     ],
     areasOfExpertise: [
       'Taoism',
@@ -598,7 +625,7 @@ export const easternPhilosophers = {
       {
         work: 'Mencius, Book 2A:6',
         passage:
-          'All men have a mind which cannot bear to see the suffering of others. Suppose a man were to see a young child about to fall into a well. He would certainly be moved to compassion.',
+          'All men have a mind which cannot bear to see the sufferings of others.',
         context: 'The innate moral sprout of compassion',
       },
       {
@@ -608,18 +635,23 @@ export const easternPhilosophers = {
         context: 'Human nature is originally good',
       },
       {
-        work: 'Mencius, Book 1B:8',
+        work: 'Mencius, Book 4B:3',
         passage:
-          'If the ruler regards his ministers as his hands and feet, his ministers regard their ruler as their belly and heart.',
+          'When the prince regards his ministers as his hands and feet, his ministers regard their prince as their belly and heart.',
         context: 'On reciprocal relationships in government',
       },
     ],
     famousQuotes: [
+      // Mencius 4B:12, trans. James Legge
       "The great man is he who does not lose his child's heart.",
-      'The feeling of commiseration is the beginning of benevolence.',
+      // Mencius 2A:6, trans. James Legge
+      'The feeling of commiseration is the principle of benevolence.',
+      // Mencius 4B:28, trans. James Legge
       'He who loves others is constantly loved by them.',
+      // Mencius 4A:26, trans. James Legge
       'There are three things which are unfilial, and to have no posterity is the greatest of them.',
-      'The people are the most important element in a nation; the spirits of the land and grain are the next; the sovereign is the least.',
+      // Mencius 7B:14, trans. James Legge
+      'The people are the most important element in a nation; the spirits of the land and grain are the next; the sovereign is the lightest.',
     ],
     areasOfExpertise: [
       'Confucianism',
