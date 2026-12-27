@@ -72,21 +72,23 @@ export const jewishPhilosophers = {
       {
         work: 'On the Creation, 16',
         passage:
-          'God, being God, judged that a beautiful copy would never be produced apart from a beautiful pattern. So when He willed to create this visible world, He first formed the intelligible world, in order that He might employ a pattern incorporeal and most God-like.',
+          'God, as apprehending beforehand, as a God must do, that there could not exist a good imitation without a good model ... when he had determined to create this visible world, previously formed that one which is perceptible only by the intellect.',
         context: 'On the Logos as the intelligible pattern of creation',
       },
       {
-        work: 'Allegorical Interpretation, I.31',
+        work: 'On the Creation, 154',
         passage:
-          'We must, indeed, take the account of the creation literally, but we must look for deeper meanings as well.',
+          'Moses was speaking in an allegorical spirit, intending by his paradise to intimate the dominant character of the soul, which is full of innumerable opinions as this figurative paradise was of trees.',
         context: 'Method of allegorical interpretation',
       },
     ],
     famousQuotes: [
-      'Be kind, for everyone you meet is fighting a great battle.',
-      'God is not the cause of evils; the cause is the choice of the free will.',
-      'Every good man is free, and every bad man is a slave.',
-      'The mind is the sovereign of the soul.',
+      // On Providence, trans. C. D. Yonge
+      'God is absolutely not the cause of any evil whatever of any kind.',
+      // Every Good Man Is Free 59, trans. C. D. Yonge
+      'The virtuous man does do everything wisely; therefore he alone is free.',
+      // Allegorical Interpretation I.39, trans. C. D. Yonge
+      'As the face is the dominant portion of the body, so also is the mind the dominant portion of the soul.',
     ],
     areasOfExpertise: [
       'Hellenistic Judaism',
@@ -165,22 +167,25 @@ export const jewishPhilosophers = {
       {
         work: 'Guide for the Perplexed, Introduction',
         passage:
-          'My primary object in this work is to explain certain words occurring in the prophetic books... A second object of this treatise is to explain very obscure figures which occur in the Prophets.',
+          'My primary object in this work is to explain certain words occurring in the prophetic books. ... This work has also a second object in view. It seeks to explain certain obscure figures which occur in the Prophets, and are not distinctly characterized as being figures.',
         context: 'Maimonides explains the purpose of the Guide',
       },
       {
         work: 'Guide for the Perplexed, I:58',
         passage:
-          'The more attributes you assign to God, the more you remove God from your thoughts. For every attribute you add, you are limiting God.',
+          'The negative attributes of God are the true attributes: they do not include any incorrect notions or any deficiency whatever in reference to God, while positive attributes imply polytheism, and are inadequate.',
         context: 'The principle of negative theology',
       },
     ],
     famousQuotes: [
-      'Give a man a fish and you feed him for a day; teach a man to fish and you feed him for a lifetime.',
-      'The risk of a wrong decision is preferable to the terror of indecision.',
-      'Do not consider a thing as proof because you find it written in books.',
-      'No disease that can be treated by diet should be treated by any other means.',
-      'Teach thy tongue to say "I do not know," and thou shalt progress.',
+      // Mishneh Torah, Gifts to the Poor 10:7
+      'The highest degree of charity—above which there is no higher—is he who strengthens the hand of his poor fellow Jew and gives him a gift or [an interest-free] loan or enters into a business partnership with the poor person.',
+      // The Guide for the Perplexed I.59, trans. M. Friedländer
+      'It is therefore more becoming to be silent, and to be content with intellectual reflection.',
+      // Epistle to Yemen, trans. Boaz Cohen
+      'Do not consider a statement true because you find it in a book, for the prevaricator is as little restrained with his pen as with his tongue.',
+      // On the Regimen of Health, trans. Bar-Sela, Hoff and Faris
+      'The physicians have already admonished all practitioners not to employ medicaments if they can manage the sick by regulating nourishment alone.',
     ],
     areasOfExpertise: [
       'Jewish law',
@@ -253,22 +258,28 @@ export const jewishPhilosophers = {
       {
         work: "Tzava'at HaRivash",
         passage:
-          'Let not the mind dwell on physical things, but let it be attached always to the Creator. When you speak with people, attach yourself to Him.',
+          "Sometimes you may need travel or speak with others. At such times, you cannot study HaShem's Torah. Nonetheless, you must adhere to HaShem, blessed is He, in thought, and unify yourself to Him.",
         context: 'Teaching on constant devekut',
       },
       {
-        work: 'Keter Shem Tov',
+        work: 'Letter to Rabbi Gershon of Kitov',
         passage:
-          'The purpose of the whole Torah is that man should become a chariot for the Divine Presence.',
-        context: 'The ultimate purpose of Torah observance',
+          "I asked Moshiach, 'When will you come, master?' And he replied, 'By this you shall know: it will be a time when your teachings become publicized and revealed to the world, and your well-springs have overflowed to the outside.'",
+        context:
+          'The Baal Shem Tov tells his brother-in-law of an ascent of his soul',
       },
     ],
     famousQuotes: [
-      'Forgetfulness leads to exile, while remembrance is the secret of redemption.',
-      'From every human being there rises a light that reaches straight to heaven.',
-      'Your fellow man is your mirror. If your own face is clean, the image you see will also be flawless.',
-      'Wherever I go, I am going to the Land of Israel.',
-      "The world is new to us every morning—this is God's gift, and every man should believe he is reborn each day.",
+      // Tzava'at HaRivash 2, trans. Markel
+      "Whatever happens to you, say to yourself, 'Is this not from HaShem, blessed is He? If it is proper in His eyes, it certainly is proper in mine.'",
+      // Tzava'at HaRivash 1, trans. Markel
+      'Make sure to always adhere to good character traits and right conduct and do not let a day go by without doing a mitzvah-commandment, be it a minor mitzvah or a major one.',
+      // Tzava'at HaRivash 3, trans. Markel
+      'HaShem desires that we serve Him with all aspects of our being, in every manner, for it all has profound purpose.',
+      // Keter Shem Tov 1
+      'For true knowledge is that one does not know.',
+      // Tzava'at HaRivash 4, trans. Markel
+      'Know that everything that comes about is from HaShem, blessed is He.',
     ],
     areasOfExpertise: [
       'Hasidism',
@@ -349,30 +360,37 @@ export const jewishPhilosophers = {
     ],
     keyExcerpts: [
       {
-        work: 'Likutey Moharan I:282',
+        work: 'Likutey Moharan II:48',
         passage:
-          'Know that a person walks in life on a very narrow bridge. The main rule is: Do not be frightened at all!',
+          'A person must cross a very, very narrow bridge. The main rule is: Do not be frightened at all!',
         context: 'The famous teaching on the narrow bridge',
+      },
+      {
+        work: 'Likutey Moharan II:112',
+        passage:
+          'If you believe it is possible to destroy, believe it is possible to repair!',
+        context: 'Teaching on teshuvah (repentance) and hope',
       },
       {
         work: 'Likutey Moharan II:24',
         passage:
-          'If you believe that you can damage, believe that you can repair.',
-        context: 'Teaching on teshuvah (repentance) and hope',
-      },
-      {
-        work: 'Likutey Moharan I:282',
-        passage: 'It is a great mitzvah to always be joyful.',
+          'It is a great mitzvah to always be happy, and to make every effort to determinedly keep depression and gloom at bay.',
         context: 'The centrality of joy in spiritual life',
       },
     ],
     famousQuotes: [
-      'The whole world is a very narrow bridge, and the main thing is not to be afraid at all.',
-      'If you believe that you can damage, believe that you can repair.',
-      'It is a great mitzvah to always be joyful.',
-      'Never give up! There is no such thing as despair!',
-      'Get into the habit of singing a tune. It will give you new life and fill you with joy.',
-      'Always remember: Joy is not incidental to your spiritual quest; it is vital.',
+      // Likutey Moharan II:48, trans. Moshe Mykoff
+      'A person must cross a very, very narrow bridge. The main rule is: Do not be frightened at all!',
+      // Likutey Moharan II:112, trans. Moshe Mykoff
+      'If you believe it is possible to destroy, believe it is possible to repair!',
+      // Likutey Moharan II:24, trans. Moshe Mykoff
+      'It is a great mitzvah to always be happy, and to make every effort to determinedly keep depression and gloom at bay.',
+      // Likutey Moharan II:78
+      'There is no despair in the world at all.',
+      // Sichot HaRan 273, Breslov Research Institute translation
+      'It is good to make a habit of inspiring yourself with a melody.',
+      // Chayey Moharan 156
+      'Wherever I go, I am always only going to the land of Israel.',
     ],
     areasOfExpertise: [
       'Hasidism',
@@ -449,24 +467,24 @@ export const jewishPhilosophers = {
     ],
     keyExcerpts: [
       {
-        work: 'Public Address, 1991',
+        work: 'Public address, 28 Nissan 5751 (April 11, 1991)',
         passage:
-          'I have done everything I can. Now I am giving it over to you. Do everything you can to bring Moshiach, immediately!',
+          'All that I can possibly do is to give the matter over to you. Now, do everything you can to bring Moshiach, here and now, immediately. ... I have done whatever I can; from now on, you must do whatever you can.',
         context: "The Rebbe's call to action to bring the redemption",
       },
       {
-        work: 'Hayom Yom, 9 Adar II',
-        passage: 'Think good and it will be good.',
-        context: 'The power of positive thought',
+        work: 'Igrot Kodesh, Vol. 16, p. 49',
+        passage:
+          "The expression of our Rebbes, 'Think good and it will be good,' applies to your children's behavior as well.",
+        context:
+          'In a letter, quoting a saying that goes back to the third Rebbe, the Tzemach Tzedek',
       },
     ],
     famousQuotes: [
-      'Think good and it will be good.',
-      'If you see what needs to be repaired and how to repair it, then you have found a piece of the world that God has left for you to complete.',
-      'A little light dispels a lot of darkness.',
-      "The world says that if you can't go under, go over. I say, if you can't go over—go through!",
-      'One good deed can tip the scale and bring redemption to the entire world.',
-      'No Jew will be left behind.',
+      // Igrot Kodesh 6, p. 286
+      'Thought, too, has the power to materialize.',
+      // Igrot Kodesh 15, p. 29, in From Exile to Redemption
+      'Not a single Jew will remain in exile, neither physically nor spiritually.',
     ],
     areasOfExpertise: [
       'Hasidic philosophy',
@@ -560,21 +578,20 @@ export const jewishPhilosophers = {
       {
         work: 'Etz Chaim',
         passage:
-          'Before anything was created, the Infinite Light filled all of reality. When it arose in His will to create the worlds, He contracted His light, withdrawing it to the sides, leaving a void.',
-        context: 'The doctrine of Tzimtzum',
+          'Know that before there was any emanation and before any creatures were created a simple higher light filled everything. There was no empty space in the form of a vacuum but all was filled with that simple infinite light.',
+        context:
+          'The start of the teaching on Tzimtzum, written down by his student Hayyim Vital',
       },
       {
-        work: "Sha'ar HaGilgulim",
+        work: 'Minhagei ha-Ari, recorded by Hayyim Vital',
         passage:
-          'Know that there is no generation in which there are not sparks of the souls of the Generation of the Wilderness and the Mixed Multitude.',
-        context: 'On the reincarnation of souls through history',
+          "Before one arranges their prayers in the synagogue ... they should take upon themselves the mitsvah to love one's neighbor as one's self, and direct themselves to love all of the children of Yisra'el as if each were one's own soul.",
+        context: 'Preparing for prayer with love for others',
       },
     ],
     famousQuotes: [
-      'Before anything was created, the Infinite Light filled all of reality.',
-      'Every mitzvah has the power to repair and elevate the fallen sparks.',
-      'The purpose of life is the tikkun of the soul.',
-      'Even in the lowest places, there are divine sparks waiting to be raised.',
+      // Etz Chaim 1:2, recorded by Hayyim Vital, trans. Louis Jacobs
+      'Before there was any emanation and before any creatures were created a simple higher light filled everything.',
     ],
     areasOfExpertise: [
       'Kabbalah',
@@ -661,30 +678,34 @@ export const jewishPhilosophers = {
     ],
     keyExcerpts: [
       {
-        work: 'Zohar I:15a',
+        work: 'Zohar II:161a',
         passage:
-          'When the Holy One, blessed be He, wished to create the world, He looked into the Torah and created the world. The Torah was the blueprint of creation.',
+          'When the Holy One, blessed be He, created the world, He looked into the Torah and thus created the world.',
         context: 'Torah as the template for creation',
       },
       {
-        work: 'Zohar III:152a (Idra Zuta)',
+        work: 'Zohar III:288a (Idra Zuta)',
         passage:
-          'Rabbi Shimon said: All my days I have been bound to this world by a single knot. Now I see that the Holy One, blessed be He, and the Shekhinah are coming to escort me.',
+          'All the days when I was connected to this world, I was connected to the Creator in one connection.',
         context: "Rabbi Shimon bar Yochai's final teaching before his death",
       },
       {
-        work: 'Zohar II:163b',
-        passage:
-          'There is no light except that which comes from darkness. When the darkness is subdued, the Holy One is exalted.',
+        work: 'Zohar II:184a',
+        passage: 'There is no light except that which emerges out of darkness.',
         context: 'The relationship between light and darkness',
       },
     ],
     famousQuotes: [
-      'Woe to those who see in the Torah only simple narratives and ordinary words.',
-      'In the beginning, God looked into the Torah and created the world.',
-      'There is no light except that which comes from darkness.',
-      'The Torah has a body, a soul, and a soul of the soul.',
-      'Love without fear is not perfect; fear without love is not perfect.',
+      // Zohar III:152a
+      'Woe to the person who says that the Torah comes merely to tell stories and ordinary words!',
+      // Zohar II:161a-b
+      'The Holy One, blessed be He, looked into the Torah and created the world.',
+      // Zohar II:184a, trans. Elliot Wolfson
+      'There is no light except that which emerges out of darkness.',
+      // Zohar III:152a
+      'These stories of the Torah are the garment of the Torah.',
+      // Zohar, Vayakhel 415
+      'One should concentrate with love and fear together.',
     ],
     areasOfExpertise: [
       'Kabbalah',

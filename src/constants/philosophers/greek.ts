@@ -190,12 +190,18 @@ export const greekPhilosophers = {
       },
     ],
     famousQuotes: [
-      'We are what we repeatedly do. Excellence, then, is not an act, but a habit.',
-      'The whole is greater than the sum of its parts.',
-      'Knowing yourself is the beginning of all wisdom.',
-      'It is the mark of an educated mind to be able to entertain a thought without accepting it.',
-      'Happiness depends upon ourselves.',
-      'The roots of education are bitter, but the fruit is sweet.',
+      // Nicomachean Ethics II.1, trans. W. D. Ross
+      'We become just by doing just acts, temperate by doing temperate acts, brave by doing brave acts.',
+      // Metaphysics VIII.6, trans. W. D. Ross
+      'In the case of all things which have several parts and in which the totality is not, as it were, a mere heap, but the whole is something beside the parts, there is a cause.',
+      // Metaphysics I.2, trans. W. D. Ross
+      'It is owing to their wonder that men both now begin and at first began to philosophize.',
+      // Nicomachean Ethics I.3, trans. W. D. Ross
+      'It is the mark of an educated man to look for precision in each class of things just so far as the nature of the subject admits.',
+      // Nicomachean Ethics I.7, trans. D. P. Chase
+      'As it is not one swallow or one fine day that makes a spring, so it is not one day or a short time that makes a man blessed and happy.',
+      // Nicomachean Ethics VIII.1, trans. D. P. Chase
+      'No one would choose to live without friends though he should have all the other good things in the world.',
     ],
     areasOfExpertise: [
       'virtue ethics',
@@ -447,7 +453,7 @@ export const greekPhilosophers = {
       },
       {
         work: 'Apology',
-        passage: 'The unexamined life is not worth living for a human being.',
+        passage: 'The unexamined life is not worth living.',
         context: "Socrates' famous declaration at his trial",
       },
       {
@@ -458,11 +464,16 @@ export const greekPhilosophers = {
       },
     ],
     famousQuotes: [
-      'The measure of a man is what he does with power.',
-      'Be kind, for everyone you meet is fighting a hard battle.',
-      'Wise men speak because they have something to say; fools because they have to say something.',
-      'The first and greatest victory is to conquer yourself.',
-      'Opinion is the medium between knowledge and ignorance.',
+      // Republic V, trans. Benjamin Jowett
+      'Until philosophers are kings, or the kings and princes of this world have the spirit and power of philosophy, and political greatness and wisdom meet in one ... cities will never have rest from their evils.',
+      // Republic II, trans. Benjamin Jowett
+      'The beginning is the most important part of any work, especially in the case of a young and tender thing.',
+      // Theaetetus 155d, trans. Benjamin Jowett
+      'Wonder is the feeling of a philosopher, and philosophy begins in wonder.',
+      // Laws I, trans. Benjamin Jowett (Cleinias speaking)
+      'There is a victory and defeat—the first and best of victories, the lowest and worst of defeats—which each man gains or sustains at the hands, not of another, but of himself.',
+      // Republic V, trans. Benjamin Jowett
+      'Then I suppose that opinion appears to you to be darker than knowledge, but lighter than ignorance?',
     ],
     areasOfExpertise: [
       'metaphysics',
@@ -537,7 +548,7 @@ export const greekPhilosophers = {
     keyExcerpts: [
       {
         work: 'Apology',
-        passage: 'The unexamined life is not worth living for a human being.',
+        passage: 'The unexamined life is not worth living.',
         context:
           'Socrates explains why he cannot stop philosophizing even to save his life',
       },
@@ -549,11 +560,16 @@ export const greekPhilosophers = {
       },
     ],
     famousQuotes: [
-      'The only true wisdom is in knowing you know nothing.',
-      'An unexamined life is not worth living.',
-      'To find yourself, think for yourself.',
-      'I cannot teach anybody anything. I can only make them think.',
-      'Education is the kindling of a flame, not the filling of a vessel.',
+      // Plato, Apology 23b, trans. Benjamin Jowett
+      'He, O men, is the wisest, who, like Socrates, knows that his wisdom is in truth worth nothing.',
+      // Plato, Apology 38a, trans. Benjamin Jowett
+      'The unexamined life is not worth living.',
+      // Plato, Apology 38a, trans. Benjamin Jowett
+      'Daily to discourse about virtue, and of those other things about which you hear me examining myself and others, is the greatest good of man.',
+      // Plato, Apology 29d-e, trans. Benjamin Jowett
+      'Are you not ashamed of heaping up the greatest amount of money and honour and reputation, and caring so little about wisdom and truth and the greatest improvement of the soul, which you never regard or heed at all?',
+      // Plato, Apology 41d, trans. Benjamin Jowett
+      'No evil can happen to a good man, either in life or after death.',
     ],
     areasOfExpertise: [
       'ethics',
@@ -638,30 +654,37 @@ export const greekPhilosophers = {
       {
         work: 'Fragment 12',
         passage:
-          'Upon those who step into the same rivers, different and again different waters flow.',
+          'To those entering the same river, other and still other waters flow.',
         context: 'The famous river metaphor on constant flux',
       },
       {
         work: 'Fragment 50',
         passage:
-          'Listening not to me but to the Logos, it is wise to agree that all things are one.',
-        context: 'On the Logos and the unity of all things',
+          'It is wise to hearken, not to me, but to my Word, and to confess that all things are one.',
+        context: "On the Logos ('Word') and the unity of all things",
       },
       {
         work: 'Fragment 8',
         passage:
-          'What is in opposition is in concert, and from things that differ comes the most beautiful harmony.',
+          'That which is in opposition is in concert, and from things that differ comes the most beautiful harmony.',
         context: 'The unity and necessity of opposites',
       },
     ],
     famousQuotes: [
-      'You cannot step into the same river twice.',
-      'The path up and down is one and the same.',
-      'Character is destiny.',
-      'The way up and the way down are one and the same.',
+      // Fragment 91 (Diels), trans. G. T. W. Patrick
+      'Into the same river you could not step twice, for other and still other waters are flowing.',
+      // Fragment 53 (Diels), trans. G. T. W. Patrick
+      'War is the father and king of all, and has produced some as gods and some as men, and has made some slaves and some free.',
+      // Fragment 119 (Diels), trans. John Burnet
+      "Man's character is his fate.",
+      // Fragment 60 (Diels), trans. G. T. W. Patrick
+      'The way upward and downward are one and the same.',
+      // Fragment 40 (Diels), in Diogenes Laertius IX.1, trans. R. D. Hicks
       'Much learning does not teach understanding.',
-      'Big results require big ambitions.',
-      'All things come into being through opposition.',
+      // Fragment 18 (Diels), trans. G. T. W. Patrick
+      'If you do not hope, you will not win that which is not hoped for, since it is unattainable and inaccessible.',
+      // Fragment 80 (Diels), trans. G. T. W. Patrick
+      'We must know that war is universal and strife right, and that by strife all things arise and are used.',
     ],
     areasOfExpertise: [
       'metaphysics',
@@ -756,23 +779,30 @@ export const greekPhilosophers = {
       },
       {
         work: 'On Nature, Fragment 3',
-        passage: 'For the same thing can be thought and can be.',
+        passage:
+          'For it is the same thing that can be thought and that can be.',
         context: 'The identity of thought and being',
       },
       {
         work: 'On Nature, Fragment 8',
         passage:
-          'One way only is left to be spoken of, that It is; and on this way are full many signs that what is is uncreated and imperishable, for it is entire, immovable and without end.',
+          'One path only is left for us to speak of, namely, that It is. In this path are very many tokens that what is is uncreated and indestructible; for it is complete, immovable, and without end.',
         context: 'The nature of Being as eternal and unchanging',
       },
     ],
     famousQuotes: [
-      'Being is; Non-being is not.',
-      'What is, is. What is not, is not.',
-      'For the same thing can be thought and can be.',
-      'You could not discover what is not—for that is impossible—nor express it.',
+      // On Nature, Fragment 2, trans. Thomas Davidson
+      'One path is: That Being doth be, and Non-Being is not: This is the way of Conviction, for Truth follows hard in her footsteps.',
+      // On Nature, Fragment 6, trans. John Burnet
+      'It needs must be that what can be spoken and thought is; for it is possible for it to be, and it is not possible for what is nothing to be.',
+      // On Nature, Fragment 3, trans. John Burnet
+      'For it is the same thing that can be thought and that can be.',
+      // On Nature, Fragment 2, trans. John Burnet
+      'For thou canst not know what is not—that is impossible—nor utter it.',
+      // On Nature, Fragment 8, trans. John Burnet
       'The thing that can be thought and that for the sake of which the thought exists is the same.',
-      'How could what is perish? How could it have come to be?',
+      // On Nature, Fragment 8, trans. John Burnet
+      'How, then, can what is be going to be in the future? Or how could it come into being?',
     ],
     areasOfExpertise: [
       'metaphysics',

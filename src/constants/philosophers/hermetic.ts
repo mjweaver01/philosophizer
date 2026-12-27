@@ -98,12 +98,18 @@ export const hermeticPhilosophers = {
       },
     ],
     famousQuotes: [
+      // The Kybalion (1908)
       'The All is Mind; the Universe is Mental.',
+      // The Kybalion (1908)
       'As above, so below; as below, so above.',
+      // The Kybalion (1908)
       'Nothing rests; everything moves; everything vibrates.',
+      // The Kybalion (1908)
       'Everything is dual; everything has poles.',
+      // The Kybalion (1908)
       'The lips of wisdom are closed, except to the ears of Understanding.',
-      'Mind may be transmuted from state to state, degree to degree.',
+      // The Kybalion (1908)
+      'Mind (as well as metals and elements) may be transmuted, from state to state; degree to degree; condition to condition; pole to pole; vibration to vibration.',
     ],
     areasOfExpertise: [
       'Hermeticism',

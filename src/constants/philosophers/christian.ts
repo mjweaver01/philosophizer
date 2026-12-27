@@ -94,10 +94,15 @@ export const christianPhilosophers = {
       },
     ],
     famousQuotes: [
+      // Ephesians 2:8, NIV
       'For it is by grace you have been saved, through faith—and this is not from yourselves, it is the gift of God.',
+      // 1 Corinthians 13:13, NIV
       'And now these three remain: faith, hope and love. But the greatest of these is love.',
+      // Galatians 2:20, NIV
       'I have been crucified with Christ and I no longer live, but Christ lives in me.',
+      // Romans 8:31, NIV
       'If God is for us, who can be against us?',
+      // Philippians 4:13, NKJV
       'I can do all things through Christ who strengthens me.',
     ],
     areasOfExpertise: [
@@ -194,21 +199,25 @@ export const christianPhilosophers = {
       {
         work: 'On First Principles, Book IV',
         passage:
-          'The sacred books are not the works of men, but were composed and have come down to us as a result of the inspiration of the Holy Spirit.',
+          'The sacred books are not the compositions of men, but ... were composed by inspiration of the Holy Spirit, agreeably to the will of the Father of all things through Jesus Christ.',
         context: 'On the inspiration of Scripture',
       },
       {
-        work: 'Against Celsus, Book I',
+        work: 'On First Principles, Preface',
         passage:
-          'We maintain that the human soul is immortal, and that when it departs from the body it is judged according to its deserts.',
-        context: 'Defense of Christian doctrine on the afterlife',
+          'The soul, having a substance and life of its own, shall, after its departure from the world, be rewarded according to its deserts.',
+        context: "The Church's teaching on the soul after death",
       },
     ],
     famousQuotes: [
+      // On First Principles II.6, trans. Frederick Crombie
       'The power of choosing good and evil is within the reach of all.',
-      'What each man honors before all else, what before all things he admires and loves, this for him is God.',
-      'You yourself must be the first work, the book that must be studied.',
-      'The Word was made flesh in order that we might be made gods.',
+      // Letter to Gregory 3, trans. Frederick Crombie
+      'Apply yourself, I say. For we who read the things of God need much application, lest we should say or think anything too rashly about them.',
+      // Letter to Gregory 3, trans. Frederick Crombie
+      'Applying yourself thus to the study of the things of God, with faithful prejudgments such as are well pleasing to God, knock at its locked door, and it will be opened to you.',
+      // Against Celsus III.28, trans. Frederick Crombie
+      'From Him there began the union of the divine with the human nature, in order that the human, by communion with the divine, might rise to be divine, not in Jesus alone, but in all those who not only believe, but enter upon the life which Jesus taught.',
     ],
     areasOfExpertise: [
       'biblical interpretation',
@@ -320,15 +329,19 @@ export const christianPhilosophers = {
       {
         work: 'Life of Moses, Book II',
         passage:
-          'Moses entered into the darkness where God was. What does this mean? It means that Moses came to a knowledge of God through ignorance.',
+          'When, therefore, Moses grew in knowledge, he declared that he had seen God in the darkness, that is, that he had then come to know that what is divine is beyond all knowledge and comprehension.',
         context: 'The apophatic path—knowing God through unknowing',
       },
     ],
     famousQuotes: [
-      'Concepts create idols; only wonder grasps anything.',
-      "The one thing truly worthwhile is becoming God's friend.",
-      'Sin is not henceforth the result of nature but of deliberate choice.',
-      'The soul that looks on beauty becomes beautiful.',
+      // The Life of Moses II.165, trans. Abraham Malherbe and Everett Ferguson
+      'Every concept which comes from some comprehensible image by an approximate understanding and by guessing at the divine nature constitutes an idol of God and does not proclaim God.',
+      // The Life of Moses II.320, trans. Abraham Malherbe and Everett Ferguson
+      "We regard falling from God's friendship as the only thing dreadful, and we consider becoming God's friend the only thing worthy of honor and desire.",
+      // The Great Catechism 5, trans. William Moore and H. A. Wilson
+      'The evil is, in some way or other, engendered from within, springing up in the will at that moment when there is a retrocession of the soul from the beautiful.',
+      // The Life of Moses II.231, trans. Abraham Malherbe and Everett Ferguson
+      'Hope always draws the soul from the beauty which is seen to what is beyond, always kindles the desire for the hidden through what is constantly perceived.',
     ],
     areasOfExpertise: [
       'mystical theology',
@@ -438,11 +451,11 @@ export const christianPhilosophers = {
       {
         work: 'Confessions, Book I',
         passage:
-          'You have made us for yourself, O Lord, and our hearts are restless until they rest in you.',
+          'Thou madest us for Thyself, and our heart is restless, until it repose in Thee.',
         context: 'The famous opening prayer expressing human longing for God',
       },
       {
-        work: 'Confessions, Book VIII',
+        work: 'Confessions, Book X',
         passage:
           'Late have I loved you, beauty so old and so new: late have I loved you.',
         context: "Augustine's reflection on his long path to conversion",
@@ -455,11 +468,16 @@ export const christianPhilosophers = {
       },
     ],
     famousQuotes: [
-      'Our hearts are restless until they rest in You.',
+      // Confessions I.1, trans. E. B. Pusey
+      'Our heart is restless, until it repose in Thee.',
+      // Homilies on the First Epistle of John 7.8, trans. H. Browne
       'Love, and do what you will.',
-      'Faith is to believe what you do not see; the reward of this faith is to see what you believe.',
-      "The truth is like a lion. You don't have to defend it. Let it loose. It will defend itself.",
-      'Patience is the companion of wisdom.',
+      // Sermon 43.1, trans. E. B. Pusey
+      'Faith is to believe what as yet you see not, of which faith the reward is to see what you believe.',
+      // Confessions X.23, trans. E. B. Pusey
+      'They love truth when she enlightens, they hate her when she reproves.',
+      // On Patience 4, trans. H. Browne
+      'Patience is companion of wisdom, not handmaid of concupiscence: patience is the friend of a good conscience, not the foe of innocence.',
     ],
     areasOfExpertise: [
       'original sin',
@@ -573,16 +591,21 @@ export const christianPhilosophers = {
       {
         work: 'Summa Theologica I-II, Q.94, A.2',
         passage:
-          'The first precept of law is that good is to be done and pursued, and evil is to be avoided. All other precepts of the natural law are based upon this.',
+          'This is the first precept of law, that "good is to be done and pursued, and evil is to be avoided." All other precepts of the natural law are based upon this.',
         context: 'The foundational principle of natural law',
       },
     ],
     famousQuotes: [
-      'To one who has faith, no explanation is necessary. To one without faith, no explanation is possible.',
-      'The things that we love tell us what we are.',
+      // Summa Theologica II-II, Q. 1, Art. 4, ad 3
+      'The light of faith makes us see what we believe.',
+      // Summa Theologica I-II, Q. 73, Art. 1, ad 3
+      "The love of God is unitive, in as much as it draws man's affections from the many to the one.",
+      // Summa Theologica I, Q. 1, Art. 8, ad 2
       'Grace does not destroy nature, but perfects it.',
-      'Beware the man of a single book.',
-      'To love is to will the good of the other.',
+      // Summa Theologica I, Q. 1, Art. 8, ad 2
+      'Although the argument from authority based on human reason is the weakest, yet the argument from authority based on divine revelation is the strongest.',
+      // Summa Theologica I-II, Q. 26, Art. 4 (quoting Aristotle)
+      'To love is to wish good to someone.',
     ],
     areasOfExpertise: [
       'natural law',
@@ -728,10 +751,15 @@ export const christianPhilosophers = {
       },
     ],
     famousQuotes: [
-      'Here I stand, I can do no other. God help me.',
+      // Speech at the Diet of Worms, 18 April 1521, Luther's Works 32:112-113
+      'My conscience is captive to the Word of God. I cannot and I will not retract anything, since it is neither safe nor right to go against conscience. ... May God help me. Amen.',
+      // Preface to Romans, Luther's Works 35:370
       "Faith is a living, daring confidence in God's grace.",
-      'Even if I knew that tomorrow the world would go to pieces, I would still plant my apple tree.',
-      'Peace if possible, truth at all costs.',
+      // The Freedom of a Christian, trans. W. A. Lambert
+      'A Christian man lives not in himself, but in Christ and in his neighbor.',
+      // Large Catechism, First Commandment, trans. F. Bente and W. H. T. Dau
+      'That now, I say, upon which you set your heart and put your trust is properly your god.',
+      // Ein feste Burg ist unser Gott, trans. Frederic Henry Hedge
       'A mighty fortress is our God, a bulwark never failing.',
     ],
     areasOfExpertise: [
@@ -828,11 +856,16 @@ export const christianPhilosophers = {
       },
     ],
     famousQuotes: [
-      'There is not one blade of grass, there is no color in this world that is not intended to make us rejoice.',
-      'We are nowhere forbidden to laugh, or to be satisfied with food... or to be delighted with music, or to drink wine.',
-      "Man's mind is like a store of idolatry and superstition; so much so that if a man believes his own mind it is certain that he will forsake God.",
-      'However many blessings we expect from God, His infinite liberality will always exceed all our wishes and our thoughts.',
-      'There is no knowing that does not begin with knowing God.',
+      // Sermon 10 on 1 Corinthians, quoted in William Bouwsma, John Calvin (1988)
+      'There is not one little blade of grass, there is no color in this world that is not intended to make men rejoice.',
+      // Institutes III.19.9, trans. John Allen
+      'Nor are we any where prohibited to laugh, or to be satiated with food, or to annex new possessions to those already enjoyed by ourselves or by our ancestors, or to be delighted with musical harmony, or to drink wine.',
+      // Institutes I.11.8, trans. John Allen
+      'The mind of man is, if I may be allowed the expression, a perpetual manufactory of idols.',
+      // Commentary on Ephesians 3:20, trans. William Pringle
+      'Whatever expectations we form of Divine blessings, the infinite goodness of God will exceed all our wishes and all our thoughts.',
+      // Institutes I.1.2, trans. John Allen
+      'It is plain that no man can arrive at the true knowledge of himself, without having first contemplated the divine character.',
     ],
     areasOfExpertise: [
       'Reformed theology',
@@ -901,9 +934,12 @@ export const christianPhilosophers = {
       },
     ],
     famousQuotes: [
-      "For God's sake, do not put yourself at odds with the Word of God.",
-      'In the matter of baptism, if I may be pardoned for saying it, I can only conclude that all the doctors have been in error from the time of the apostles.',
-      'The business of truth is not to be deserted even to the sacrifice of our lives.',
+      // First Zurich Disputation (1523), Selected Works, ed. S. M. Jackson (1901)
+      'God will not demand of us what pope, bishop and council establish and command, nor how long this or that has been in praiseworthy and ancient usage, but He will find out how His divine will, word and commandments have been kept.',
+      // Of Baptism (1525), trans. G. W. Bromiley
+      'In this matter of baptism—if I may be pardoned for saying it—I can only conclude that all the doctors have been in error from the time of the apostles.',
+      // First Zurich Disputation (1523), Selected Works, ed. S. M. Jackson (1901)
+      'We desire to speak of the truth, whether a man is bound by divine ordinance to keep that which on account of long usage has been set up as law by men. For we of course think ... that custom should yield to truth.',
     ],
     areasOfExpertise: [
       'Reformed theology',
@@ -965,15 +1001,17 @@ export const christianPhilosophers = {
     keyExcerpts: [
       {
         work: 'History of the Reformation',
-        passage: 'A man with God is always in the majority.',
-        context: "Knox's confidence in divine providence",
+        passage:
+          "O joyful and comfortable are those troubles and adversities which man sustaineth for accomplishment of God's will, revealed by His Word!",
+        context:
+          'Knox writes from Dieppe to encourage the nobles who had asked him home',
       },
     ],
     famousQuotes: [
-      'Give me Scotland, or I die!',
-      'A man with God is always in the majority.',
-      'Lord, give me Scotland or I die.',
-      'The fearful will not inherit the kingdom of God.',
+      // History of the Reformation of Religion in Scotland, ed. C. J. Guthrie (to Queen Mary, 1561)
+      'I pray God, Madam, that ye may be as blessed within the commonwealth of Scotland, if it be the pleasure of God, as ever Deborah was in the commonwealth of Israel.',
+      // History of the Reformation of Religion in Scotland, ed. C. J. Guthrie (after an audience with Queen Mary)
+      'Why should the pleasing face of a gentlewoman affright me? I have looked in the faces of many angry men, and yet have not been afraid, above measure.',
     ],
     areasOfExpertise: [
       'Scottish Reformation',
@@ -1053,9 +1091,12 @@ export const christianPhilosophers = {
       },
     ],
     famousQuotes: [
+      // Loci Communes (1521), trans. Christian Preus
       'To know Christ is to know his benefits.',
-      'In essentials, unity; in non-essentials, liberty; in all things, charity.',
-      'We are saved by grace alone, but the grace that saves is never alone.',
+      // The Augsburg Confession, Article VII
+      'To the true unity of the Church it is enough to agree concerning the doctrine of the Gospel and the administration of the Sacraments.',
+      // The Augsburg Confession, Article VI
+      "This faith is bound to bring forth good fruits, and ... it is necessary to do good works commanded by God, because of God's will, but ... we should not rely on those works to merit justification before God.",
     ],
     areasOfExpertise: [
       'Lutheran theology',
@@ -1143,18 +1184,23 @@ export const christianPhilosophers = {
         context: "Wesley's famous Aldersgate experience of conversion",
       },
       {
-        work: 'Sermon 5: Justification by Faith',
+        work: 'Sermon 43: The Scripture Way of Salvation',
         passage:
-          'Faith is the only condition of justification... the sole condition, without which none is justified; the only condition which is immediately and proximately necessary to justification.',
+          'Faith is the condition, and the only condition, of justification. It is the condition: none is justified but he that believes: without faith no man is justified. ... It remains, that faith is the only condition, which is immediately and proximately necessary to justification.',
         context: "Wesley's affirmation of sola fide",
       },
     ],
     famousQuotes: [
-      'Do all the good you can, by all the means you can, in all the ways you can.',
+      // Sermon 50, The Use of Money
+      'Employ whatever God has entrusted you with, in doing good, all possible good, in every possible kind and degree.',
+      // Journal, 24 May 1738
       'I felt my heart strangely warmed.',
-      'The world is my parish.',
-      'Give me one hundred men who fear nothing but sin and desire nothing but God, and I will shake the world.',
-      'Catch on fire with enthusiasm and people will come for miles to watch you burn.',
+      // Journal, 1739
+      'I look upon all the world as my parish.',
+      // Letter to Alexander Mather, 6 August 1777
+      'Give me one hundred preachers who fear nothing but sin and desire nothing but God, and I care not a straw whether they be clergymen or laymen, such alone will shake the gates of hell and set up the kingdom of heaven upon earth.',
+      // Sermon 39, Catholic Spirit
+      'Though we cannot think alike, may we not love alike? May we not be of one heart, though we are not of one opinion?',
     ],
     areasOfExpertise: [
       'holiness',
@@ -1240,21 +1286,25 @@ export const christianPhilosophers = {
       {
         work: "The Pilgrim's Progress",
         passage:
-          'As I walked through the wilderness of this world, I lighted on a certain place where was a den, and laid me down in that place to sleep; and as I slept, I dreamed a dream.',
+          'As I walked through the wilderness of this world, I lighted on a certain place where was a Den, and I laid me down in that place to sleep: and, as I slept, I dreamed a dream.',
         context: 'The famous opening of the allegory',
       },
       {
         work: 'Grace Abounding',
         passage:
-          "One day, as I was passing in the field... this sentence fell upon my soul: Thy righteousness is in heaven. And I saw, with the eyes of my soul, Jesus Christ at God's right hand.",
+          "But one day, as I was passing in the field, and that too with some dashes on my conscience, fearing lest yet all was not right, suddenly this sentence fell upon my soul, Thy righteousness is in heaven; and methought withal, I saw with the eyes of my soul, Jesus Christ at God's right hand.",
         context: "Bunyan's moment of spiritual breakthrough",
       },
     ],
     famousQuotes: [
-      'You have not lived today until you have done something for someone who can never repay you.',
-      'In prayer it is better to have a heart without words than words without a heart.',
+      // The Pilgrim's Progress, Part I (Christian to Faithful)
+      'The soul of religion is the practical part.',
+      // Mr. John Bunyan's Dying Sayings, Of Prayer
+      'When thou prayest, rather let thy heart be without words than thy words without heart.',
+      // The Pilgrim's Progress, Part II, the shepherd boy's song
       'He that is down needs fear no fall; he that is low no pride.',
-      'Run when I can, walk when I cannot run, and creep when I cannot walk.',
+      // The Pilgrim's Progress, Part II (Mr. Feeble-mind)
+      'This I have resolved on, to wit, to run when I can, to go when I cannot run, and to creep when I cannot go.',
     ],
     areasOfExpertise: [
       'allegory',
@@ -1347,14 +1397,18 @@ export const christianPhilosophers = {
       {
         work: 'Religious Affections',
         passage:
-          'True religion, in great part, consists in holy affections... The Author of human nature has not only given affections to men, but has made them very much the spring of actions.',
+          "True religion, in great part, consists in holy affections. ... The Author of the human nature has not only given affections to men, but has made them very much the spring of men's actions.",
         context: "Edwards' thesis on the centrality of affections",
       },
     ],
     famousQuotes: [
+      // Dissertation on the End for Which God Created the World
       'The happiness of the creature consists in rejoicing in God, by which also God is magnified and exalted.',
-      'Resolution One: I will live for God. Resolution Two: If no one else does, I still will.',
-      'Grace is but glory begun, and glory is but grace perfected.',
+      // Resolutions, 1
+      'Resolved, That I will do whatsoever I think to be most to the glory of God, and my own good, profit, and pleasure, in the whole of my duration.',
+      // A Treatise Concerning Religious Affections
+      'It is grace that is the seed of glory and dawning of glory in the heart, and therefore it is grace that is the earnest of the future inheritance.',
+      // Hypocrites Deficient in the Duty of Prayer
       'Prayer is as natural an expression of faith as breathing is of life.',
     ],
     areasOfExpertise: [
@@ -1449,20 +1503,26 @@ export const christianPhilosophers = {
       {
         work: 'All of Grace',
         passage:
-          'Grace is the opposite of merit... Merit is what we earn or deserve; grace is what God gives, not because we deserve it, but because He is gracious.',
-        context: 'Definition of grace for seekers',
+          'Because God is gracious, therefore sinful men are forgiven, converted, purified, and saved. It is not because of anything in them, or that ever can be in them, that they are saved; but because of the boundless love, goodness, pity, compassion, mercy, and grace of God.',
+        context: 'Why grace, and not anything in us, saves',
       },
       {
-        work: 'Lectures to My Students',
-        passage: 'I take my text and make a beeline for the cross.',
-        context: "Spurgeon's homiletical principle",
+        work: 'Morning and Evening, March 30 (Evening)',
+        passage:
+          'Go at once to the cross. There, and there only, can you get your spirit quickened.',
+        context: 'Counsel to a cold and flagging heart',
       },
     ],
     famousQuotes: [
-      'I have learned to kiss the wave that throws me against the Rock of Ages.',
-      "A Bible that's falling apart usually belongs to someone who isn't.",
-      'Visit many good books, but live in the Bible.',
+      // Sermon "Sin and Grace", Metropolitan Tabernacle Pulpit 54
+      'The wave of temptation may even wash you higher up upon the Rock of ages.',
+      // Morning and Evening
+      'Whatever your especial need may be, you may readily find some promise in the Bible suited to it.',
+      // Morning and Evening
+      'O for grace to study the Bible with Jesus as both our teacher and our lesson!',
+      // Sermon 17, Joseph Attacked by the Archers (1855)
       'If you want truth to go round the world you must hire an express train to pull it; but if you want a lie to go round the world, it will fly.',
+      // The Salt-Cellars, vol. 1 (a proverb he collected)
       'By perseverance the snail reached the ark.',
     ],
     areasOfExpertise: [
@@ -1535,18 +1595,19 @@ export const christianPhilosophers = {
         context: "The moral argument for God's existence",
       },
       {
-        work: 'The Weight of Glory',
+        work: 'Mere Christianity, Book III, Chapter 10',
         passage:
           'If I find in myself a desire which no experience in this world can satisfy, the most probable explanation is that I was made for another world.',
         context: 'The argument from desire (Sehnsucht)',
       },
     ],
     famousQuotes: [
-      "You don't have a soul. You are a soul. You have a body.",
-      'Hardships often prepare ordinary people for an extraordinary destiny.',
-      'I believe in Christianity as I believe that the sun has risen: not only because I see it, but because by it I see everything else.',
-      'Humility is not thinking less of yourself, but thinking of yourself less.',
-      'There are far, far better things ahead than any we leave behind.',
+      // Is Theology Poetry?
+      'I believe in Christianity as I believe that the Sun has risen, not only because I see it but because by it I see everything else.',
+      // Mere Christianity, Book III, Chapter 8 (on "a really humble man")
+      'He will not be thinking about humility: he will not be thinking about himself at all.',
+      // Letter to Mary Willis Shelburne, 17 June 1963
+      'There are better things ahead than any we leave behind.',
     ],
     areasOfExpertise: [
       'Christian apologetics',
@@ -1631,30 +1692,36 @@ export const christianPhilosophers = {
     ],
     keyExcerpts: [
       {
-        work: 'Sermon on Poverty',
+        work: 'Sermon 52, "Blessed Are the Poor"',
         passage:
-          'A man should be so poor that he is not and has not a place wherein God could act. To reserve a place would be to maintain distinctions.',
+          'A man should be so poor that he is not and has not a place for God to act in. To reserve a place would be to maintain distinctions.',
         context: "Eckhart's radical teaching on spiritual poverty",
       },
       {
         work: 'Sermon',
         passage:
-          "The eye with which I see God is the same eye with which God sees me: my eye and God's eye are one eye, one seeing, one knowing and one love.",
+          "The eye with which I see God is the same with which God sees me. My eye and God's eye is one eye, and one sight, and one knowledge, and one love.",
         context: 'The union of the soul with God',
       },
       {
         work: 'Talks of Instruction',
         passage:
-          'People should not worry so much about what they ought to do; they ought to be more concerned about what they should be.',
+          'People should not worry so much about what they do but rather about what they are.',
         context: 'Being over doing',
       },
     ],
     famousQuotes: [
-      'The eye with which I see God is the same eye with which God sees me.',
-      'If the only prayer you ever say is "thank you," it will be enough.',
-      'Be willing to be a beginner every single morning.',
-      'The soul grows by subtraction, not addition.',
-      'God is at home. It is we who have gone out for a walk.',
+      // Sermons, trans. Claud Field
+      'The eye with which I see God is the same with which God sees me.',
+      // German Sermon 27, trans. Maurice O'C. Walshe
+      'If a man had no more to do with God than to be thankful, that would suffice.',
+      // Sermons, trans. Claud Field
+      'God is nearer to me than I am to myself; my existence depends on the nearness and presence of God.',
+      // Sermon on Romans 8:18
+      'God is not found in the soul by adding anything, but by a process of subtraction.',
+      // Sermon on "The kingdom of God is at hand", trans. Raymond B. Blakney
+      'God is within; we are without. God is at home; we are abroad.',
+      // Sermon on Luke 2:49, trans. Raymond B. Blakney
       'What we plant in the soil of contemplation, we shall reap in the harvest of action.',
     ],
     areasOfExpertise: [
@@ -1746,24 +1813,29 @@ export const christianPhilosophers = {
     ],
     keyExcerpts: [
       {
-        work: 'Aurora, Preface',
+        work: 'Aurora, Chapter 19',
         passage:
-          'When I wrestled with God, then I broke through the gates of hell and saw into the being of all beings, into the ground and the unground.',
+          'Suddenly my spirit did break through the gates of hell, even into the innermost moving of the Deity, and there I was embraced in love as a bridegroom embraces his dearly beloved bride.',
         context: 'Böhme describes his mystical breakthrough',
       },
       {
         work: 'The Way to Christ',
         passage:
-          'When thou art quiet and still from the thinking and willing of self, the eternal hearing, seeing, and speaking will be revealed in thee.',
+          'When thou standest still from the thinking of self, and the willing of self; when both thy intellect and will are quiet, and passive to the impressions of the Eternal Word and Spirit ... then the eternal hearing, seeing, and speaking will be revealed in thee.',
         context: 'On inner stillness and revelation',
       },
     ],
     famousQuotes: [
-      'When thou art quiet from the thinking of self, the eternal hearing, seeing, and speaking will be revealed in thee.',
-      'Heaven and hell are within us, and we carry them around wherever we go.',
-      "The soul is a fire, and it burns either in the fire of God's love or in the fire of wrath.",
+      // The Way to Christ, Of the Supersensual Life
+      'Blessed art thou therefore if that thou canst stand still from self-thinking and self-willing, and canst stop the wheel of thy imagination and senses.',
+      // The Way to Christ, Of Heaven and Hell
+      "Heaven and Hell are present everywhere, and it is but the turning of the will either into God's love or into His wrath, that introduceth into them.",
+      // The Confessions of Jacob Boehme
+      "The soul is in its first being a magical fire-source from God's nature. It is an intense and incessant desire after the divine Light.",
+      // Theosophic Questions 3, as quoted by Hegel
       'In Yes and No all things consist.',
-      'God is all things, and yet he is none of all.',
+      // The Way to Christ, Of True Resignation
+      'Of God, and in Him, are all Things, Darkness and Light, Anger and Love, Fire and Light; but He calleth Himself God, only as to the Light of His Love.',
     ],
     areasOfExpertise: [
       'Christian theosophy',
@@ -1879,7 +1951,7 @@ export const christianPhilosophers = {
       {
         work: 'Life, Chapter 8',
         passage:
-          'Mental prayer is nothing else than an intimate friendship, a frequent heart-to-heart conversation with Him by whom we know ourselves to be loved.',
+          'Mental prayer is nothing else, in my opinion, but being on terms of friendship with God, frequently conversing in secret with Him Who, we know, loves us.',
         context: 'Definition of mental prayer',
       },
       {
@@ -1890,11 +1962,16 @@ export const christianPhilosophers = {
       },
     ],
     famousQuotes: [
-      'Prayer is nothing else than being on terms of friendship with God.',
-      'Let nothing disturb you, let nothing frighten you. All things pass away. God never changes.',
-      "We can only learn to know ourselves and do what we can—namely, surrender our will and fulfill God's will in us.",
-      'You pay God a compliment by asking great things of Him.',
-      'Christ has no body now but yours. No hands, no feet on earth but yours.',
+      // Life 8, trans. David Lewis
+      'Mental prayer is nothing else, in my opinion, but being on terms of friendship with God, frequently conversing in secret with Him Who, we know, loves us.',
+      // Poem kept in her breviary, trans. H. W. Longfellow
+      'Let nothing disturb thee, Nothing affright thee; All things are passing; God never changeth.',
+      // Interior Castle, Second Mansions, trans. the Benedictines of Stanbrook
+      'Remember, it is of the greatest importance—the sole aim of one beginning to practise prayer should be to endure trials, and to resolve and strive to the utmost of her power to conform her own will to the will of God.',
+      // The Way of Perfection 42, trans. the Benedictines of Stanbrook
+      'What does it matter if we pray for great things—we are asking it of One Who is all-powerful? It would be an insult to ask a great emperor for a farthing.',
+      // Interior Castle, Seventh Mansions 4, trans. the Benedictines of Stanbrook
+      'Our Lord does not care so much for the importance of our works as for the love with which they are done.',
     ],
     areasOfExpertise: [
       'mystical theology',
@@ -2004,27 +2081,32 @@ export const christianPhilosophers = {
       {
         work: 'Ascent of Mount Carmel, Book I',
         passage:
-          'To reach satisfaction in all, desire its possession in nothing. To come to possess all, desire the possession of nothing.',
+          'To reach satisfaction in all, desire satisfaction in nothing. To come to possess all, desire the possession of nothing.',
         context: 'The paradox of nada and todo',
       },
       {
         work: 'Dark Night, Book II',
         passage:
-          'This dark night is an inflow of God into the soul, which purges it of its ignorances and imperfections, habitual, natural, and spiritual.',
+          'The dark night is a certain inflowing of God into the soul which cleanses it of its ignorances and imperfections, habitual, natural, and spiritual.',
         context: 'The nature of the dark night',
       },
       {
         work: 'Spiritual Canticle, Stanza 1',
         passage:
-          'Where have You hidden, Beloved, and left me moaning? You fled like the stag after wounding me; I went out calling You, but You were gone.',
+          'Where have You hidden, Beloved, and left me moaning? You fled like the stag after wounding me; I went out calling You, and You were gone.',
         context: "The soul's longing for God",
       },
     ],
     famousQuotes: [
-      'In the evening of life, we will be judged on love alone.',
-      'If you wish to be sure of the road you tread, close your eyes and walk in the dark.',
-      'The soul that is attached to anything, however much good there may be in it, will not arrive at the liberty of divine union.',
-      'Where there is no love, put love—and you will find love.',
+      // Sayings of Light and Love 64, as quoted in the Catechism 1022
+      'At the evening of life, we shall be judged on our love.',
+      // The Dark Night of the Soul, Book II
+      'If he wishes to be sure of the road he travels on, he must close his eyes and walk in the dark.',
+      // Ascent of Mount Carmel I.11.4, trans. E. Allison Peers
+      'The soul that has attachment to anything, however much virtue it possess, will not attain to the liberty of Divine union.',
+      // Letter 26, 6 July 1591, trans. Kieran Kavanaugh and Otilio Rodriguez
+      'Where there is no love, put love, and you will draw out love.',
+      // Ascent of Mount Carmel I.13.11, trans. Kieran Kavanaugh and Otilio Rodriguez
       'To reach satisfaction in all, desire satisfaction in nothing.',
     ],
     areasOfExpertise: [
