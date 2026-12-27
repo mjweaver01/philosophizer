@@ -44,6 +44,8 @@ export function ModelSelector({
       name: model.costPerToken
         ? `${model.name} ($${model.costPerToken.prompt}/$${model.costPerToken.completion} per 1M)`
         : model.name,
+      // Leave the cost out, so "1.5" finds versions and not prices
+      searchText: `${model.name} ${model.id}`,
     })) || [];
 
   return (
@@ -63,6 +65,9 @@ export function ModelSelector({
         emptyValue={null}
         openUpward={openUpward}
         disabled={disabled || loading}
+        searchable
+        searchPlaceholder="Search models..."
+        noResultsText="No models found"
       />
     </div>
   );
