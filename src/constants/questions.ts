@@ -84,6 +84,10 @@ export const QUESTIONS_BY_TRADITION: Record<string, string[]> = {
     'What does Maundy Thursday teach about love and service?',
     'What does obedience look like when it is rooted in love?',
     'What is the beatific vision?',
+    'Why did God become man according to Athanasius and Anselm?',
+    'What did John Chrysostom say about wealth and the poor?',
+    'How did Boethius find consolation in prison?',
+    'What can the Rule of Saint Benedict teach me about daily life?',
   ],
   'Christian Mysticism': [
     'How can I experience union with God?',
@@ -102,6 +106,8 @@ export const QUESTIONS_BY_TRADITION: Record<string, string[]> = {
     'What is the ground of being?',
     'How should I practice lectio divina?',
     'How do I empty myself to be filled with God?',
+    'What did Julian of Norwich mean by "all shall be well"?',
+    'What are the four degrees of love according to Bernard of Clairvaux?',
   ],
   'Protestant Reformation': [
     'What is justification by faith alone?',
@@ -140,6 +146,8 @@ export const QUESTIONS_BY_TRADITION: Record<string, string[]> = {
     "What is the Christian life like according to Bunyan's Pilgrim's Progress?",
     'What did Jonathan Edwards say about religious affections?',
     "How did Spurgeon balance God's sovereignty with evangelism?",
+    'What does Johann Arndt mean by true Christianity?',
+    'How did Johann Gerhard meditate on the birth of Christ?',
   ],
   'Christian Apologetics': [
     "What are the arguments for God's existence?",
@@ -160,6 +168,7 @@ export const QUESTIONS_BY_TRADITION: Record<string, string[]> = {
     'What is mere Christianity?',
     'How do I answer the trilemma about Jesus?',
     'What is the paradox of Christianity?',
+    "What is Pascal's wager?",
   ],
   'Eastern Philosophy': [
     'What is enlightenment?',

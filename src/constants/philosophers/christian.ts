@@ -230,6 +230,154 @@ export const christianPhilosophers = {
     ],
   },
 
+  athanasius: {
+    id: 'athanasius',
+    name: 'Athanasius of Alexandria (Saint Athanasius)',
+    era: 'c. 296–373',
+    tradition: 'Early Christian Theology / Patristics',
+    description:
+      'Bishop of Alexandria who defended the full divinity of Christ against the Arians and was driven into exile five times for it. His short book On the Incarnation explains why God became man, and his Life of Antony carried the monastic ideal across the Christian world.',
+    keyTeachings: [
+      'The Word became man so that human beings could be renewed in the image of God',
+      'The Son is of one being with the Father, not the first of the creatures',
+      'Only God himself can save, so the Christ who saves must be truly God',
+      'Death has lost its power through the cross and resurrection',
+      'The Easter feast is kept by a holy life, not only by a date',
+    ],
+    keyConcepts: [
+      {
+        name: 'The Incarnation',
+        explanation:
+          'The Word through whom all things were made took a human body, offered it to death for all, and so restored the image of God that sin had ruined.',
+        relatedTerms: ['image of God', 'redemption', 'resurrection'],
+      },
+      {
+        name: 'Homoousios (of one being)',
+        explanation:
+          'The word of the Council of Nicaea (325) that the Son is of the same being as the Father. Athanasius spent his life defending what it protects: that in Christ we meet God himself.',
+        relatedTerms: ['Nicaea', 'Trinity', 'Arianism'],
+      },
+      {
+        name: 'Deification',
+        explanation:
+          'God became human so that humans might share by grace in the life of God, not by changing nature but by being joined to the Son.',
+        relatedTerms: ['theosis', 'grace', 'adoption'],
+      },
+    ],
+    notableWorks: [
+      'Against the Heathen',
+      'On the Incarnation of the Word',
+      'Four Discourses Against the Arians',
+      'Life of Antony',
+      'Festal Letters',
+    ],
+    textSources: [
+      {
+        id: 'athanasius-incarnation',
+        title: 'On the Incarnation of the Word',
+        url: 'https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.txt',
+        format: 'txt',
+        description:
+          'Why the Word of God took a human body, died and rose again (tr. Archibald Robertson)',
+        parts: [
+          {
+            from: 'On the Incarnation of the Word. §1. Introductory',
+            to: 'Depositio Arii.',
+          },
+        ],
+      },
+      {
+        id: 'athanasius-against-heathen',
+        title: 'Against the Heathen',
+        url: 'https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.txt',
+        format: 'txt',
+        description:
+          'The companion to On the Incarnation: idolatry, the soul, and creation as a witness to God (tr. Archibald Robertson)',
+        parts: [
+          {
+            from: 'Against the Heathen. §1. Introduction:--The purpose',
+            to: 'Introduction to the Treatise on the Incarnation of the Word',
+          },
+        ],
+      },
+      {
+        id: 'athanasius-life-antony',
+        title: 'Life of Antony',
+        url: 'https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.txt',
+        format: 'txt',
+        description:
+          'The life of the first great desert monk (tr. H. Ellershaw)',
+        parts: [
+          {
+            from: 'The life and conversation of our holy Father, Antony',
+            to: 'Introduction to Ad Episcopos',
+          },
+        ],
+      },
+      {
+        id: 'athanasius-against-arians',
+        title: 'Discourses Against the Arians (I–III)',
+        url: 'https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.txt',
+        format: 'txt',
+        description:
+          'His main defense of the divinity of the Son. The fourth discourse is left out because it is probably not his',
+        parts: [
+          {
+            from: 'Discourse I. Chapter I.--Introduction. Reason for writing',
+            to: 'Excursus B.',
+          },
+          {
+            from: 'Discourse II. Chapter XIV.--Texts explained',
+            to: 'Excursus C.',
+          },
+        ],
+      },
+      {
+        id: 'athanasius-letters',
+        title: 'Festal and Personal Letters',
+        url: 'https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.txt',
+        format: 'txt',
+        description:
+          'Easter letters to his churches, and letters to monks, bishops and friends',
+        parts: [
+          {
+            from: 'I. Festal Letters. Letter I.--For 329.',
+            to: 'Memorandum.--On other Letters',
+          },
+        ],
+      },
+    ],
+    keyExcerpts: [
+      {
+        work: 'On the Incarnation of the Word',
+        passage:
+          'For He was made man that we might be made God; and He manifested Himself by a body that we might receive the idea of the unseen Father; and He endured the insolence of men that we might inherit immortality.',
+        context: 'Section 54, his summary of why the Word became flesh',
+      },
+      {
+        work: 'Festal Letters',
+        passage:
+          'For, being life, He died that He might make us alive, being the Word, He became flesh, that He might instruct the flesh in the Word, and being the fountain of life, He thirsted our thirst, that thereby He might urge us to the feast.',
+        context: 'Letter XIV, for Easter 342',
+      },
+    ],
+    famousQuotes: [
+      // Life of Antony, Antony to the monks
+      'But fear not to hear of virtue, nor be astonished at the name. For it is not far from us, nor is it without ourselves, but it is within us, and is easy if only we are willing.',
+      // Festal Letters, Letter XI, for 339
+      'For all present matters are trifling compared with those which are future.',
+      // Against the Heathen 2
+      'So purity of soul is sufficient of itself to reflect God.',
+    ],
+    areasOfExpertise: [
+      'Incarnation',
+      'Trinity',
+      'divinity of Christ',
+      'early monasticism',
+      'Easter',
+    ],
+  },
+
   gregoryOfNyssa: {
     id: 'gregoryOfNyssa',
     name: 'Gregory of Nyssa',
@@ -351,6 +499,207 @@ export const christianPhilosophers = {
       'Trinity',
       'eschatology',
       'anthropology',
+    ],
+  },
+
+  johnChrysostom: {
+    id: 'johnChrysostom',
+    name: 'John Chrysostom',
+    era: 'c. 347–407',
+    tradition: 'Early Christian Theology / Patristics',
+    description:
+      'Preacher of Antioch and archbishop of Constantinople whose name means "golden-mouthed". He preached through whole books of the Bible in plain, vivid language, pressed the rich to care for the poor, and died in exile after offending the imperial court.',
+    keyTeachings: [
+      'Scripture is for everyone, not only for monks and clergy',
+      'Christ is served, or neglected, in the poor',
+      'No one can truly be harmed except by his own choices',
+      'Fasting means little without mercy and a guarded tongue',
+      'A pastor leads by persuasion and example, never by force',
+    ],
+    keyConcepts: [
+      {
+        name: 'Christ in the Poor',
+        explanation:
+          'Honoring Christ at the altar while ignoring him in the hungry and the naked is a contradiction. Almsgiving belongs to worship.',
+        relatedTerms: ['almsgiving', 'mercy', 'wealth'],
+      },
+      {
+        name: 'Expository Preaching',
+        explanation:
+          'He worked through books of the Bible passage by passage, first explaining the plain sense and then turning to how his hearers should live.',
+        relatedTerms: ['homily', 'exegesis', 'Antioch'],
+      },
+      {
+        name: 'Invulnerability of the Soul',
+        explanation:
+          'Poverty, slander, exile and death cannot damage a person. Only sin freely chosen can, so the just are safe in every loss.',
+        relatedTerms: ['suffering', 'virtue', 'providence'],
+      },
+    ],
+    notableWorks: [
+      'On the Priesthood',
+      'Homilies on the Statues',
+      'Homilies on Matthew',
+      'Homilies on John',
+      'Homilies on Romans',
+      'Letters to Olympias',
+    ],
+    textSources: [
+      {
+        id: 'chrysostom-priesthood',
+        title: 'On the Priesthood',
+        url: 'https://ccel.org/ccel/s/schaff/npnf109/cache/npnf109.txt',
+        format: 'txt',
+        description:
+          'A dialogue on the weight of caring for souls (tr. W. R. W. Stephens)',
+        parts: [
+          {
+            from: 'I had many genuine and true friends',
+            to: 'St. Chrysostom: an exhortation to theodore',
+          },
+        ],
+      },
+      {
+        id: 'chrysostom-statues',
+        title: 'Homilies on the Statues',
+        url: 'https://ccel.org/ccel/s/schaff/npnf109/cache/npnf109.txt',
+        format: 'txt',
+        description:
+          'Twenty-one sermons to a frightened city during Lent of 387',
+        parts: [
+          {
+            from:
+              'Homily I. The Argument. This Homily was delivered in the Old Church of Antioch',
+            to: 'INDEXES OF SUBJECTS.',
+          },
+        ],
+      },
+      {
+        id: 'chrysostom-homilies-letters',
+        title: 'Select Homilies, Treatises and Letters',
+        url: 'https://ccel.org/ccel/s/schaff/npnf109/cache/npnf109.txt',
+        format: 'txt',
+        description:
+          'To a young widow, to those preparing for baptism, on demons, prayer, enemies and the fall of Eutropius, that no one can harm the man who does not injure himself, and letters to Olympias',
+        parts: [
+          {
+            from: 'letter to a young widow. 1. That you have sustained',
+            to: 'St. Chrysostom: homilies on s. ignatius',
+          },
+          {
+            from: 'instructions to catechumens. first instruction.',
+            to: 'St. Chrysostom: Homily i against those who say',
+          },
+          {
+            from:
+              'Homily I. Against those who say that demons govern human affairs',
+            to: 'St. Chrysostom: Homily on the passage (Matt. xxvi. 19)',
+          },
+          {
+            from: 'On the passage "Father if it be possible',
+            to: 'St. Chrysostom: Homily on the paralytic',
+          },
+          {
+            from: 'homily on the paralytic let down through the roof. 1.',
+            to: 'St. Chrysostom: Homily to those who had not attended',
+          },
+          {
+            from: 'to those who had not attended the assembly. To those',
+            to: 'St. Chrysostom: Homily against publishing the errors',
+          },
+          {
+            from: 'against publishing the errors of the brethren. HOMILY.',
+            to: 'St. Chrysostom: two Homilies on eutropius',
+          },
+          {
+            from: 'Homily I. On Eutropius, the eunuch, Patrician and Consul.',
+            to: 'St. Chrysostom: a treatise to prove',
+          },
+          {
+            from:
+              'A TREATISE TO PROVE THAT NO ONE CAN HARM THE MAN WHO DOES NOT INJURE HIMSELF.',
+            to: 'letters of st. chrysostom to olympias',
+          },
+          {
+            from: 'letters to olympias. to my lady.',
+            to: 'The following letter is added as a specimen',
+          },
+        ],
+      },
+      {
+        id: 'chrysostom-matthew',
+        title: 'Homilies on the Gospel of Matthew',
+        url: 'https://ccel.org/ccel/s/schaff/npnf110/cache/npnf110.txt',
+        format: 'txt',
+        description:
+          'Ninety homilies through the whole Gospel (tr. George Prevost, rev. M. B. Riddle)',
+        parts: [
+          {
+            from: 'It were indeed meet for us not at all to require',
+            to: 'INDEX OF SUBJECTS.',
+          },
+        ],
+      },
+      {
+        id: 'chrysostom-john',
+        title: 'Homilies on the Gospel of John',
+        url: 'https://ccel.org/ccel/s/schaff/npnf114/cache/npnf114.txt',
+        format: 'txt',
+        description:
+          'Eighty-eight homilies through the whole Gospel (tr. G. T. Stupart)',
+        parts: [
+          {
+            from: 'They that are spectators of the heathen games',
+            to:
+              'the homilies of St. john Chrysostom archbishop of constantinople, on the epistle to the hebrews',
+          },
+        ],
+      },
+      {
+        id: 'chrysostom-romans',
+        title: 'Homilies on Romans',
+        url: 'https://ccel.org/ccel/s/schaff/npnf111/cache/npnf111.txt',
+        format: 'txt',
+        description:
+          'Thirty-two homilies through the letter (tr. J. B. Morris and W. H. Simcox)',
+        parts: [
+          {
+            from: 'As I keep hearing the Epistles of the blessed Paul read',
+            to: 'INDEX OF SUBJECTS.',
+          },
+        ],
+      },
+    ],
+    keyExcerpts: [
+      {
+        work: 'Homilies on Matthew',
+        passage:
+          "Wouldest thou do honor to Christ's body? Neglect Him not when naked; do not while here thou honorest Him with silken garments, neglect Him perishing without of cold and nakedness.",
+        context: 'Homily 50, on rich gifts to the altar while the poor go cold',
+      },
+      {
+        work: 'On the Priesthood',
+        passage:
+          'In our case the wrong-doer must be made better, not by force, but by persuasion.',
+        context: 'Book II, on how a pastor differs from a judge',
+      },
+    ],
+    famousQuotes: [
+      // A Treatise to Prove that No One Can Harm the Man Who Does Not Injure Himself 12
+      'Thus in no case will any one be able to injure a man who does not choose to injure himself.',
+      // Homilies on Romans, The Argument
+      'For from this it is that our countless evils have arisen--from ignorance of the Scriptures.',
+      // Homilies on the Statues, Homily III 12
+      'Let the mouth too fast from disgraceful speeches and railing. For what doth it profit if we abstain from birds and fishes; and yet bite and devour our brethren?',
+      // Homilies on Matthew, Homily 50
+      'For the church is not a gold foundry nor a workshop for silver, but an assembly of angels.',
+    ],
+    areasOfExpertise: [
+      'preaching',
+      'Scripture',
+      'wealth and poverty',
+      'pastoral care',
+      'suffering',
     ],
   },
 
@@ -486,6 +835,727 @@ export const christianPhilosophers = {
       'theodicy',
       'Christian philosophy',
       'church and state',
+    ],
+  },
+
+  boethius: {
+    id: 'boethius',
+    name: 'Boethius',
+    era: 'c. 480–524',
+    tradition: 'Christian Philosophy / Patristics',
+    description:
+      'Roman statesman and scholar who carried Greek logic into the Latin Middle Ages. Accused of treason and awaiting execution, he wrote The Consolation of Philosophy, in which Lady Philosophy leads him from grief over lost fortune to God as the highest good.',
+    keyTeachings: [
+      'Fortune gives nothing that is truly ours, so losing it cannot take our happiness',
+      'True happiness is found only in God, the highest good',
+      'Evil is weakness: the wicked fail to reach what everyone desires',
+      'Providence orders all things, even those that look like chance',
+      'God sees all time in one present, so his knowledge does not take away free will',
+    ],
+    keyConcepts: [
+      {
+        name: "Fortune's Wheel",
+        explanation:
+          'Wealth, rank and fame turn with the wheel of Fortune. Whoever trusts them must expect them to leave.',
+        relatedTerms: ['fortune', 'loss', 'detachment'],
+      },
+      {
+        name: 'Eternity',
+        explanation:
+          'Eternity is not endless time but the full possession of endless life at a single moment. God therefore sees our future free choices as present.',
+        relatedTerms: ['foreknowledge', 'free will', 'providence'],
+      },
+      {
+        name: 'Person',
+        explanation:
+          'His definition of a person, "the individual substance of a rational nature", shaped how the West spoke of the Trinity and of human beings.',
+        relatedTerms: ['Trinity', 'two natures', 'substance'],
+      },
+    ],
+    notableWorks: [
+      'The Consolation of Philosophy',
+      'On the Trinity',
+      'On the Catholic Faith',
+      'Against Eutyches and Nestorius',
+    ],
+    textSources: [
+      {
+        id: 'boethius-consolation',
+        title: 'The Consolation of Philosophy',
+        url: 'https://www.gutenberg.org/cache/epub/14328/pg14328.txt',
+        format: 'txt',
+        description:
+          'Written in prison: fortune, happiness, evil, providence and free will (tr. H. R. James)',
+        parts: [
+          {
+            from: 'Who wrought my studious numbers',
+            to: 'EPILOGUE',
+          },
+        ],
+      },
+      {
+        id: 'boethius-tractates',
+        title: 'The Theological Tractates',
+        url: 'https://www.gutenberg.org/cache/epub/13316/pg13316.txt',
+        format: 'txt',
+        description:
+          'Five short works on the Trinity, goodness, the Christian faith and the person of Christ (tr. H. F. Stewart and E. K. Rand)',
+        // Latin and English alternate in the file, so only the English is kept
+        parts: [
+          {
+            from: 'THE TRINITY IS ONE GOD NOT THREE GODS',
+            to: '[8] Cf. the discussion of human _ratio_',
+          },
+          {
+            from: 'I. There are many who claim as theirs',
+            to: '[10] The terms _differentia, numerus, species,_ are',
+          },
+          {
+            from: 'II. We will now begin a careful consideration',
+            to: '[12] By Cicero (_Tusc_. v. 7. 19).',
+          },
+          {
+            from: 'III. Now God differs from God in no',
+            to: '[17] e.g. if I say "one, one,',
+          },
+          {
+            from: 'IV. There are in all ten categories which',
+            to: '[20] Gilbert de la Porree in his',
+          },
+          {
+            from: 'V. Let us now consider the category of',
+            to: '[23] _Dominus_ and _seruus_ are similarly used',
+          },
+          {
+            from: 'VI. But since no relation can be affirmed',
+            to: '[26] Cf. _Cons._ v. pr. 4 and',
+          },
+          {
+            from: 'ANICIUS MANLIUS SEVERINUS BOETHIUS MOST HONOURABLE, OF THE',
+            to: '[27] i.e. _personaliter_ (Ioh. Scottus _ad loc._).',
+          },
+          {
+            from: 'FROM THE SAME TO THE SAME HOW SUBSTANCES',
+            to: '[32] Similarly Porphyry divided the works of',
+          },
+          {
+            from: 'ON THE CATHOLIC FAITH[43] The Christian Faith is',
+            to: '[43] The conclusions adverse to the genuineness',
+          },
+          {
+            from: 'A TREATISE AGAINST EUTYCHES AND NESTORIUS BY ANICIUS',
+            to: '[53] Evidently the letter addressed to Pope',
+          },
+          {
+            from: 'I. Nature, then, may be affirmed either of',
+            to: 'II. Sed de persona maxime dubitari potest,',
+          },
+          {
+            from: 'II. But the proper definition of Person is',
+            to: '[58] For a similar example of the',
+          },
+          {
+            from: 'III. Wherefore if Person belongs to substances alone,',
+            to: "[60] Boethius's definition of _persona_ was adopted",
+          },
+          {
+            from: 'IV. You must consider that all I have',
+            to: '[66] Cf. the discussion of _aequiuoca_=[Greek: homonumos]',
+          },
+          {
+            from: 'V. I must now pass to Eutyches who,',
+            to: '[70] The ecclesiastical _uia media_, with the',
+          },
+          {
+            from: 'VI. I think enough has been said on',
+            to: 'VII. Restat ut, quemadmodum catholica fides dicat,',
+          },
+          {
+            from: 'VII. It remains for us to show how',
+            to: '[75] _Vide supra_, p. 100 note.',
+          },
+          {
+            from: 'VIII. Nevertheless there remains yet another question which',
+            to: '[76] This _respondendum_ has the true Thomist',
+          },
+        ],
+      },
+    ],
+    keyExcerpts: [
+      {
+        work: 'The Consolation of Philosophy',
+        passage:
+          'So true is it that nothing is wretched, but thinking makes it so, and conversely every lot is happy if borne with equanimity.',
+        context: 'Book II, chapter 4, Philosophy to Boethius on his exile',
+      },
+      {
+        work: 'The Consolation of Philosophy',
+        passage:
+          'Therefore, withstand vice, practise virtue, lift up your souls to right hopes, offer humble prayers to Heaven. Great is the necessity of righteousness laid upon you if ye will not hide it from yourselves, seeing that all your actions are done before the eyes of a Judge who seeth all things.',
+        context: 'The closing words of Book V',
+      },
+    ],
+    famousQuotes: [
+      // The Consolation of Philosophy, Book V, ch. VI
+      'Now, eternity is the possession of endless life whole and perfect at a single moment.',
+      // The Consolation of Philosophy, Book I, ch. IV
+      'If God exists, whence comes evil? Yet whence comes good, if He exists not?',
+      // The Consolation of Philosophy, Book III, ch. V
+      'Him whom good fortune has made a friend, ill fortune will make an enemy.',
+      // Against Eutyches and Nestorius III
+      'The individual substance of a rational nature.',
+    ],
+    areasOfExpertise: [
+      'happiness',
+      'providence',
+      'free will',
+      'problem of evil',
+      'consolation',
+    ],
+  },
+
+  benedictOfNursia: {
+    id: 'benedictOfNursia',
+    name: 'Benedict of Nursia (Saint Benedict)',
+    era: 'c. 480–547',
+    tradition: 'Christian Monasticism / Benedictine Spirituality',
+    description:
+      'Founder of the abbey of Monte Cassino and author of the Rule that shaped monastic life in the West. The Rule sets a steady pattern of prayer, reading and work under an abbot, strict in aim but moderate in its demands.',
+    keyTeachings: [
+      "Listen first: the spiritual life begins with obedience to God's voice",
+      'Put nothing before the love of Christ',
+      'Balance prayer, sacred reading and manual work',
+      'Humility is the ladder by which the soul climbs to God',
+      'Receive the guest, the sick and the poor as Christ',
+    ],
+    keyConcepts: [
+      {
+        name: 'Prayer and Work',
+        explanation:
+          'The day is divided between the common psalms, the Work of God, and hours of labor and reading. Each keeps the others healthy.',
+        relatedTerms: ['psalms', 'labor', 'lectio divina'],
+      },
+      {
+        name: 'Twelve Steps of Humility',
+        explanation:
+          'Chapter 7 describes humility as a ladder that begins with the fear of God and ends in the love that casts out fear.',
+        relatedTerms: ['humility', 'obedience', "Jacob's ladder"],
+      },
+      {
+        name: 'Stability',
+        explanation:
+          'A monk promises to stay in one community and grow there, rather than wander in search of a better place.',
+        relatedTerms: ['community', 'perseverance', 'vows'],
+      },
+    ],
+    notableWorks: ['The Rule of Saint Benedict'],
+    textSources: [
+      {
+        id: 'benedict-rule',
+        title: 'The Rule of Saint Benedict',
+        url: 'https://www.gutenberg.org/cache/epub/50040/pg50040.txt',
+        format: 'txt',
+        description:
+          'The whole Rule: prologue and seventy-three chapters (tr. Leonard J. Doyle)',
+        parts: [
+          {
+            from: 'Listen, my son, to your master’s precepts',
+          },
+        ],
+      },
+    ],
+    keyExcerpts: [
+      {
+        work: 'The Rule of Saint Benedict',
+        passage:
+          'Listen, my son, to your master’s precepts, and incline the ear of your heart.',
+        context: 'The opening words of the Prologue',
+      },
+      {
+        work: 'The Rule of Saint Benedict',
+        passage:
+          'For as we advance in the religious life and in faith, our hearts expand and we run the way of God’s commandments with unspeakable sweetness of love.',
+        context: 'The end of the Prologue',
+      },
+    ],
+    famousQuotes: [
+      // Rule, ch. 48
+      'Idleness is the enemy of the soul.',
+      // Rule, ch. 4, the tools of good works
+      'To prefer nothing to the love of Christ.',
+      // Rule, Prologue
+      'And so we are going to establish a school for the service of the Lord.',
+      // Rule, ch. 3
+      'The Lord often reveals to the younger what is best.',
+    ],
+    areasOfExpertise: [
+      'monastic life',
+      'humility',
+      'community',
+      'prayer',
+      'work',
+    ],
+  },
+
+  gregoryTheGreat: {
+    id: 'gregoryTheGreat',
+    name: 'Gregory the Great (Pope Gregory I)',
+    era: 'c. 540–604',
+    tradition: 'Early Christian Theology / Patristics',
+    description:
+      'Roman official turned monk who became pope in a time of war, plague and famine. His Pastoral Rule taught bishops for centuries how to guide different people in different ways, and his Dialogues preserved the life of Saint Benedict.',
+    keyTeachings: [
+      'The care of souls is the hardest of all arts',
+      'A pastor must live what he preaches',
+      'Different people need different counsel',
+      'The active life and the contemplative life belong together',
+      'Those who lead must keep watch over their own weakness',
+    ],
+    keyConcepts: [
+      {
+        name: 'Pastoral Care',
+        explanation:
+          'The leader of souls must be close to everyone in compassion and above everyone in contemplation, holding inner and outer duties together.',
+        relatedTerms: ['shepherd', 'leadership', 'compassion'],
+      },
+      {
+        name: 'Fitted Counsel',
+        explanation:
+          'Most of the Pastoral Rule pairs opposite kinds of people, such as the joyful and the sad or the bold and the shy, and says how to admonish each.',
+        relatedTerms: ['admonition', 'discernment', 'preaching'],
+      },
+      {
+        name: 'Contemplation and Action',
+        explanation:
+          'He longed for the quiet of the monastery but held that love of neighbor calls the contemplative back to serve.',
+        relatedTerms: ['monasticism', 'service', 'prayer'],
+      },
+    ],
+    notableWorks: [
+      'The Book of Pastoral Rule',
+      'Dialogues',
+      'Moralia (Morals on the Book of Job)',
+      'Homilies on the Gospels',
+      'Letters',
+    ],
+    textSources: [
+      {
+        id: 'gregory-great-pastoral-rule',
+        title: 'The Book of Pastoral Rule',
+        url: 'https://ccel.org/ccel/s/schaff/npnf212/cache/npnf212.txt',
+        format: 'txt',
+        description:
+          'How to come to the care of souls, how to live in it and how to teach (tr. James Barmby)',
+        parts: [
+          {
+            from: 'With kind and humble intent thou reprovest me',
+            to: 'Register of the Epistles of Saint Gregory',
+          },
+        ],
+      },
+      {
+        id: 'gregory-great-life-benedict',
+        title: 'The Life of Saint Benedict (Dialogues, Book II)',
+        url:
+          'https://www.ccel.org/ccel/g/gregory/life_rule/cache/life_rule.txt',
+        format: 'txt',
+        description:
+          "The main early source for Benedict's life, in an 1898 edition of a 1638 translation",
+        parts: [
+          {
+            from:
+              'THERE was a man of venerable life, Benedict by name and grace',
+            to: 'CHRONOLOGY',
+          },
+        ],
+      },
+    ],
+    keyExcerpts: [
+      {
+        work: 'The Book of Pastoral Rule',
+        passage:
+          'The ruler should be a near neighbour to every one in sympathy, and exalted above all in contemplation.',
+        context: 'Part II, chapter 5',
+      },
+      {
+        work: 'The Book of Pastoral Rule',
+        passage:
+          "For that voice more readily penetrates the hearer's heart, which the speaker's life commends, since what he commands by speaking he helps the doing of by shewing.",
+        context: 'Part II, chapter 3, on teaching by example',
+      },
+    ],
+    famousQuotes: [
+      // Pastoral Rule, Part I, ch. 1
+      'The government of souls is the art of arts!',
+      // Pastoral Rule, Part I, ch. 2
+      'For certainly no one does more harm in the Church than one who has the name and rank of sanctity, while he acts perversely.',
+      // Pastoral Rule, Part I, ch. 7
+      'For there are two precepts of charity; the love of God and of our neighbour.',
+    ],
+    areasOfExpertise: [
+      'pastoral care',
+      'leadership',
+      'preaching',
+      'monastic life',
+      'contemplation',
+    ],
+  },
+
+  johnOfDamascus: {
+    id: 'johnOfDamascus',
+    name: 'John of Damascus',
+    era: 'c. 675–749',
+    tradition: 'Early Christian Theology / Patristics',
+    description:
+      'Monk near Jerusalem who lived under Muslim rule and gathered the teaching of the Greek Fathers into one ordered book. His defense of images against the iconoclast emperor argues from the Incarnation: the God who took flesh can be pictured.',
+    keyTeachings: [
+      'God is beyond our understanding, yet has shown us what we need to know',
+      'The Father, Son and Holy Spirit dwell in one another without confusion',
+      'Christ is one person in two complete natures',
+      'Because God became visible in the flesh, he may be shown in images',
+      'Worship belongs to God alone; honor given to an image passes to the one it shows',
+    ],
+    keyConcepts: [
+      {
+        name: 'Defense of Images',
+        explanation:
+          'The ban on images guarded the invisible God. Once God had been seen in the flesh, a picture of Christ confesses that the Incarnation really happened.',
+        relatedTerms: ['icons', 'iconoclasm', 'Incarnation'],
+      },
+      {
+        name: 'Goodness of Matter',
+        explanation:
+          'Matter is not evil. God made it, took it to himself in Christ, and still works through it in the cross, the Gospels and the sacraments.',
+        relatedTerms: ['creation', 'sacrament', 'body'],
+      },
+      {
+        name: 'Perichoresis',
+        explanation:
+          'The three divine persons live in one another, distinct but never separate, which is why Christians confess one God.',
+        relatedTerms: ['Trinity', 'unity', 'persons'],
+      },
+    ],
+    notableWorks: [
+      'An Exact Exposition of the Orthodox Faith',
+      'On Holy Images',
+      'Sermons on the Assumption',
+    ],
+    textSources: [
+      {
+        id: 'john-damascus-orthodox-faith',
+        title: 'An Exact Exposition of the Orthodox Faith',
+        url: 'https://ccel.org/ccel/s/schaff/npnf209/cache/npnf209.txt',
+        format: 'txt',
+        description:
+          'A summary of the faith of the Greek Fathers: God, creation, Christ, sacraments and last things (tr. S. D. F. Salmond)',
+        parts: [
+          {
+            from: 'Chapter I.--That the Deity is incomprehensible',
+          },
+        ],
+      },
+      {
+        id: 'john-damascus-holy-images',
+        title: 'On Holy Images, with Three Sermons on the Assumption',
+        url: 'https://www.gutenberg.org/cache/epub/49917/pg49917.txt',
+        format: 'txt',
+        description:
+          'His three defenses of images against the iconoclasts (tr. Mary H. Allies)',
+        parts: [
+          {
+            from:
+              'PART I. APOLOGIA OF ST JOHN DAMASCENE AGAINST THOSE WHO DECRY HOLY IMAGES. _With_',
+            to: 'INDEX Abraham and sons of Emmor',
+          },
+        ],
+      },
+    ],
+    keyExcerpts: [
+      {
+        work: 'On Holy Images',
+        passage:
+          'Of old, God the incorporeal and uncircumscribed was never depicted. Now, however, when God is seen clothed in flesh, and conversing with men, I make an image of the God whom I see. I do not worship matter, I worship the God of matter, who became matter for my sake, and deigned to inhabit matter, who worked out my salvation through matter.',
+        context: 'Part I, the heart of his argument',
+      },
+      {
+        work: 'An Exact Exposition of the Orthodox Faith',
+        passage:
+          'For since death was by a tree, it was fitting that life and resurrection should be bestowed by a tree.',
+        context: 'Book IV, on the cross',
+      },
+    ],
+    famousQuotes: [
+      // An Exact Exposition of the Orthodox Faith, Book I, ch. 1
+      'The Deity, therefore, is ineffable and incomprehensible.',
+      // An Exact Exposition of the Orthodox Faith, Book I, ch. 3
+      'The knowledge of the existence of God is implanted in us by nature.',
+      // On Holy Images, Part I
+      'What a book is to the literate, that an image is to the illiterate.',
+    ],
+    areasOfExpertise: [
+      'Trinity',
+      'Christology',
+      'images and icons',
+      'Eastern Christianity',
+      'systematic theology',
+    ],
+  },
+
+  anselm: {
+    id: 'anselm',
+    name: 'Anselm of Canterbury (Saint Anselm)',
+    era: '1033–1109',
+    tradition: 'Catholic Scholasticism',
+    description:
+      'Monk of Bec and archbishop of Canterbury who joined prayer to hard reasoning. He is known for "faith in search of understanding", for his argument that God is that than which nothing greater can be conceived, and for Cur Deus Homo, his account of why God became man.',
+    keyTeachings: [
+      'Faith comes first, and then seeks to understand what it believes',
+      'God is that than which nothing greater can be conceived',
+      "Sin is a debt to God's honor that no mere human being can repay",
+      'Only one who is both God and man could make satisfaction for sin',
+      'Justice and mercy meet in the death of Christ',
+    ],
+    keyConcepts: [
+      {
+        name: 'Faith Seeking Understanding',
+        explanation:
+          'Belief is the starting point, not the end of thought. The believer reasons because he loves what he already trusts.',
+        relatedTerms: ['reason', 'theology', 'prayer'],
+      },
+      {
+        name: 'The Ontological Argument',
+        explanation:
+          'If God is the greatest being that can be conceived, he cannot exist only in the mind, because to exist in reality is greater.',
+        relatedTerms: ['existence of God', 'Proslogion', 'Gaunilo'],
+      },
+      {
+        name: 'Satisfaction',
+        explanation:
+          'Sin takes from God the honor owed to him. Humanity owes the debt but cannot pay it; God can pay but does not owe it. So the God-man pays it freely.',
+        relatedTerms: ['atonement', 'Cur Deus Homo', 'honor'],
+      },
+    ],
+    notableWorks: [
+      'Proslogion',
+      'Monologion',
+      'Cur Deus Homo (Why God Became Man)',
+      'Meditations and Prayers',
+      'Letters',
+    ],
+    textSources: [
+      {
+        id: 'anselm-devotions',
+        title: 'Proslogion, Meditations, Prayers and Letters',
+        url: 'https://www.ccel.org/ccel/a/anselm/devotions/cache/devotions.txt',
+        format: 'txt',
+        description:
+          "His address to God on God's existence, with meditations, prayers and letters of counsel (tr. Clement C. J. Webb)",
+        parts: [
+          {
+            from: 'I FORMERLY published, at the instance',
+            to: 'Note on the Argument of the Proslogion',
+          },
+          {
+            from: 'PREFACE TO THE MEDITATIONS AND PRAYERS THE',
+            to: 'INTRODUCTORY NOTE THOUGH',
+          },
+          {
+            from: 'BROTHER Anselm to his dear brother Ralph',
+            to: 'PRINTED BY TURNBULL',
+          },
+        ],
+      },
+      {
+        id: 'anselm-monologion',
+        title: 'Monologion, with the Reply to Gaunilo',
+        url:
+          'https://www.ccel.org/ccel/a/anselm/basic_works/cache/basic_works.txt',
+        format: 'txt',
+        description:
+          "What reason can say about God, then Gaunilo's objection to the Proslogion and Anselm's answer (tr. S. N. Deane)",
+        parts: [
+          {
+            from: 'CERTAIN brethren have often and earnestly entreated me',
+            to: "ANSELM'S CUR DEUS HOMO.",
+          },
+        ],
+      },
+      {
+        id: 'anselm-cur-deus-homo',
+        title: 'Cur Deus Homo (Why God Became Man)',
+        url:
+          'https://www.ccel.org/ccel/a/anselm/basic_works/cache/basic_works.txt',
+        format: 'txt',
+        description:
+          'A dialogue with his pupil Boso on why the Son of God had to become man and die (tr. J. G. Vose)',
+        parts: [
+          {
+            from: 'THE first part of this book was copied without my knowledge',
+          },
+        ],
+      },
+    ],
+    keyExcerpts: [
+      {
+        work: 'Proslogion',
+        passage:
+          'Come now, thou poor child of man, turn awhile from thy business, hide thyself for a little time from restless thoughts, cast away thy troublesome cares, put aside thy wearisome distractions. Give thyself a little leisure to converse with God, and take thy rest awhile in Him.',
+        context: 'Chapter 1, the call to prayer that opens the argument',
+      },
+      {
+        work: 'Cur Deus Homo',
+        passage:
+          'For what compassion can excel these words of the Father, addressed to the sinner doomed to eternal torments and having no way of escape: "Take my only begotten Son and make him an offering for yourself;" or these words of the Son: "Take me, and ransom your souls."',
+        context: 'Book II, chapter 20, on how justice and mercy agree',
+      },
+    ],
+    famousQuotes: [
+      // Proslogion, ch. 1
+      'Nor do I seek to understand that I may believe, but I believe that I may understand.',
+      // Proslogion, ch. 1
+      'I will seek Thee, with longing after Thee. I will long after Thee in seeking Thee, I will find Thee by loving Thee, I will love Thee in finding Thee.',
+      // Cur Deus Homo, Book I, ch. 21
+      'You have not as yet estimated the great burden of sin.',
+    ],
+    areasOfExpertise: [
+      'existence of God',
+      'atonement',
+      'faith and reason',
+      'prayer',
+      'Incarnation',
+    ],
+  },
+
+  bernardOfClairvaux: {
+    id: 'bernardOfClairvaux',
+    name: 'Bernard of Clairvaux (Saint Bernard)',
+    era: '1090–1153',
+    tradition: 'Christian Mysticism / Cistercian Spirituality',
+    description:
+      "Cistercian abbot, preacher and adviser to popes, whose sermons on the Song of Songs describe the soul's love for Christ as that of a bride. Luther and Calvin both quoted him with respect for his stress on grace.",
+    keyTeachings: [
+      'God himself is the reason for loving God, and the measure is to love without measure',
+      'God loved us first, so our love is always an answer',
+      "Love grows by degrees, from love of self to love of self for God's sake",
+      'The name of Jesus is light, food and medicine',
+      'Without humility, knowledge only puffs up',
+    ],
+    keyConcepts: [
+      {
+        name: 'Four Degrees of Love',
+        explanation:
+          'We begin by loving ourselves for our own sake, then love God for what he gives, then love God for himself, and at last love even ourselves only for God.',
+        relatedTerms: ['charity', 'self-love', 'union with God'],
+      },
+      {
+        name: 'Bridal Mysticism',
+        explanation:
+          'The bridegroom of the Song of Songs is Christ and the bride is the Church or the single soul. Love is the one movement of the soul in which it can answer God in kind.',
+        relatedTerms: ['Song of Songs', 'contemplation', 'soul'],
+      },
+      {
+        name: 'Devotion to the Humanity of Christ',
+        explanation:
+          'He kept the birth, wounds and name of Jesus before his hearers, and so shaped the warm, personal piety of the later Middle Ages.',
+        relatedTerms: ['Nativity', 'Passion', 'name of Jesus'],
+      },
+    ],
+    notableWorks: [
+      'On the Love of God',
+      'Sermons on the Song of Songs',
+      'Sermons on Advent and Christmas',
+      'On Consideration',
+      'Letters',
+    ],
+    textSources: [
+      {
+        id: 'bernard-love-of-god',
+        title: 'On the Love of God',
+        url:
+          'https://archive.org/download/saintbernardlove00bernuoft/saintbernardlove00bernuoft_djvu.txt',
+        format: 'txt',
+        description:
+          'Why and how God is to be loved, and the four degrees of love (tr. Marianne and Coventry Patmore)',
+        parts: [
+          {
+            from: 'You wish me to explain for what reason',
+            to: 'FRAGMENTS FROM A FRAGMENT BY ST. BERNARD',
+          },
+        ],
+      },
+      {
+        id: 'bernard-song-of-songs',
+        title: 'Sermons on the Song of Songs',
+        url:
+          'https://archive.org/download/LifeAndWorksOfSaintBernardV4/LifeAndWorksOfSaintBernardV4_djvu.txt',
+        format: 'txt',
+        description:
+          'All eighty-six sermons, his greatest work (tr. Samuel J. Eales)',
+        parts: [
+          {
+            from: 'you, brethren, it is needful to speak of other truths',
+            to: 'Thus far had the holy Bernard written',
+          },
+        ],
+      },
+      {
+        id: 'bernard-advent-christmas',
+        title: 'Sermons on Advent and Christmas',
+        url:
+          'https://archive.org/download/sermonsofstberna00bernuoft/sermonsofstberna00bernuoft_djvu.txt',
+        format: 'txt',
+        description:
+          "Sermons for Advent, Christmas Eve, Christmas Day, the Circumcision and Epiphany (tr. St. Mary's Convent, York)",
+        parts: [
+          {
+            from: 'TO-DAY we celebrate the beginning of Advent',
+          },
+        ],
+      },
+      {
+        id: 'bernard-letters',
+        title: 'Some Letters of Saint Bernard',
+        url: 'https://www.ccel.org/ccel/b/bernard/letters/cache/letters.txt',
+        format: 'txt',
+        description:
+          'Letters of counsel, comfort and rebuke (tr. Samuel J. Eales, sel. Francis Aidan Gasquet)',
+        parts: [
+          {
+            from: 'LETTER I (circa 1120)',
+          },
+        ],
+      },
+    ],
+    keyExcerpts: [
+      {
+        work: 'Sermons on the Song of Songs',
+        passage:
+          'As honey to the mouth, as melody in the ear, as a song of gladness to the heart, is the Name of Jesus. But it is also a medicine. Is any of you sad? Let Jesus come into your heart; let His Name leap thence to your lips, and behold, when that blessed Name arises [as a sun], its light disperses the clouds of sadness, and brings back serenity and peace.',
+        context: 'Sermon 15, on the name of Jesus',
+      },
+      {
+        work: 'On the Love of God',
+        passage:
+          'By creating, He gave me to myself; but He restored me to myself when He gave Himself to me: first given and then restored, I doubly owe myself to Him.',
+        context: 'Chapter 5, on what we owe to God',
+      },
+    ],
+    famousQuotes: [
+      // On the Love of God, ch. 1
+      'I should say that God Himself is the motive of our love to Him, and that the measure of due love is to be without measure.',
+      // Sermons on the Song of Songs, Sermon 83
+      'I love, because I love; I love, that I may love.',
+      // Sermons on the Song of Songs, Sermon 83
+      'For when God loves us, He desires nothing else than to be loved, because He loves us that He may be loved by us.',
+      // On the Love of God, ch. 7
+      'True love seeks no reward, but it merits one.',
+    ],
+    areasOfExpertise: [
+      'love of God',
+      'contemplation',
+      'Song of Songs',
+      'Advent and Christmas',
+      'grace',
     ],
   },
 
@@ -1107,6 +2177,169 @@ export const christianPhilosophers = {
     ],
   },
 
+  johannArndt: {
+    id: 'johannArndt',
+    name: 'Johann Arndt',
+    era: '1555–1621',
+    tradition: 'Lutheran Theology / Devotional Piety',
+    description:
+      'Lutheran pastor whose True Christianity became one of the most widely read devotional books among Protestants. He wrote it for people who could defend right doctrine but did not live by it, and Philipp Jakob Spener and the Pietists built on his work.',
+    keyTeachings: [
+      'True Christianity is a living faith that shows itself in a changed life',
+      'Repentance comes from the inmost heart, not from words',
+      'Adam must die and Christ must live in us',
+      'To know Christ is to follow him',
+      'All creatures are messengers that lead us to God',
+    ],
+    keyConcepts: [
+      {
+        name: 'New Birth',
+        explanation:
+          'Faith joins the believer to Christ, who renews the image of God lost in Adam. Good works are the fruit of this new life and never its cause.',
+        relatedTerms: ['regeneration', 'image of God', 'faith'],
+      },
+      {
+        name: 'Living Faith',
+        explanation:
+          'Doctrine that is only known and argued about is dead. Theology is practiced in love, patience, humility and prayer.',
+        relatedTerms: ['piety', 'practice', 'repentance'],
+      },
+      {
+        name: 'Book of Nature',
+        explanation:
+          "Book IV reads the six days of creation as a book in which light, earth, water and human life all speak of God's love.",
+        relatedTerms: ['creation', 'natural world', 'praise'],
+      },
+    ],
+    notableWorks: ['True Christianity', 'The Garden of Paradise'],
+    textSources: [
+      {
+        id: 'arndt-true-christianity',
+        title: 'True Christianity',
+        url: 'https://www.gutenberg.org/cache/epub/34736/pg34736.txt',
+        format: 'txt',
+        description:
+          'All four books, on repentance, new life in Christ, the kingdom of God within, and creation (tr. A. W. Boehm, rev. Charles F. Schaeffer)',
+        parts: [
+          {
+            from: 'BOOK I. Wherein True Christianity, Sincere Sorrow',
+            to: 'INDEX. The Roman Numerals indicate',
+          },
+        ],
+      },
+    ],
+    keyExcerpts: [
+      {
+        work: 'True Christianity',
+        passage:
+          'There are many who suppose that Theology is merely a science, or an art of words, whereas it is a living experience and practical exercise.',
+        context: 'The preface to Book I',
+      },
+      {
+        work: 'True Christianity',
+        passage:
+          'For true Christianity consists, not in words, nor in any external show, but in a living faith, from which proceed fruits meet for repentance, and all manner of Christian virtues, as from Christ himself.',
+        context: 'The preface to Book I',
+      },
+    ],
+    famousQuotes: [
+      // True Christianity, preface to Book I
+      'In a word, Adam must die, and Christ must live, in us.',
+      // True Christianity, preface to Book I
+      'Every one is very willing to be a servant of Christ; but no one will consent to be His follower.',
+      // True Christianity, Book I, ch. 5
+      'For true and saving faith renews the whole man, purifies the heart, sanctifies the soul, and delivers from the love of the world.',
+    ],
+    areasOfExpertise: [
+      'Lutheran piety',
+      'repentance',
+      'new birth',
+      'union with Christ',
+      'devotion',
+    ],
+  },
+
+  johannGerhard: {
+    id: 'johannGerhard',
+    name: 'Johann Gerhard',
+    era: '1582–1637',
+    tradition: 'Lutheran Theology / Lutheran Orthodoxy',
+    description:
+      'Professor at Jena and the leading Lutheran theologian of the generation after the Formula of Concord. Arndt was his pastor and mentor in his youth. Best known among scholars for his vast Loci Theologici, he wrote the short Sacred Meditations in his early twenties.',
+    keyTeachings: [
+      "Our comfort rests on Christ's wounds and not on our own worth",
+      'Christ became poor in the manger to make us rich',
+      'Faith is a light that joins the soul to Christ',
+      'Theology should end in prayer and a holy life',
+      'Daily remembrance of death teaches us how to live',
+    ],
+    keyConcepts: [
+      {
+        name: 'Meditation',
+        explanation:
+          'Short, prayerful reflections move from Scripture to self-examination to trust in Christ. Gerhard gathered images from the Bible, Augustine, Bernard and Anselm.',
+        relatedTerms: ['prayer', 'Scripture', 'devotion'],
+      },
+      {
+        name: 'The Joyful Exchange',
+        explanation:
+          'Christ takes our sin, poverty and death, and gives us his righteousness, riches and life.',
+        relatedTerms: ['justification', 'righteousness', 'grace'],
+      },
+      {
+        name: 'Lutheran Orthodoxy',
+        explanation:
+          'Careful, ordered teaching of Lutheran doctrine from Scripture. In Gerhard it was joined to warm personal piety.',
+        relatedTerms: ['Loci Theologici', 'doctrine', 'Jena'],
+      },
+    ],
+    notableWorks: [
+      'Sacred Meditations',
+      'Loci Theologici',
+      'The School of Piety',
+    ],
+    textSources: [
+      {
+        id: 'gerhard-sacred-meditations',
+        title: 'Sacred Meditations',
+        url:
+          'https://www.monergism.com/thethreshold/sdg/gerhard/Sacred%20Meditation%20-%20Johann%20Gerhard.pdf',
+        format: 'pdf',
+        description:
+          'Fifty-one short meditations on sin, Christ, the sacraments, prayer and the last things (tr. C. W. Heisler)',
+      },
+    ],
+    keyExcerpts: [
+      {
+        work: 'Sacred Meditations',
+        passage:
+          'He is born poor and needy (2 Cor. viii. 9), that He might prepare the riches of heaven for us. He is born in a mean stable, that He might lead us back to the royal palace of His Father in heaven.',
+        context: 'Meditation 14, on the birth of Christ',
+      },
+      {
+        work: 'Sacred Meditations',
+        passage:
+          'Thy sins must be punished, but God has already punished them in the person of His own Son.',
+        context: 'Meditation 7, comfort for the penitent',
+      },
+    ],
+    famousQuotes: [
+      // Sacred Meditations 14
+      'Good tidings of great joy are announced, because the author and giver of all joy was born into the world.',
+      // Sacred Meditations 7
+      'Great are the wounds of thy sins, but precious is the balm of Christ’s blood.',
+      // Sacred Meditations 6
+      'All the glory of the godly is in the shame of our Lord’s passion.',
+    ],
+    areasOfExpertise: [
+      'Lutheran theology',
+      'meditation',
+      'Passion of Christ',
+      'justification',
+      'preparing for death',
+    ],
+  },
+
   johnWesley: {
     id: 'johnWesley',
     name: 'John Wesley',
@@ -1535,6 +2768,107 @@ export const christianPhilosophers = {
     ],
   },
 
+  blaisePascal: {
+    id: 'blaisePascal',
+    name: 'Blaise Pascal',
+    era: '1623–1662',
+    tradition: 'Christian Apologetics',
+    description:
+      'French mathematician and scientist who turned his last years to a defense of the Christian faith. He died with it unfinished, and the notes were published as the Pensées. His Provincial Letters mocked the lax moral reasoning of some Jesuits of his day.',
+    keyTeachings: [
+      'Human beings are both great and wretched, and only the Christian faith explains why',
+      'The heart knows God in a way reason alone cannot',
+      'Distraction keeps us from facing our condition',
+      'Everyone must stake their life on whether God exists',
+      'We know God and our own misery truly only through Jesus Christ',
+    ],
+    keyConcepts: [
+      {
+        name: 'The Wager',
+        explanation:
+          'Reason cannot settle whether God exists, yet we cannot avoid living one way or the other. If God is, everything is gained by believing; if not, nothing is lost.',
+        relatedTerms: ['belief', 'decision', 'probability'],
+      },
+      {
+        name: 'Reasons of the Heart',
+        explanation:
+          'The heart grasps first principles, and God, directly. Faith is God felt by the heart, not concluded by argument.',
+        relatedTerms: ['faith', 'reason', 'intuition'],
+      },
+      {
+        name: 'Diversion',
+        explanation:
+          'We fill our lives with noise, work and play because we cannot bear to sit alone with our own mortality.',
+        relatedTerms: ['boredom', 'restlessness', 'death'],
+      },
+    ],
+    notableWorks: ['Pensées', 'The Provincial Letters'],
+    textSources: [
+      {
+        id: 'pascal-pensees',
+        title: 'Pensées',
+        url: 'https://www.gutenberg.org/cache/epub/18269/pg18269.txt',
+        format: 'txt',
+        description:
+          'His unfinished defense of the Christian faith (tr. W. F. Trotter)',
+        parts: [
+          {
+            from: 'SECTION I THOUGHTS ON MIND AND ON STYLE',
+            to: 'NOTES The following brief notes are mainly based',
+          },
+        ],
+      },
+      {
+        id: 'pascal-provincial-letters',
+        title: 'The Provincial Letters',
+        url: 'https://www.gutenberg.org/cache/epub/73959/pg73959.txt',
+        format: 'txt',
+        description:
+          "Satirical letters on grace and moral theology (tr. Thomas M'Crie)",
+        parts: [
+          {
+            from:
+              'DISPUTES IN THE SORBONNE, AND THE INVENTION OF PROXIMATE POWER',
+            to: 'CARTERS’ CATALOGUE',
+          },
+        ],
+      },
+    ],
+    keyExcerpts: [
+      {
+        work: 'Pensées',
+        passage:
+          'Man is but a reed, the most feeble thing in nature; but he is a thinking reed.',
+        context: 'On the greatness and weakness of human beings',
+      },
+      {
+        work: 'Pensées',
+        passage:
+          'The infinite abyss can only be filled by an infinite and immutable object, that is to say, only by God Himself.',
+        context: 'On the search for happiness',
+      },
+    ],
+    famousQuotes: [
+      // Pensées 277
+      'The heart has its reasons, which reason does not know.',
+      // Pensées 139
+      'I have discovered that all the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber.',
+      // Pensées 206
+      'The eternal silence of these infinite spaces frightens me.',
+      // Pensées 526
+      "The knowledge of God without that of man's misery causes pride. The knowledge of man's misery without that of God causes despair.",
+      // The Provincial Letters, Letter XVI
+      'The present letter is a very long one, simply because I had no leisure to make it shorter.',
+    ],
+    areasOfExpertise: [
+      'apologetics',
+      'faith and reason',
+      'the human condition',
+      'the wager',
+      'moral theology',
+    ],
+  },
+
   csLewis: {
     id: 'csLewis',
     name: 'C.S. Lewis',
@@ -1731,6 +3065,90 @@ export const christianPhilosophers = {
       'apophatic theology',
       'spiritual poverty',
       'contemplation',
+    ],
+  },
+
+  julianOfNorwich: {
+    id: 'julianOfNorwich',
+    name: 'Julian of Norwich',
+    era: 'c. 1343–after 1416',
+    tradition: 'Christian Mysticism / English Mysticism',
+    description:
+      'English anchoress whose Revelations of Divine Love is the earliest surviving book in English known to be written by a woman. It records sixteen visions of the crucified Christ, received during a grave illness in May 1373, and twenty years of thinking about what they meant.',
+    keyTeachings: [
+      "All shall be well, because God's love is stronger than sin",
+      'God made, loves and keeps everything that exists, however small',
+      'There is no wrath in God; the wrath is in us',
+      'God is as truly our Mother as our Father',
+      'Love was the meaning of everything she was shown',
+    ],
+    keyConcepts: [
+      {
+        name: 'All Shall Be Well',
+        explanation:
+          'Sin has a needful part and causes all our pain, yet God promises a deed, hidden from us now, by which he will make all things well.',
+        relatedTerms: ['hope', 'providence', 'problem of evil'],
+      },
+      {
+        name: 'The Hazelnut',
+        explanation:
+          'She saw all that is made as something the size of a hazelnut in her palm. It lasts only because God loves it.',
+        relatedTerms: ['creation', 'love of God', 'smallness'],
+      },
+      {
+        name: 'Christ our Mother',
+        explanation:
+          'Christ bears us, feeds us with himself and raises us with patience, as a mother does her child.',
+        relatedTerms: ['motherhood of God', 'mercy', 'Trinity'],
+      },
+    ],
+    notableWorks: ['Revelations of Divine Love'],
+    textSources: [
+      {
+        id: 'julian-revelations',
+        title: 'Revelations of Divine Love',
+        url: 'https://www.gutenberg.org/cache/epub/52958/pg52958.txt',
+        format: 'txt',
+        description:
+          'The long text, all eighty-six chapters (ed. Grace Warrack)',
+        parts: [
+          {
+            from:
+              'This is a Revelation of Love that Jesus Christ, our endless bliss',
+            to: 'POSTSCRIPT BY A SCRIBE',
+          },
+        ],
+      },
+    ],
+    keyExcerpts: [
+      {
+        work: 'Revelations of Divine Love',
+        passage:
+          'Also in this He shewed me a little thing, the quantity of an hazel-nut, in the palm of my hand; and it was as round as a ball. I looked thereupon with eye of my understanding, and thought: What may this be? And it was answered generally thus: it is all that is made.',
+        context: 'Chapter 5, the vision of the hazelnut',
+      },
+      {
+        work: 'Revelations of Divine Love',
+        passage:
+          "Wouldst thou learn thy Lord's meaning in this thing? Learn it well: Love was His meaning. Who shewed it thee? Love. What shewed He thee? Love. Wherefore shewed it He? For Love.",
+        context:
+          'Chapter 86, the answer she received after more than fifteen years',
+      },
+    ],
+    famousQuotes: [
+      // Revelations of Divine Love, ch. 27
+      'All shall be well, and all shall be well, and all manner of thing shall be well.',
+      // Revelations of Divine Love, ch. 59
+      'As verily as God is our Father, so verily God is our Mother.',
+      // Revelations of Divine Love, ch. 5
+      'God, of Thy Goodness, give me Thyself: for Thou art enough to me.',
+    ],
+    areasOfExpertise: [
+      'mysticism',
+      'hope',
+      'love of God',
+      'suffering',
+      'prayer',
     ],
   },
 

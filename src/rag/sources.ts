@@ -10,6 +10,7 @@ import {
   getTextSourcesForPhilosopher,
   getAllPhilosopherIds,
   getPhilosopher,
+  type TextPart,
   type TextSource as PhilosopherTextSource,
 } from '../constants/philosophers';
 
@@ -21,6 +22,7 @@ export interface TextSource {
   url: string;
   format: 'txt' | 'html' | 'pdf';
   description?: string;
+  parts?: TextPart[];
 }
 
 /**
@@ -36,6 +38,7 @@ export const TEXT_SOURCES: TextSource[] = getAllTextSources().map(source => {
     url: source.url,
     format: source.format,
     description: source.description,
+    parts: source.parts,
   };
 });
 
