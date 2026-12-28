@@ -5,6 +5,7 @@
 import { mkdir, writeFile, exists } from 'fs/promises';
 import { join } from 'path';
 import type { TextSource } from '../sources';
+import type { TextPart } from '../../constants/philosophers';
 import { extractTextFromFile } from './textExtractor';
 
 const TEXTS_DIR = join(import.meta.dir, '..', 'texts');
@@ -102,6 +103,71 @@ function cleanClassicsArchiveText(text: string): string {
 }
 
 /**
+ * Remove the footnotes that CCEL prints between ruled lines after each
+ * chapter, the numbers in the text that point to them, and dashed rules
+ */
+function removeCcelNotes(text: string): string {
+  return text
+    .split(/\n[ \t]*_{20,}[ \t]*(?=\n|$)/)
+    .filter(block => !/^\s*\[\d+\]\s/.test(block))
+    .join('\n\n')
+    .replace(/ ?\[\d+\]/g, '')
+    .replace(/^[ \t]*-{10,}[ \t]*$/gm, '');
+}
+
+/**
+ * Remove what a scanned book on archive.org repeats on every page: the
+ * scanner's credit and the running title with its page number. Words that a
+ * soft hyphen splits at the end of a line are joined.
+ */
+function removeScannedPageLines(text: string): string {
+  return text
+    .replace(/\r\n/g, '\n')
+    .split('\n')
+    .filter(
+      line =>
+        !/^\s*Digiti\s?zed by( G[0o]{2}gle)?\s*$/i.test(line) &&
+        !/^\s*(\d[\d ]{0,3}\s+[A-Z][^a-z]{3,}|[A-Z][^a-z]{3,}\s\d{1,3})\s*$/.test(
+          line
+        )
+    )
+    .join('\n')
+    .replace(/\u00ad\s*/g, '');
+}
+
+/**
+ * Find words in a text, however its lines are broken
+ */
+function findWords(text: string, words: string, after = 0): number {
+  const pattern = words
+    .trim()
+    .split(/\s+/)
+    .map(word => word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+    .join('\\s+');
+  const index = text.slice(after).search(new RegExp(pattern));
+
+  return index === -1 ? -1 : after + index;
+}
+
+/**
+ * Keep only the parts of a file that belong to a work. Words that can't be
+ * found fail the download, so that a changed file is never indexed uncut.
+ */
+function selectParts(text: string, parts: TextPart[]): string {
+  return parts
+    .map(({ from, to }) => {
+      const start = findWords(text, from);
+      if (start === -1) throw new Error(`"${from}" is not in the file`);
+
+      const end = to ? findWords(text, to, start + 1) : text.length;
+      if (end === -1) throw new Error(`"${to}" does not follow "${from}"`);
+
+      return text.substring(start, end).trim();
+    })
+    .join('\n\n');
+}
+
+/**
  * Download a single text source
  */
 export async function downloadText(
@@ -149,6 +215,15 @@ export async function downloadText(
         text = cleanCcelText(text);
       } else if (source.url.includes('classics.mit.edu')) {
         text = cleanClassicsArchiveText(text);
+      }
+
+      if (source.parts) {
+        if (source.url.includes('ccel.org')) {
+          text = removeCcelNotes(text);
+        } else if (source.url.includes('archive.org')) {
+          text = removeScannedPageLines(text);
+        }
+        text = selectParts(text, source.parts);
       }
 
       // Write to file

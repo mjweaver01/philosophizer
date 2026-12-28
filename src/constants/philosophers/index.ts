@@ -30,6 +30,18 @@ export interface TextSource {
   url: string;
   format: 'txt' | 'html' | 'pdf';
   description?: string;
+  /**
+   * Set when the file holds more than this work, such as an editor's
+   * introduction or another writer's book. Only these parts are kept.
+   */
+  parts?: TextPart[];
+}
+
+export interface TextPart {
+  /** Words that open the part, exactly as printed; line breaks don't matter */
+  from: string;
+  /** Words that come right after the part. Without them it runs to the end */
+  to?: string;
 }
 
 export interface KeyConcept {

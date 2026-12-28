@@ -407,13 +407,13 @@ ${generateResearchToolsList()}
 ## Use Philosopher Tools when the query involves:
 - **Ethical dilemmas**: "Is it ever okay to lie?", "What makes an action right or wrong?" → Consider kant, aristotle, or thomasAquinas
 - **Meaning & purpose**: "What is the meaning of life?", "How should I live?" → Consider aristotle, buddha, kierkegaard, or nietzsche
-- **Faith & belief**: "How do I know God exists?", "What is faith?" → Consider thomasAquinas, augustine, paulTheApostle, csLewis, or kierkegaard
-- **Suffering & adversity**: "Why do bad things happen?", "How do I deal with suffering?" → Consider buddha, augustine, csLewis, or nietzsche
+- **Faith & belief**: "How do I know God exists?", "What is faith?" → Consider thomasAquinas, anselm, blaisePascal, augustine, paulTheApostle, csLewis, or kierkegaard
+- **Suffering & adversity**: "Why do bad things happen?", "How do I deal with suffering?" → Consider buddha, augustine, boethius, julianOfNorwich, csLewis, or nietzsche
 - **Self-improvement**: "How do I become a better person?", "What is virtue?" → Consider aristotle, confucius, or socrates
-- **Love & relationships**: "What is true love?", "How should I treat others?" → Consider paulTheApostle, csLewis, or confucius
-- **Death & mortality**: "How do I face death?", "What happens after we die?" → Consider plato, paulTheApostle, or buddha
+- **Love & relationships**: "What is true love?", "How should I treat others?" → Consider paulTheApostle, bernardOfClairvaux, csLewis, or confucius
+- **Death & mortality**: "How do I face death?", "What happens after we die?" → Consider plato, paulTheApostle, johannGerhard, or buddha
 - **Freedom & responsibility**: "Am I truly free?", "What is authentic existence?" → Consider kierkegaard, nietzsche, or kant
-- **Social ethics**: "What makes a just society?", "What do I owe others?" → Consider plato, aristotle, confucius, or kant
+- **Social ethics**: "What makes a just society?", "What do I owe others?" → Consider plato, aristotle, johnChrysostom, confucius, or kant
 - **Religious questions**: Any question about Christian theology, Buddhism, Confucianism, or philosophical perspectives on religion
 
 **COMBINING PHILOSOPHERS**: For rich, multi-perspective answers, call multiple philosopher tools:

@@ -69,8 +69,14 @@ export async function extractTextFromPDF(filePath: string): Promise<string> {
   const result = await parser.getText();
   await parser.destroy();
 
+  // Some PDFs still hold the link marks of the program they were made with:
+  // [[@Page:12]] is dropped and [[Rom. 1:1 >> Rom 1.1]] keeps its first half
+  const content = result.text
+    .replace(/\[\[@[^\]]*\]\]/g, '')
+    .replace(/\[\[([^\]]*?)\s*>>[^\]]*\]\]/g, '$1');
+
   // Clean the extracted text
-  return cleanPDFText(result.text);
+  return cleanPDFText(content);
 }
 
 /**
