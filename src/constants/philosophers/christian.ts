@@ -952,7 +952,7 @@ export const christianPhilosophers = {
           },
           {
             from: 'IV. There are in all ten categories which',
-            to: '[20] Gilbert de la Porree in his',
+            to: '[20] Gilbert de la',
           },
           {
             from: 'V. Let us now consider the category of',
@@ -963,7 +963,7 @@ export const christianPhilosophers = {
             to: '[26] Cf. _Cons._ v. pr. 4 and',
           },
           {
-            from: 'ANICIUS MANLIUS SEVERINUS BOETHIUS MOST HONOURABLE, OF THE',
+            from: 'WHETHER FATHER, SON, AND HOLY SPIRIT MAY BE',
             to: '[27] i.e. _personaliter_ (Ioh. Scottus _ad loc._).',
           },
           {
@@ -1541,6 +1541,7 @@ export const christianPhilosophers = {
         parts: [
           {
             from: 'TO-DAY we celebrate the beginning of Advent',
+            to: 'THE END ft. &>',
           },
         ],
       },
@@ -1554,6 +1555,7 @@ export const christianPhilosophers = {
         parts: [
           {
             from: 'LETTER I (circa 1120)',
+            to: 'THE END Printed by',
           },
         ],
       },
@@ -2348,6 +2350,7 @@ export const christianPhilosophers = {
         format: 'pdf',
         description:
           'Fifty-one short meditations on sin, Christ, the sacraments, prayer and the last things (tr. C. W. Heisler)',
+        parts: [{ from: 'MEDITATION I.' }],
       },
     ],
     keyExcerpts: [
