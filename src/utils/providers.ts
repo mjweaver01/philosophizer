@@ -111,6 +111,11 @@ const LMSTUDIO_MODELS: { id: string; name: string }[] = [
     id: 'qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive',
     name: 'Qwen3.6 35B A3B Uncensored Hauhaucs Aggressive',
   },
+  { id: 'qwen/qwen4-35b-a3b', name: 'Qwen4 35B A3B' },
+  {
+    id: 'huihui-qwen4-35b-a3b-abliterated',
+    name: 'Huihui Qwen4 35B A3B Abliterated',
+  },
   {
     id: 'huihui-qwen3.8-27b-abliterated',
     name: 'Huihui Qwen3.8 27B Abliterated',
