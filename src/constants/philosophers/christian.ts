@@ -748,6 +748,7 @@ export const christianPhilosophers = {
       'City of God',
       'On Christian Doctrine',
       'On the Trinity',
+      'On the Spirit and the Letter',
       'Enchiridion',
     ],
     textSources: [
@@ -787,6 +788,37 @@ export const christianPhilosophers = {
         format: 'txt',
         description:
           'Guide to interpreting Scripture and teaching Christian truth',
+      },
+      {
+        id: 'augustine-trinity',
+        title: 'On the Trinity',
+        url: 'https://ccel.org/ccel/s/schaff/npnf103/cache/npnf103.txt',
+        format: 'txt',
+        description:
+          'Fifteen books on Father, Son and Holy Spirit, and their image in the human mind',
+        parts: [
+          {
+            from: 'The fifteen books of aurelius augustinus,',
+            to: 'The Enchiridion, Addressed to Laurentius; Being a Treatise',
+          },
+        ],
+      },
+      {
+        id: 'augustine-spirit-letter',
+        title: 'On the Spirit and the Letter, with On Nature and Grace',
+        url: 'https://ccel.org/ccel/s/schaff/npnf105/cache/npnf105.txt',
+        format: 'txt',
+        description: 'Two books on law and grace, against Pelagius',
+        parts: [
+          {
+            from: 'A Treatise on the spirit and the letter, by aurelius augustin,',
+            to: 'a treatise on nature and grace. Extract from',
+          },
+          {
+            from: 'A Treatise on nature and grace, against pelagius;',
+            to: "a treatise concerning man's perfection in righteousness. preface",
+          },
+        ],
       },
       // {
       //   id: 'augustine-free-choice-will',
@@ -1804,6 +1836,15 @@ export const christianPhilosophers = {
         format: 'txt',
         description:
           "Luther's comprehensive catechism for teaching Christian doctrine",
+      },
+      {
+        id: 'luther-galatians',
+        title: 'Commentary on Galatians',
+        url: 'https://www.gutenberg.org/cache/epub/1549/pg1549.txt',
+        format: 'txt',
+        description:
+          "Luther's lectures on justification by faith, shortened by Theodore Graebner",
+        parts: [{ from: 'In my heart reigns this one article, faith' }],
       },
     ],
     keyExcerpts: [
