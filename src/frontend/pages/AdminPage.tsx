@@ -10,6 +10,7 @@ import { DockerImages } from '../components/admin/DockerImages';
 import { OperationLogs } from '../components/admin/OperationLogs';
 import { Tabs, type Tab } from '../components/admin/Tabs';
 import { Logo } from '../components/Logo';
+import { usePageMetadata } from '../hooks/usePageMetadata';
 
 interface AdminStats {
   rag: {
@@ -49,6 +50,11 @@ interface DockerImage {
 }
 
 export function AdminPage() {
+  usePageMetadata({
+    title: 'Admin',
+    description: 'Philosophizer admin panel.',
+  });
+
   const { user } = useAuth();
 
   // Check if user is admin (after auth is loaded)

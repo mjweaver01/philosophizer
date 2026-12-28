@@ -6,6 +6,7 @@ import { PhilosopherMultiSelect } from '../components/PhilosopherMultiSelect';
 import type { RagQueryResponse } from '../../endpoints/rag';
 import type { QueryResult } from '../../rag/utils/vectorStore';
 import { NavigationButtons } from '../components/NavigationButtons';
+import { usePageMetadata } from '../hooks/usePageMetadata';
 
 interface PhilosophersData {
   philosophers: Array<{
@@ -102,6 +103,11 @@ function ResultCard({ result, query }: { result: QueryResult; query: string }) {
 }
 
 export function SearchPage() {
+  usePageMetadata({
+    title: 'Search',
+    description: 'Search the indexed works of philosophers and theologians.',
+  });
+
   const [searchQuery, setSearchQuery] = useState('');
   const [results, setResults] = useState<QueryResult[]>([]);
   const [resultsQuery, setResultsQuery] = useState<string>('');

@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { NavigationButtons } from '../components/NavigationButtons';
 import { LoadingLogo } from '../components/Logo';
+import { usePageMetadata } from '../hooks/usePageMetadata';
 
 interface TextSourceWithStatus {
   id: string;
@@ -289,6 +290,12 @@ function PhilosopherCard({
 }
 
 export function AboutPage() {
+  usePageMetadata({
+    title: 'Philosophers & Theologians',
+    description:
+      'Browse the philosophers and theologians in Philosophizer and the texts indexed for each.',
+  });
+
   const [data, setData] = useState<PhilosophersData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
