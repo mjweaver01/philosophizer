@@ -4,7 +4,7 @@
 
 import { mkdir, writeFile, exists } from 'fs/promises';
 import { join } from 'path';
-import type { TextSource } from '../sources';
+import { TEXT_SOURCES, type TextSource } from '../sources';
 import type { TextPart } from '../../constants/philosophers';
 import { extractTextFromFile } from './textExtractor';
 
@@ -133,6 +133,17 @@ function removeScannedPageLines(text: string): string {
     )
     .join('\n')
     .replace(/\u00ad\s*/g, '');
+}
+
+/**
+ * Remove the mark the PDF reader leaves between pages. It reads "-- 5 of 90 --"
+ * until the general cleaning takes the numbers out.
+ */
+function removePdfPageMarks(text: string): string {
+  return text
+    .replace(/^-- --$/gm, '')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
 }
 
 /**
@@ -274,7 +285,9 @@ export async function readDownloadedText(
   const txtPath = join(TEXTS_DIR, `${sourceId}.txt`);
 
   if (await exists(pdfPath)) {
-    return await extractTextFromFile(pdfPath);
+    const text = await extractTextFromFile(pdfPath);
+    const parts = TEXT_SOURCES.find(s => s.id === sourceId)?.parts;
+    return parts ? selectParts(removePdfPageMarks(text), parts) : text;
   } else if (await exists(txtPath)) {
     return await extractTextFromFile(txtPath);
   }
