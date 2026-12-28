@@ -2,8 +2,14 @@ import { useState } from 'react';
 import { useNavigate, Link } from 'react-router';
 import { useAuth, useRedirectIfAuthenticated } from '../contexts/AuthContext';
 import { Logo } from '../components/Logo';
+import { usePageMetadata } from '../hooks/usePageMetadata';
 
 export default function LoginPage() {
+  usePageMetadata({
+    title: 'Sign In',
+    description: 'Sign in to your Philosophizer account.',
+  });
+
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');

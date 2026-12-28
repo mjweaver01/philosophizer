@@ -157,9 +157,11 @@ export function useConversations() {
         setConversations(prev =>
           prev.map(c => (c.id === id ? { ...c, title } : c))
         );
-        if (currentConversation?.id === id) {
-          setCurrentConversation(prev => (prev ? { ...prev, title } : null));
-        }
+        // Check the id against the latest state: the user may have switched to
+        // another conversation while the request was in flight.
+        setCurrentConversation(prev =>
+          prev?.id === id ? { ...prev, title } : prev
+        );
 
         return true;
       } catch (err) {
@@ -167,7 +169,7 @@ export function useConversations() {
         return false;
       }
     },
-    [currentConversation]
+    []
   );
 
   // Delete a conversation

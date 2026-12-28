@@ -14,9 +14,13 @@ import { ChatInput } from '../components/ChatInput';
 import { ConversationSidebar } from '../components/ConversationSidebar';
 import { ChatSettingsModal } from '../components/ChatSettingsModal';
 import { useConversations } from '../hooks/useConversations';
+import { usePageMetadata } from '../hooks/usePageMetadata';
 import { Conversation, ConversationContent } from '../components/Conversation';
 import { PHILOSOPHERS } from '../../constants/philosophers';
 import { NavigationButtons } from '../components/NavigationButtons';
+
+// Title a conversation has until one is generated from its first message
+const UNTITLED_CONVERSATION = 'New Conversation';
 
 // Utility to shuffle and limit questions
 function getRandomQuestions(questions: string[], limit: number): string[] {
@@ -144,6 +148,17 @@ export function ChatPage() {
     toggleFavorite,
     clearCurrentConversation,
   } = useConversations();
+
+  // Name the tab after the open chat. A chat link that's still loading shows
+  // just the app name rather than flashing "New Chat".
+  let chatTitle = id ? undefined : 'New Chat';
+  if (currentConversation) {
+    chatTitle =
+      currentConversation.title === UNTITLED_CONVERSATION
+        ? 'New Chat'
+        : currentConversation.title;
+  }
+  usePageMetadata({ title: chatTitle });
 
   // Create transport that dynamically uses current model/philosopher selections
   const transport = useChatTransport({
@@ -276,7 +291,7 @@ export function ChatPage() {
   useEffect(() => {
     if (
       currentConversation &&
-      currentConversation.title === 'New Conversation' &&
+      currentConversation.title === UNTITLED_CONVERSATION &&
       messages.length > 0
     ) {
       const firstUserMessage = messages.find(m => m.role === 'user');
