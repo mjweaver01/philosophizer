@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { NavigationButtons } from '../components/NavigationButtons';
 import { LoadingLogo } from '../components/Logo';
+import { Select } from '../components/ui/Select';
 import { usePageMetadata } from '../hooks/usePageMetadata';
 
 interface TextSourceWithStatus {
@@ -415,18 +416,18 @@ export function AboutPage() {
                     className="w-full px-4 py-2 bg-surface-secondary border border-border rounded-lg text-text placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary"
                   />
                 </div>
-                <select
-                  value={selectedTradition || ''}
-                  onChange={e => setSelectedTradition(e.target.value || null)}
-                  className="px-4 py-2 bg-surface-secondary border border-border rounded-lg text-text focus:outline-none focus:ring-2 focus:ring-primary"
-                >
-                  <option value="">All Traditions</option>
-                  {traditions.map(t => (
-                    <option key={t} value={t}>
-                      {t}
-                    </option>
-                  ))}
-                </select>
+                <div className="md:w-80">
+                  <Select
+                    options={traditions.map(t => ({ id: t, name: t }))}
+                    selected={selectedTradition}
+                    onChange={setSelectedTradition}
+                    emptyText="All Traditions"
+                    searchable
+                    searchPlaceholder="Search traditions..."
+                    noResultsText="No traditions found"
+                    buttonBackground="bg-surface-secondary"
+                  />
+                </div>
               </div>
 
               {/* Results count */}
