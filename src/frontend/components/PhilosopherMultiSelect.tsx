@@ -22,6 +22,9 @@ export function PhilosopherMultiSelect({
       emptyText="All Philosophers"
       showSelectAll={true}
       openUpward={openUpward}
+      searchable
+      searchPlaceholder="Search philosophers..."
+      noResultsText="No philosophers found"
     />
   );
 }
