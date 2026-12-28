@@ -73,7 +73,7 @@ const normalize = (text: string) =>
   text
     .toLowerCase()
     .normalize('NFD')
-    .replace(/[-_\u0300-\u036f]/g, '')
+    .replace(/[-_]|\p{M}/gu, '')
     .replace(/ø/g, 'o');
 
 /** True when every word of the query appears in the text, in any order */
