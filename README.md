@@ -71,6 +71,7 @@ The system automatically generates secure secrets, downloads GPU-accelerated mod
 | **[DEPLOYMENT.md](DEPLOYMENT.md)** | Automated deployment, secret management, backup/restore procedures      |
 | **[PRODUCTION.md](PRODUCTION.md)** | Advanced security, enterprise secrets (Vault/AWS), GPU optimization     |
 | **[SECRETS.md](SECRETS.md)**       | Quick reference for manual secret generation (optional)                 |
+| **[MCP.md](MCP.md)**               | Search the library from Claude, hosted on Railway without a chat model  |
 
 ## Key Technologies
 

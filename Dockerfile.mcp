@@ -1,0 +1,22 @@
+# syntax=docker/dockerfile:1
+
+# Library MCP service: lets Claude search the philosopher texts. See MCP.md.
+# It uses only what Bun has built in, so there are no packages to install.
+#
+# Build: docker build -f Dockerfile.mcp -t philosophizer-mcp .
+
+FROM oven/bun:1-slim
+
+WORKDIR /app
+
+COPY tsconfig.json ./
+COPY src/constants/rag.ts ./src/constants/rag.ts
+COPY src/constants/philosophers ./src/constants/philosophers
+COPY src/mcp ./src/mcp
+
+ENV NODE_ENV=production
+
+USER bun
+EXPOSE 1739
+
+CMD ["bun", "src/mcp/server.ts"]
