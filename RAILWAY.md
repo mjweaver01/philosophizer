@@ -2,6 +2,8 @@
 
 This guide walks you through deploying Philosophizer on Railway using your custom PostgreSQL Docker image.
 
+To search the library from Claude without hosting the app or a chat model, see [MCP.md](MCP.md). It costs much less.
+
 ## Quick Start Summary
 
 1. Create a Railway project
